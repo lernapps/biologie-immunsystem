@@ -3,7 +3,7 @@ title: Infektionskrankheiten
 description: "Erklären, wie Erreger übertragen werden, wie eine Infektion verläuft und wie man sich schützt."
 competencies: [infektionskrankheiten]
 scope: |
-  Eine Infektion beginnt, wenn Erreger (Bakterien, Viren) in den Körper gelangen und sich dort vermehren. Der Weg heißt Übertragungsweg: Tröpfchen und Aerosole beim Husten, Schmierinfektion über die Hände, Lebensmittel und Wasser, Überträger wie Mücken. Zwischen Ansteckung und ersten Beschwerden liegt die Inkubationszeit; weil die Erreger sich erst vermehren müssen, und man kann schon vorher andere anstecken. Erkältungsviren: Inkubationszeit meist 1 bis 3 Tage. Schutz: Hände mit Seife waschen, in die Armbeuge husten, Abstand zu Kranken.
+  Eine Infektion beginnt, wenn Erreger (Bakterien, Viren) in den Körper gelangen und sich dort vermehren. Der Weg heißt Übertragungsweg: Tröpfchen und Aerosole beim Husten, Schmierinfektion über die Hände, Lebensmittel und Wasser, Überträger wie Mücken. Zwischen Ansteckung und ersten Beschwerden liegt die Inkubationszeit, weil sich die Erreger erst vermehren müssen. Schon in dieser Zeit kann man andere anstecken. Erkältungsviren: Inkubationszeit meist 1 bis 3 Tage. Schutz: Hände mit Seife waschen, in die Armbeuge husten, Abstand zu Kranken.
 blocks:
   - type: section
     id: ziel
@@ -62,14 +62,14 @@ blocks:
               **Übertragungsweg**. Viele Erreger sind so klein, dass man sie nicht sieht, darum bemerkst du den Weg nicht.
           - type: labelled-figure
             image: images/ansteckungswege.svg
-            alt: "Vier Bilder mit Strichfiguren. 1 Eine Person hustet, kleine Tröpfchen fliegen zu einer zweiten Person. 2 Eine Hand berührt eine Türklinke und danach den Mund. 3 Ein Essen und ein Glas Wasser mit Erregern. 4 Eine Mücke sticht eine Person."
+            alt: "Vier Bilder mit Strichfiguren. 1 Eine Person hustet, kleine Tröpfchen fliegen zu einer zweiten Person. 2 Eine Hand berührt eine Türklinke und danach den Mund. 3 Ein Essen und ein Glas Wasser mit Erregern. 4 Eine Mücke sticht in einen Arm, eine Zecke sitzt auf der Haut."
             caption: Vier Übertragungswege.
             legend: true
             labels:
               - { marker: "1", x: 25, y: 25, text: Tröpfchen und Aerosole in der Luft }
               - { marker: "2", x: 75, y: 25, text: Schmierinfektion über die Hände }
               - { marker: "3", x: 25, y: 75, text: Verunreinigte Lebensmittel und Wasser }
-              - { marker: "4", x: 75, y: 75, text: Überträger wie Mücken }
+              - { marker: "4", x: 75, y: 75, text: Überträger wie Mücken und Zecken }
             source: eigene Zeichnung
             author: Oliver Jägle
             licence: CC-BY-SA-4.0
@@ -81,7 +81,7 @@ blocks:
                 an Mund, Nase oder Augen. Darum hilft es, die Hände mit Seife zu waschen.
               - **Lebensmittel und Wasser:** Erreger vermehren sich in Essen, das schlecht aufbewahrt wurde. Darum hilft
                 sauberes Wasser und gute Küchenhygiene.
-              - **Überträger:** Stechende Insekten wie Mücken tragen Erreger von einem Körper zum nächsten.
+              - **Überträger:** Stechende Insekten und Zecken tragen Erreger von einem Körper zum nächsten.
           - type: definition
             term: Tröpfcheninfektion
             explanation: Bei einer Tröpfcheninfektion atmet man Tröpfchen ein, die ein Kranker beim Husten, Niesen oder Sprechen in die Luft abgibt.
@@ -181,7 +181,7 @@ blocks:
           - left: Nur sauberes Wasser trinken
             right: Lebensmittel und Wasser
         distractors:
-          - Überträger wie Mücken
+          - Überträger wie Mücken und Zecken
         explanation: Der Schutz setzt dort an, wo der Erreger unterwegs ist. Seife entfernt Erreger von den Händen, die Armbeuge fängt Tröpfchen auf, sauberes Wasser enthält keine Erreger.
   - type: section
     id: ausblick
