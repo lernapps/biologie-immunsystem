@@ -1,0 +1,194 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Infektionskrankheiten
+description: "Erklären, wie Erreger übertragen werden, wie eine Infektion verläuft und wie man sich schützt."
+competencies: [infektionskrankheiten]
+scope: |
+  Eine Infektion beginnt, wenn Erreger (Bakterien, Viren) in den Körper gelangen und sich dort vermehren. Der Weg heißt Übertragungsweg: Tröpfchen und Aerosole beim Husten, Schmierinfektion über die Hände, Lebensmittel und Wasser, Überträger wie Mücken. Zwischen Ansteckung und ersten Beschwerden liegt die Inkubationszeit; weil die Erreger sich erst vermehren müssen, und man kann schon vorher andere anstecken. Erkältungsviren: Inkubationszeit meist 1 bis 3 Tage. Schutz: Hände mit Seife waschen, in die Armbeuge husten, Abstand zu Kranken.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          In der Klasse 9b fehlt am Montag Lena. Am Freitag sind es zwölf Kinder. Wie wird aus einem kranken Kind eine
+          ganze Welle? Nach dieser Seite kannst du erklären, wie **Erreger** von Mensch zu Mensch kommen, wie eine
+          Infektion abläuft und woran du einen Schutz erkennst, der zum Weg passt.
+  - type: section
+    id: einstieg
+    title: Erst die Zahlen ansehen
+    blocks:
+      - type: table
+        caption: "Die Klasse 9b hat 28 Kinder. Kinder, die an diesem Tag krank fehlen."
+        header: [Tag, Fehlende Kinder]
+        rowHeaders: true
+        rows:
+          - ["Montag", "1"]
+          - ["Dienstag", "2"]
+          - ["Mittwoch", "4"]
+          - ["Donnerstag", "8"]
+          - ["Freitag", "12"]
+      - type: text
+        text: |
+          Die Zahl verdoppelt sich jeden Tag. Lena ist aber seit Montag zu Hause und steckt niemanden mehr an. Wie kann es
+          trotzdem so schnell mehr werden? Die Erklärung kommt jetzt Schritt für Schritt.
+  - type: section
+    id: erklaerung
+    title: Wie eine Infektion entsteht und verläuft
+    blocks:
+      - type: text
+        text: |
+          Eine **Infektion** beginnt, wenn **Erreger** in den Körper gelangen und sich dort vermehren. Erreger sind meist
+          Bakterien oder Viren. Bakterien sind winzige Zellen, die sich selbst durch Teilung vermehren, auch in einem
+          Lebensmittel. Viren haben keinen eigenen Stoffwechsel. Sie vermehren sich darum nur in Körperzellen. Erst wenn
+          die Erreger Beschwerden machen, spricht man von einer **Infektionskrankheit**. Man kann sich auch anstecken, ohne
+          etwas zu merken.
+      - type: definition
+        term: Infektion
+        explanation: Eine Infektion ist das Eindringen und Vermehren von Erregern im Körper.
+      - type: definition
+        term: Erreger
+        explanation: Ein Erreger ist ein Bakterium, ein Virus oder ein anderer Winzling, der eine Infektion auslösen kann.
+      - type: definition
+        term: Infektionskrankheit
+        explanation: Eine Infektionskrankheit ist eine Infektion, die Beschwerden macht.
+      - type: section
+        id: wege
+        title: Auf welchen Wegen Erreger zu dir kommen
+        blocks:
+          - type: text
+            text: |
+              Damit sich ein Erreger vermehren kann, muss er erst in einen Körper gelangen. Der Weg heißt
+              **Übertragungsweg**. Viele Erreger sind so klein, dass man sie nicht sieht, darum bemerkst du den Weg nicht.
+          - type: labelled-figure
+            image: images/ansteckungswege.svg
+            alt: "Vier Bilder mit Strichfiguren. 1 Eine Person hustet, kleine Tröpfchen fliegen zu einer zweiten Person. 2 Eine Hand berührt eine Türklinke und danach den Mund. 3 Ein Essen und ein Glas Wasser mit Erregern. 4 Eine Mücke sticht eine Person."
+            caption: Vier Übertragungswege.
+            legend: true
+            labels:
+              - { marker: "1", x: 25, y: 25, text: Tröpfchen und Aerosole in der Luft }
+              - { marker: "2", x: 75, y: 25, text: Schmierinfektion über die Hände }
+              - { marker: "3", x: 25, y: 75, text: Verunreinigte Lebensmittel und Wasser }
+              - { marker: "4", x: 75, y: 75, text: Überträger wie Mücken }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+          - type: text
+            text: |
+              - **Tröpfchen und Aerosole:** Beim Husten, Niesen und Sprechen gelangen winzige Tröpfchen in die Luft. Wer
+                sie einatmet, kann sich anstecken. Darum hilft es, in die Armbeuge zu husten und Abstand zu halten.
+              - **Schmierinfektion:** Erreger bleiben an den Händen und an Dingen wie Türklinken. Mit der Hand gelangen sie
+                an Mund, Nase oder Augen. Darum hilft es, die Hände mit Seife zu waschen.
+              - **Lebensmittel und Wasser:** Erreger vermehren sich in Essen, das schlecht aufbewahrt wurde. Darum hilft
+                sauberes Wasser und gute Küchenhygiene.
+              - **Überträger:** Stechende Insekten wie Mücken tragen Erreger von einem Körper zum nächsten.
+          - type: definition
+            term: Tröpfcheninfektion
+            explanation: Bei einer Tröpfcheninfektion atmet man Tröpfchen ein, die ein Kranker beim Husten, Niesen oder Sprechen in die Luft abgibt.
+          - type: definition
+            term: Schmierinfektion
+            explanation: Bei einer Schmierinfektion gelangen Erreger über Hände oder Dinge an Mund, Nase oder Augen.
+      - type: section
+        id: verlauf
+        title: Was zwischen Ansteckung und Erkältung passiert
+        blocks:
+          - type: text
+            text: |
+              Nach der Ansteckung merkst du zuerst nichts. Die Erreger müssen sich erst vermehren, bis es so viele sind,
+              dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Bei einer Erkältung dauert sie meist 1
+              bis 3 Tage, bei einer Grippe 1 bis 2 Tage. Dann beginnen die Beschwerden. Erst nach einigen Tagen
+              erholst du dich. Wichtig: Weil die Erreger sich schon in der Inkubationszeit vermehren, kann man
+              andere schon anstecken, bevor man etwas spürt. Bei der Grippe gilt das bereits einen Tag vor den ersten
+              Beschwerden. So wächst die Welle in der Klasse weiter, obwohl Lena längst zu Hause ist.
+          - type: definition
+            term: Inkubationszeit
+            explanation: Die Inkubationszeit ist die Zeit von der Ansteckung bis zu den ersten Beschwerden.
+          - type: vue-component
+            component: InfektionsKurve
+            props: {}
+            nojs: ""
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: Erreger gelangen auf bestimmten Wegen in den Körper. Zwischen Ansteckung und ersten Beschwerden liegt die Inkubationszeit. In dieser Zeit steckt man schon andere an.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: weg-erkennen
+        text: Mia hustet am anderen Ende des Raums in ihre offene Hand. Danach gibt sie Tarik die Hand. Tarik reibt sich die Nase. Auf welchem Weg kommen die Erreger zu Tarik?
+        options:
+          - text: Er atmet Tröpfchen ein, die Mia in seine Richtung gehustet hat.
+            correct: false
+            info: Mia hustet am anderen Ende des Raums und in ihre Hand. Die Tröpfchen kommen nicht bis zu Tarik.
+          - text: Die Erreger gelangen von Mias Hand über Tariks Hand in seine Nase.
+            correct: true
+            info: Richtig. Das ist eine Schmierinfektion. Erreger wandern über Hände und Dinge zu Mund, Nase oder Augen.
+          - text: Die Erreger schweben als Aerosole durch den Raum und erreichen ihn so.
+            correct: false
+            info: Aerosole können in der Luft bleiben. Der Fall nennt aber den Handschlag und die Nase, und der führt über die Hand.
+        explanation: Wo die Erreger auf ihrem Weg sitzen, bestimmt den Übertragungsweg. Hier sitzen sie auf den Händen.
+      - type: number
+        id: inkubation-rechnen
+        text: Lena steckt sich am Dienstagmorgen an. Am Donnerstagmorgen hat sie die ersten Beschwerden. Wie viele Tage dauert ihre Inkubationszeit?
+        answer: 2
+        tolerance: 0
+        unit: Tage
+        mistakes:
+          - answer: 3
+            message: Du hast Dienstag, Mittwoch und Donnerstag gezählt. Die Inkubationszeit ist der Abstand zwischen Ansteckung und ersten Beschwerden.
+          - answer: 1
+            message: Von Dienstag bis Donnerstag sind es zwei volle Tage, nicht einer.
+        explanation: Vom Dienstagmorgen zum Donnerstagmorgen sind es 2 Tage. Das passt zu einer Erkältung (1 bis 3 Tage).
+      - type: single-choice
+        id: welle-erklaeren
+        text: Lena fehlt seit Montag. Trotzdem werden am Mittwoch, Donnerstag und Freitag immer mehr Kinder krank. Wie lässt sich das erklären?
+        options:
+          - text: Die Kinder werden erst krank, wenn Lena zurückkommt.
+            correct: false
+            info: Die Erreger sind schon bei den Kindern. Sie müssen nicht auf Lena warten.
+          - text: Wer sich ansteckt, hat sofort Beschwerden. Die Kinder haben sich also erst am Mittwoch angesteckt.
+            correct: false
+            info: Zwischen Ansteckung und Beschwerden liegt die Inkubationszeit. Die Kinder konnten sich schon am Montag oder davor anstecken.
+          - text: Die Kinder haben sich schon angesteckt, bevor Lena zu Hause blieb. Ihre Beschwerden kommen erst nach der Inkubationszeit.
+            correct: true
+            info: Richtig. Die Erreger haben sich in den Kindern vermehrt. Beschwerden kommen später, und angesteckt haben sich manche sogar vorher.
+        explanation: Die Inkubationszeit verzögert die Beschwerden. Darum sieht man die Ansteckung erst Tage später.
+      - type: single-choice
+        id: armbeuge-warum
+        text: Herr Okafor sagt, man soll in die Armbeuge husten und nicht in die Hand. Warum?
+        options:
+          - text: Der Stoff des Ärmels tötet die Erreger ab.
+            correct: false
+            info: Der Stoff fängt Tröpfchen auf, tötet aber nicht die Erreger.
+          - text: Die Hand berührt später Stifte und Türklinken, und so geht es als Schmierinfektion weiter.
+            correct: true
+            info: Richtig. Die Armbeuge fasst man nicht an Dinge, die Hand schon.
+          - text: Die Hand ist zu klein und lässt Tröpfchen vorbeifliegen.
+            correct: false
+            info: Auch die Hand fängt Tröpfchen auf. Das Problem ist, was danach mit der Hand geschieht.
+        explanation: Wer in die Hand hustet, hat Erreger an der Hand. Wer die Armbeuge nimmt, bleibt für Dinge und Hände sauber.
+      - type: matching
+        id: schutz-zuordnen
+        text: Welcher Schutz passt zu welchem Übertragungsweg?
+        pairs:
+          - left: Hände 20 bis 30 Sekunden mit Seife waschen
+            right: Schmierinfektion
+          - left: In die Armbeuge husten und Abstand halten
+            right: Tröpfcheninfektion
+          - left: Nur sauberes Wasser trinken
+            right: Lebensmittel und Wasser
+        distractors:
+          - Überträger wie Mücken
+        explanation: Der Schutz setzt dort an, wo der Erreger unterwegs ist. Seife entfernt Erreger von den Händen, die Armbeuge fängt Tröpfchen auf, sauberes Wasser enthält keine Erreger.
+  - type: section
+    id: ausblick
+    title: Und was dann?
+    blocks:
+      - type: text
+        text: |
+          Die Kinder der 9b haben sich angesteckt. Aber was machen Bakterien und Viren im Körper genau, und warum helfen
+          Antibiotika nur bei manchen Krankheiten? Das siehst du auf der nächsten Seite. Danach lernst du, wie sich
+          dein Körper wehrt.
