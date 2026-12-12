@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -82,11 +82,12 @@ Wie Lernende hinkommen (je Baustein): infektionskrankheiten: Kurve und Fall deut
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
 - [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter so. Größenleiste von #403 (cm|mm|µm|nm, nm Farbe #1A7F54, zoom-leiste-*.svg) in derselben Form aktivieren; ebene-abwehr grün #2e6b2e/#cfe8c8 mit Rauten, Kontrast ≥3:1; RKI-Daten sehr gut; Antikörperkurve nur Schema; Säureschutzmantel weglassen oder zweite Quelle; mRNA/Vektor nur mit zweiter Quelle (PEI, RKI-FAQ); Td/Tdap-Alter aus aktuellem STIKO-Kalender; keine Fotos Kranker, Phagozytose und Impfstoffarten als Schema.
 
 ### Answers
 
@@ -112,12 +113,12 @@ Wie Lernende hinkommen (je Baustein): infektionskrankheiten: Kurve und Fall deut
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
@@ -134,6 +135,29 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+Strang-App `biologie/mensch`, 3 Kapitel, 8 Seiten (6 Übungsseiten, 2 Recap-Seiten). Figuren: Klasse 9b (Lena, Tarik, Mia, Herr Okafor; erfunden, nur Zeichnung/Schema, keine Fotos); die „Stadt mit Abwehr“ wächst, die Infektionskurve wächst von Seite zu Seite. Jede Seite: erst Bau → Funktion → Grund („weil …, darum …“), dann Übungen (Nachtrag 7); Tabelle Teil | Bau | Funktion | Grund | Stelle | Übung in `.vibe/research/struktur-funktion.md`.
+
+Seiten (Engagement: Öffnung · Wechsel · Belohnung · Geschichte):
+- K1 `recap` „Das brauchst du hier“: vermehrung-der-bakterien, viren, hygiene (nur Wiederholung; Größenleiste Bakterium µm vs. Virus nm; Voraussetzungen ohne Übung, nicht nachgebaut).
+- K1 `infektionskrankheiten`: Öffnung Fehlzeiten der Klasse deuten; Wechsel Wege zuordnen, Kurve deuten, neuer Fall; Belohnung Infektionskurve v1 (Erreger, Fieber); Geschichte Erkältungswelle in der 9b. Nicht geübte Voraussetzung: hygiene (Recap), vermehrung/viren (Recap).
+- K1 `antibiotika`: Öffnung Vorhersage „Tarik hört nach 2 Tagen auf“; Wechsel Simulation Resistenz, Erklären, Fall; Belohnung eigener Lauf zeigt Selektion; Geschichte Tarik mit bakterieller Mandelentzündung.
+- K2 `recap`: proteine (Bau passt zur Funktion; Y-Form nicht verraten).
+- K2 `unspezifische-abwehr`: Öffnung Körperumriss Ebene Abwehr, Weg des Erregers durch Mauern und Tore; Wechsel Phagozytose (Schema, Reihenfolge), Fieber und Entzündung deuten; Belohnung Kurve v2 (Fieber als Abwehr).
+- K2 `spezifische-abwehr`: Öffnung „Fahndungsfoto“ (Schlüssel-Schloss) am Fall; Wechsel Antikörperbau, B-/Plasmazelle, Gedächtniszelle, Kurve 1. und 2. Infektion deuten; Belohnung Kurve v3 mit Antikörpern und Gedächtnis.
+- K3 `impfung`: Öffnung Kurve Infektion vs. Impfung vergleichen; Wechsel aktiv/passiv am Fall, RKI-Masernzahlen deuten, Fall zur Impfentscheidung mit eigenem Urteil (Fakt/Wertung); Belohnung Kurve v4.
+- K3 `allergie`: Öffnung Daten zu Heuschnupfen (KiGGS); Wechsel Sensibilisierung/Auslösung ordnen, Vergleich mit Erregerabwehr; Belohnung Rückblick: Stadt komplett.
+
+Muster pro Kompetenz: Teile und Funktion → `labelled-figure` + `matching` (pairsFrom: material); Erklären → `single-choice` mit echten Fehlvorstellungen und Rückmeldung je Option; Deuten → Kurve/Tabelle als `material`; Urteilen → `single-choice`/`multiple-choice` mit Begründung, Fall am Kapitelende; Reihenfolge → `ordering` (ordering+ später); Zahlen → `number` mit typischen Fehlwerten. Mindestens die Hälfte je Seite Anwenden/Erklären/Deuten (Nachtrag 4); richtige Option nicht die längste, nicht meist Platz 1, keine Wörter der Frage in der Lösung, kein „immer/nie“ nur in falschen Optionen.
+
+Komponenten (kein Block kann es): (1) `InfektionsKurve`: Kurve mit Schaltern für Ebenen (Erreger, Fieber, Antikörper, Gedächtnis; 1./2. Infektion, Impfung), Werte nur Schema, Ebenen wachsen per Props je Seite, Text ohne JS als Tabelle. (2) `Resistenzspiel`: Simulation einer Bakterienpopulation mit Antibiotikum; Dauer der Einnahme einstellbar; zufällige Mutation, Selektion; zeigt Anteil resistenter Bakterien; Logikmodul plus Test. (3) `KoerperumrissAbwehr`: Körperumriss aus #411 (Koerperumriss.vue) mit Ebene `ebene-abwehr` (grün #2e6b2e/#cfe8c8, Rautenmuster; Lymphknoten, Milz, Thymus, Knochenmark), Erzeuger aus biologie-kreislauf/werkzeug. (4) `Groessenleiste`: Größenleiste cm|mm|µm|nm von #403, nm-Abschnitt aktiv in #1A7F54; Bakterium und Virus. Jede mit Test und Text ohne JavaScript.
+
+Bilder: zuerst NIAID BioArt und Servier, CDC PHIL 7820/10072, Wellcome (Nachweis in `src/images/` mit author/licence). Von einem Fable-Agenten nur das, was fehlt: Antibiotikum an Zellwand, Phagozytose mit aufgenommenem Bakterium, Schlüssel-Schloss Antigen/Antikörper, Impfstoffarten, Mastzelle mit IgE, Tröpfcheninfektion; vorher Vorlagen prüfen und hier vermerken. 3D: (guess) keines nötig; Raum ist hier nicht der Inhalt. Meldung an Orchestrator, falls Antikörper-3D (NIH 3D) sinnvoll wird.
+
+Daten: `src/data/`: RKI GrippeWeb/ARE (CC BY 4.0, „Robert Koch-Institut“), Masernfälle 2019-2024, KiGGS Heuschnupfen. Antikörperkurve nur als Schema ohne Tage, im Bild so gekennzeichnet.
+
+Später ein Kapitel ergänzen: Ordner `src/<kapitel>/` mit `chapter.yaml`, Seite in `pages`, Kapitel in `src/app.yaml`, Muster aus dem Content-Leitfaden `.agents/skills/app-content/SKILL.md`.
+
 
 ## Code
 
@@ -153,12 +177,19 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite K1 infektionskrankheiten: Text mit Bau/Funktion/Grund, Bilder (BioArt/Servier/CDC) mit Nachweis, Komponente InfektionsKurve v1 (mit Test, Text ohne JS), 5 Übungen nach Nachtrag 4; Tabelle struktur-funktion.md; Prüfer Lernende und Fach über die Seite
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Gemeinsame Bausteine: Komponenten Groessenleiste (nm aktiv, #1A7F54), KoerperumrissAbwehr (ebene-abwehr per Fable-Agent, Kontrast ≥3:1, melden an Orchestrator), Resistenzspiel (Logikmodul + Test); alle bei 360 und 1280 px ansehen
+- [ ] Kapitel 1: Seite recap (vermehrung-der-bakterien, viren, hygiene) mit Größenleiste, und Seite antibiotika mit Resistenzspiel, Zellwand-Schema (Fable nach Vorlagenprüfung) und Übungen
+- [ ] Kapitel 2: recap proteine und Seite unspezifische-abwehr mit Körperumriss Ebene Abwehr, Phagozytose-Schema, Fieber/Entzündung und Übungen; Infektionskurve v2
+- [ ] Kapitel 2: Seite spezifische-abwehr mit Schlüssel-Schloss-Schema, Antikörperbau, B-/Plasma-/Gedächtniszellen, Kurve 1./2. Infektion (v3) und Übungen
+- [ ] Kapitel 3: Seite impfung (aktiv/passiv, Impfstoffarten als Schema, RKI-Daten Masern in src/data, Kurve v4, Fall zur Impfentscheidung mit eigenem Urteil) und Seite allergie (Sensibilisierung/Auslösung, Mastzelle mit IgE, KiGGS-Daten, Vergleich mit Erregerabwehr)
+- [ ] Glossar, Medienübersicht (author/licence je Bild), Quellenliste in app.yaml, README und LICENSE nach Regeln (Oliver Jägle, MIT, CC BY-SA 4.0), Struktur-und-Funktion-Tabelle für alle Seiten, Eigenschaftsprüfung aller Übungen per Skript
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
