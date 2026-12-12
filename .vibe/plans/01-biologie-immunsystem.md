@@ -40,6 +40,14 @@ Karte: `biologie`, Strang `mensch`, Stufe 9-10. Der Auftrag (#414) legt Kapitel 
 - Von außen gebraucht (Sammel-Wiederholung `recap` am Kapitelanfang, nichts nachgebaut): `vermehrung-der-bakterien`, `viren` (#403, Strang zellen), `hygiene` (#413, Stufe 5-6), `proteine` (#405, vor Kapitel 2).
 - Alle sechs Bausteine sind Lücken (`practisedBy` leer).
 
+Quellen (geöffnet, Details und Lücken in `.vibe/research/research-*.md`): infektionsschutz.de (BIÖG), RKI (Epidemiologisches Bulletin 4/2026 STIKO-Kalender, 50/2024, 10/2025, Faktenblatt Masern, JoHM 3/2018 KiGGS), Allergieinformationsdienst, LGL Bayern, MSD Manual, DocCheck, VCI-Material, LehrplanPLUS Bayern Gym 10, Klexikon (Impfung, Allergie, Haut), Pharmazeutische Zeitung. Daten für Aufgaben: RKI GrippeWeb/ARE (CC BY 4.0), RKI Masernfälle 2019-2024, KiGGS Heuschnupfen 11,0 %.
+Ungeprüft/Lücken: Zahlen Primär-/Sekundärantwort (Kurve nur als Schema, ohne Tage); Säureschutzmantel nur eine Quelle (vorsichtig oder weglassen); MRSA-/ECDC-Zahlen nur Suchtreffer; Fieber-Quelle zweiter Rang (MSD, gesund.bund.de geöffnet); Td/Tdap-Alter im Jugendalter im STIKO-PDF gegenprüfen; PEI-Zahlen; mRNA/Vektor ohne unabhängige Zweitquelle; KMK 2024 und NRW-Lehrplan nicht selbst geöffnet. Klexikon „Viren sind keine Lebewesen“ und „Bakterien gewöhnen sich an“ nicht übernehmen.
+Bilder (Details `research-bilder.md`): NIAID BioArt (gemeinfrei: Makrophage, Antikörper, B-/Plasma-/T-/Mastzelle, Bakterien, Viren, Milz, Knochenmark, Spritze, Haut), Servier (CC BY 4.0, kleine PNG: Bakterium + Grippevirus, Lymphknoten, Thymus, Flimmerepithel), CDC PHIL 7820 (Kokken REM, 5-µm-Balken), PHIL 10072 (Grippeviren TEM), Wellcome (CC BY: Pollen, Trachea-Wimpern). Lücken: Antibiotika-Wirkung Zellwand, Fleming-Schale, Tröpfcheninfektion, Hausstaubmilbe, Gedächtniszelle, Impfstoffarten, Phagozytose mit aufgenommenem Bakterium, Mastzelle mit IgE (Commons 429, LadyofHats nicht geprüft). Nicht nehmen: BioArt 332 (zeigt Person).
+
+Scope: drin: sechs Bausteine, Fall Klasse mit Erkältungswelle. Draußen (Abgrenzung): Bau/Vermehrung von Bakterien und Viren (#403, Recap), sexuell übertragbare Infektionen und Pubertätshygiene (#413), Proteine (#405, Recap), Immunologie-Details (Komplement, Zytokine, MHC), AB0/Autoimmun. Nur Deutsch. Datenbereich: reale RKI-Daten mit Jahr; Kurven als Schema gekennzeichnet.
+
+Wie Lernende hinkommen (je Baustein): infektionskrankheiten: Kurve und Fall deuten, Übertragungsweg einem neuen Fall zuordnen (Fehlvorstellung: Erkältung kommt von Kälte). antibiotika: Simulation selbst durchspielen, Abbruch vorhersagen (Fehlvorstellung: Antibiotika gegen Viren; „der Körper wird resistent“). unspezifische-abwehr: Weg eines Erregers durch die Mauern verfolgen, Phagozytose ordnen, Fieber deuten (Fehlvorstellung: Fieber ist nur schädlich). spezifische-abwehr: Schlüssel-Schloss am Fall anwenden, Kurve 1./2. Infektion deuten (Fehlvorstellung: Antikörper töten direkt; Antikörper bleiben). impfung: aktiv/passiv am Fall unterscheiden, Impfquoten-Daten deuten, Fall mit Urteil (Fehlvorstellung: Impfung = Krankheit in klein). allergie: Fall deuten, mit Erregerabwehr vergleichen (Fehlvorstellung: Allergie = Infektion/ansteckend).
+
 Üben (Muster aus `lernapps-exercise-patterns`, Biologie): Teile und Funktion mit `labelled-figure` + `matching`; Erklären mit `single-choice` (plausible Fehlvorstellungen, je Option eine Rückmeldung); Deuten von Infektionskurven und Messdaten mit `single-choice`/`number`; Urteilen mit `true-false` + Begründung und einem Fall am Kapitelende; Reihenfolgen (Infektionsweg, Phagozytose) mit `ordering`; Simulation Antibiotika-Resistenz und wachsende Infektionskurve als Komponenten. Mindestens die Hälfte der Übungen je Seite ist Anwenden/Erklären/Deuten (Nachtrag 4).
 
 ## Explore
@@ -68,11 +76,11 @@ Karte: `biologie`, Strang `mensch`, Stufe 9-10. Der Auftrag (#414) legt Kapitel 
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
 - [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
