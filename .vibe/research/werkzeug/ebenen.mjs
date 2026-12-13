@@ -241,10 +241,10 @@ const lum = (hex) => {
   return 0.2126 * r + 0.7152 * gr + 0.0722 * b;
 };
 const k = (a, b) => ((Math.max(lum(a), lum(b)) + 0.05) / (Math.min(lum(a), lum(b)) + 0.05)).toFixed(1);
-for (const [name, f] of [
-  ["Atmung", AT],
-  ["Kreislauf", KR],
-  ["Abwehr", AB],
+for (const { name, f } of [
+  { name: "Atmung", f: AT },
+  { name: "Kreislauf", f: KR },
+  { name: "Abwehr", f: AB },
 ])
   console.log(
     `${name}: Linie/Körperfläche ${k(f.linie, "#eef1f7")}  Linie/Füllung ${k(f.linie, f.flaeche)}  Linie/Weiß ${k(f.linie, "#ffffff")}  Füllung/dunkel #1c1c24 ${k(f.flaeche, "#1c1c24")}`,

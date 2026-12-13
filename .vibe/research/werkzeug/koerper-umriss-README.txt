@@ -1,11 +1,15 @@
-KÖRPERUMRISS MIT ORGAN-EBENEN (Biologie Klasse 5-6)
-====================================================
+KÖRPERUMRISS MIT ORGAN-EBENEN (Biologie Klasse 5-6; Ebene Abwehr für Klasse 9-10)
+==================================================================================
+
+Herkunft: Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr;
+eigene Zeichnung CC BY-SA 4.0, Oliver Jägle. Die Dateien liegen in src/images/ (koerper-*.svg) und
+src/components/ (KoerperumrissAbwehr.vue, .ts, .test.ts, KoerperumrissAbwehrZeichnung.ts).
 
 Lizenz: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.de)
 Urheber: Oliver Jägle
 Eigene Zeichnung, von Hand als SVG-Pfade konstruiert; keine Fremdvorlage kopiert.
 Das gilt auch für die später ergänzten Ebenen Atmung und Kreislauf (ebene-atmung,
-ebene-kreislauf): selbst gebaute SVG-Pfade, CC BY-SA 4.0, Urheber Oliver Jägle.
+ebene-kreislauf) und die Ebene Abwehr (ebene-abwehr): selbst gebaute SVG-Pfade, CC BY-SA 4.0, Urheber Oliver Jägle.
 Der Lizenzhinweis steht absichtlich NICHT im Bild; unten rechts (x 355-400,
 y 865-900) ist Platz für ein Lizenz-Abzeichen frei.
 
@@ -22,14 +26,17 @@ koerper-atmung.svg                 nur Atmungsorgane, transparent
 koerper-kreislauf.svg              nur Herz und Blutgefäße, transparent
 koerper-atmung-mit-umriss.svg      Atmung auf Umriss
 koerper-kreislauf-mit-umriss.svg   Kreislauf auf Umriss
+koerper-abwehr.svg                 nur Organe der Abwehr, transparent
+koerper-abwehr-mit-umriss.svg      Abwehr auf Umriss
 koerper-gesamt.svg                 alle Ebenen übereinander + leerer Platzhalter (Nerven)
 koerper-umriss-README.txt          diese Datei
-werkzeug/ebenen.mjs                Erzeuger-Skript für Atmung und Kreislauf: schreibt die vier
+werkzeug/ebenen.mjs                Erzeuger-Skript für Atmung, Kreislauf und Abwehr: schreibt die sechs
                                    Dateien oben neu und setzt die Gruppen in koerper-gesamt.svg
                                    (mehrfach ausführbar); gibt die Kontrastwerte aus
 werkzeug/zeichnung.mjs             setzt koerper-gesamt.svg in src/components/
-                                   KoerperumrissZeichnung.ts um (formatiert mit vp fmt)
-werkzeug/preview.cjs               Vorschau-Skript (Playwright), schreibt nach preview/
+                                   KoerperumrissAbwehrZeichnung.ts um (formatiert mit vp fmt)
+werkzeug/groesse.mjs               baut KoerperumrissAbwehr.vue allein und gibt die gzip-Größe aus
+(preview.cjs und preview/ des Ursprungsprojekts liegen hier nicht bei.)
 (Das Erzeuger-Skript gen.js für Umriss, Skelett, Muskeln, Verdauung liegt diesem Projekt
 nicht bei; diese Dateien sind unverändert aus dem Ursprungsprojekt übernommen.)
 preview/                           PNG-Kontrollbilder (360/1280 px, weiß/dunkel,
@@ -37,15 +44,18 @@ preview/                           PNG-Kontrollbilder (360/1280 px, weiß/dunkel
 
 Alle SVGs: viewBox="0 0 400 900", Hintergrund transparent, kein Text, kein Skript,
 keine externen Verweise, keine Schriften. Größe: 3-64 kB (gesamt: 64 kB).
-KoerperumrissZeichnung.ts (alle Ebenen) ist gzip 11,2 kB groß (Grenze 20 kB).
+Die gebaute Komponente KoerperumrissAbwehr (alle Ebenen, minifiziert, ohne vue) ist gzip 13,0 kB groß
+(JS 12,7 kB + CSS 0,3 kB; Grenze 20 kB). Zum Vergleich, gleich gemessen: das Original ohne Abwehr 12,0 kB.
 Jede Datei hat <title> und <desc> (deutsch) und role="img".
 
 GRUPPEN-IDs
 -----------
-ebene-umriss, ebene-skelett, ebene-muskeln, ebene-verdauung, ebene-atmung, ebene-kreislauf
+ebene-umriss, ebene-skelett, ebene-muskeln, ebene-verdauung, ebene-atmung, ebene-kreislauf, ebene-abwehr
+Teil-Gruppen in ebene-abwehr (von unten nach oben): abwehr-knochenmark, abwehr-lymphbahnen, abwehr-thymus,
+abwehr-milz, abwehr-lymphknoten
 Platzhalter (leer, nur in koerper-gesamt.svg): ebene-nerven
 Reihenfolge in koerper-gesamt.svg von unten nach oben:
-umriss, skelett, muskeln, verdauung, atmung, kreislauf, nerven.
+umriss, skelett, muskeln, verdauung, atmung, kreislauf, abwehr, nerven.
 Schalten z. B. per CSS  #ebene-muskeln{display:none}  oder Attribut display="none".
 In koerper-gesamt.svg sind alle Ebenen sichtbar; die Muskeln verdecken dann große
 Teile des Skeletts. Für die Seiten also Ebenen gezielt ein-/ausblenden.
@@ -75,6 +85,12 @@ Kreislauf  Linie #6b1a6b (Violett-Purpur), Füllung #e3b5e3
            Keine Rot/Blau-Kodierung: Arterie und Vene unterscheiden sich nur über die
            Strichart, die Ebene von allen anderen über Farbe UND Gitter/Hülle.
 
+Abwehr     Linie #2e6b2e (Grün), Füllung #cfe8c8
+           Muster: kleine Rauten (Thymus, Milz, Lymphknoten, Knochenmark). Lymphknoten als kleine
+           Bohnen mit Einbuchtung; Lymphbahnen als PUNKTLINIE (Perlschnur, Stärke 2,1) auf heller
+           Hülle - anders als Arterie (durchgezogen) und Vene (gestrichelt); Knochenmark mit
+           GESTRICHELTER Kontur, die übrigen Organe mit durchgezogener Kontur.
+
 Muster-IDs (<pattern> in <defs>, Präfix je Datei, keine Konflikte):
 koerper-muskeln.svg              mu-faser-laengs, mu-faser-arm, mu-faser-delta, mu-faser-brust, mu-faser-schraeg
 koerper-muskeln-mit-umriss.svg   muu-faser-…
@@ -84,8 +100,10 @@ koerper-atmung.svg               at-blaeschen
 koerper-atmung-mit-umriss.svg    atu-blaeschen
 koerper-kreislauf.svg            kr-gitter
 koerper-kreislauf-mit-umriss.svg kru-gitter
-koerper-gesamt.svg               ge-mu-faser-…, ge-vd-punkte, ge-at-blaeschen, ge-kr-gitter
-title/desc-IDs: um-, sk-, mu-, vd-, at-, kr-, sku-, muu-, vdu-, atu-, kru-, ge-
+koerper-abwehr.svg               ab-rauten
+koerper-abwehr-mit-umriss.svg    abu-rauten
+koerper-gesamt.svg               ge-mu-faser-…, ge-vd-punkte, ge-at-blaeschen, ge-kr-gitter, ge-ab-rauten
+title/desc-IDs: um-, sk-, mu-, vd-, at-, kr-, ab-, sku-, muu-, vdu-, atu-, kru-, abu-, ge-
 (jeweils …titel / …beschr)
 
 Kontrast (WCAG-Verhältnis, gerechnet):
@@ -96,11 +114,16 @@ Muskeln          6,6                              3,7                          7
 Verdauung        5,1                              3,6                          5,8
 Atmung           6,0                              4,9                          6,8
 Kreislauf        9,3                              6,0                         10,6
+Abwehr           5,7                              4,9                          6,4
 Gegen die helle Körperfläche liegen alle Linien über 4,5:1. Auf der EIGENEN Füllung
 erreichen Muskel- und Verdauungslinien nur ca. 3,6-3,7:1 (über 3:1 für Grafik, unter
 4,5:1) - das folgt aus den vorgegebenen Farbpaaren. Auf dunklem Seitenhintergrund
 (#1c1c24) heben sich die einzelnen Ebenen über ihre helle Füllung ab (8-12:1;
 Atmung #bfe0f2 12,2, Kreislauf #e3b5e3 9,7 - bei den Gefäßen trägt das die helle Hülle).
+Abwehr: Linie #2e6b2e auf Körperfläche #eef1f7 = 5,70:1 (gefordert mindestens 3:1); Füllung #cfe8c8 auf
+dunklem Hintergrund 12,9. Gegen die Atmungs-Linie hat die Abwehr-Linie nur 1,1:1 und gegen die
+Kreislauf-Linie 1,6:1 Helligkeitskontrast; sie unterscheidet sich über Farbton (Grün) und über Muster
+und Strichart (Rauten, Bohnen, Punktlinie).
 Atmungs- und Kreislauf-Linie haben untereinander nur 1,5:1 Helligkeitskontrast; sie
 unterscheiden sich über Farbton (Blau/Purpur) und Muster (Bläschen/Gitter, Strichart).
 
@@ -154,6 +177,16 @@ Lungenvene (Stumpf, rechts i.B.) 60,5 %  28,0 %   (242, 252)
 Halsarterie                      53,0 %  19,4 %   (212, 175)
 Armarterie / Armvene             77,8 %  39,7 %   (311, 357) / 79,5 % 39,3 % (318, 354)
 Beinarterie / Beinvene           58,5 %  71,1 %   (234, 640) / 60,3 % 71,1 % (241, 640)
+Lymphknoten Hals (rechts i.B.)   53,3 %  19,2 %   (213, 173)   zwei Knoten; links i.B. (187, 173)
+Lymphknoten Achsel (rechts i.B.) 62,8 %  26,8 %   (251, 241)   drei Knoten; links i.B. (149, 241)
+Lymphknoten Leiste (rechts i.B.) 57,0 %  51,8 %   (228, 466)   drei Knoten; links i.B. (172, 466)
+Milz                             61,5 %  35,1 %   (246, 316)
+Thymus                           50,0 %  24,4 %   (200, 220)
+Knochenmark Becken (rechts i.B.) 59,5 %  47,0 %   (238, 423)   links i.B. (162, 423)
+Knochenmark Oberschenkel         61,5 %  61,1 %   (246, 550)   links i.B. (154, 550)
+Knochenmark Brustbein            50,0 %  28,4 %   (200, 256)   unter dem Thymus sichtbar
+Lymphbahn (Brustmilchgang)       52,3 %  35,6 %   (209, 320)
+Lymphbahn Arm / Bein             78,3 %  39,1 %   (313, 352) / 59,8 % 71,1 % (239, 640)
 Das Herz selbst (x 188-233, y 236-286) trägt keine Beschriftung; Hinweislinien von
 außen heranführen, z. B. von rechts im Bild.
 
@@ -227,6 +260,20 @@ Kreislauf
   Organgefäße (Niere, Darm, Leber), keine Kapillaren.
 - Venen und Arterien kreuzen sich an Schulter und Becken; das ist der Vereinfachung
   geschuldet.
+Abwehr
+- Lymphknoten nur an drei Stellen und in kleiner Zahl (Hals 2, Achsel 3, Leiste 3 je Seite), als Bohnen
+  stark vergrößert; die vielen Knoten im Bauch, in der Brust und in der Kniekehle fehlen, ebenso die
+  Mandeln und das lymphatische Gewebe im Darm.
+- Lymphbahnen: je Arm und Bein eine einzige Bahn; aus den Leisten ein Sammelgang (Brustmilchgang), der
+  hier rechts im Bild neben dem Brustbein nach oben zieht und unter dem Schlüsselbein endet (dort mündet
+  die Lymphe ins Blut). Die Bahnen von Hals und Achsel enden auf jeder Seite an derselben Stelle.
+- Thymus: zwei Lappen, in der Größe eines Kindes/Jugendlichen; liegt in Wirklichkeit HINTER dem Brustbein,
+  ist hier aber davor gezeichnet, damit man ihn bei eingeblendetem Skelett sieht.
+- Milz: Bohne mit Einbuchtung zur Mitte; liegt in Wirklichkeit hinter dem Magen, hier darüber gezeichnet.
+- Knochenmark nur an drei Beispiel-Orten: Brustbein, Beckenschaufeln, Schaft der Oberschenkelknochen
+  (als Kern). Rotes und gelbes Mark sind nicht unterschieden; Rippen, Wirbel und Schädel haben keines.
+- Keine Haut, keine Wunden, keine Zellen.
 Allgemein
 - Die Figur ist streng spiegelsymmetrisch (rechte Bildhälfte gespiegelt), außer den
-  Ebenen Verdauung, Atmung (Herzbucht) und Kreislauf (Herz, Aorta, Hohlvene).
+  Ebenen Verdauung, Atmung (Herzbucht), Kreislauf (Herz, Aorta, Hohlvene) und Abwehr (Milz, Thymus-Lappen,
+  Brustmilchgang).
