@@ -119,7 +119,7 @@ blocks:
               fürs Urteilen: Ein **Fakt** lässt sich mit einer Quelle prüfen. Eine **Wertung** sagt, was jemand für richtig oder
               wichtig hält.
           - type: table
-            caption: "Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin; 2024 Stand 25. September)"
+            caption: "Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin 15/2024 und 39/2024; 2024 Stand 25. September)"
             header: [Jahr, Fälle]
             rowHeaders: true
             rows:
@@ -188,7 +188,7 @@ blocks:
         id: impfstoff-aussagen
         text: Welche Aussagen über Impfstoffe stimmen?
         options:
-          - text: Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile oder abgetötete Erreger.
+          - text: Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile, abgetötete Erreger oder entschärfte Giftstoffe.
             correct: true
             info: Richtig. Er kann sich nicht vermehren.
           - text: Eine Impfung ist die Krankheit in klein, darum bekommt man davon Beschwerden wie bei der Krankheit.

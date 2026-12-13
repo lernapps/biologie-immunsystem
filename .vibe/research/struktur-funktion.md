@@ -19,8 +19,8 @@ Stand: Musterseite. „Stelle“ ist der Abschnitt der Seite, „Übung“ die A
 | Teil | Bau | Funktion | Grund (weil …, darum …) | Stelle im Text | Übung |
 |---|---|---|---|---|---|
 | Zellwand (Bakterium) | feste Hülle außen um die Zelle | gibt Form und Halt | weil innen Flüssigkeit drückt, darum braucht die Zelle eine feste Wand; sie wird beim Teilen neu aufgebaut | „Wo ein Antibiotikum ansetzt“ | zellwand-mittel, zellwand-fresszelle (Kap. 2) |
-| Antibiotikum (Penicillin) | Wirkstoff, der den Aufbau der Zellwand stört | wachsende Bakterien gehen zugrunde | weil nur Bakterien eine Zellwand haben, darum bleiben Körperzellen ungestört | ebenda | zellwand-mittel, rest-antibiotikum |
-| Virus | keine Zelle, keine Zellwand, kein Stoffwechsel | Antibiotikum findet nichts zum Angreifen | weil Angriffspunkt fehlt, darum wirkt es nicht bei Erkältung | ebenda | rest-antibiotikum |
+| Antibiotikum (Penicillin) | Wirkstoff, der den Aufbau der Zellwand stört | wachsende Bakterien gehen zugrunde | weil nur Bakterien eine Zellwand haben, darum bleiben Körperzellen ungestört | ebenda | zellwand-mittel, schleim-farbe |
+| Virus | keine Zelle, keine Zellwand, kein Stoffwechsel | Antibiotikum findet nichts zum Angreifen | weil Angriffspunkt fehlt, darum wirkt es nicht bei Erkältung | ebenda | schleim-farbe |
 | Resistenz | zufällige Veränderung im Erbgut, 1 Bakterium | überlebt das Antibiotikum und teilt sich | weil empfindliche sterben, darum bleiben resistente übrig | „Wie Resistenzen entstehen“ | tabelle-deuten, resistent-fehler, krankenhaus-vorhersage |
 | Erbgut (Marker) | grünes Knäuel in der Zelle | Bauplan | nur benannt, nicht geübt; Erklärung in Kapitel 2 (Erkennung) / #403 | Bild | – (Lücke bewusst: Bau/Funktion vom Erbgut gehört zu #403) |
 

@@ -182,7 +182,7 @@ blocks:
           - text: Mia hat Mumps und Röteln gerade, weil dagegen keine Antikörper da sind.
             correct: false
             info: Dass keine Antikörper da sind, heißt nur, dass ihr Körper diese Viren nicht kennt.
-          - text: Mia hatte Masern. Gegen Mumps und Röteln ist sie nicht geschützt.
+          - text: Mias Abwehr kennt das Masernvirus, durch Krankheit oder Impfung. Gegen Mumps und Röteln ist sie nicht geschützt.
             correct: true
             info: Richtig. Ihre Abwehr kennt nur das Masernvirus, für die anderen gibt es noch kein Fahndungsfoto.
         explanation: Antikörper passen nur zu einem Antigen. Der Test zeigt, welche Erreger die Abwehr kennt.

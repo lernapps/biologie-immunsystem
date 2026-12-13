@@ -167,19 +167,19 @@ blocks:
             info: Richtig. In der Schale mit 2 Tagen überleben 2 empfindliche Bakterien und vermehren sich wieder.
         explanation: Die kurze Einnahme lässt empfindliche Bakterien überleben. Die resistenten bleiben in beiden Fällen.
       - type: single-choice
-        id: abstrich-befund
-        text: "Lena hustet seit vier Tagen, Tarik hat Halsschmerzen. Ein Test zeigt bei Tarik Bakterien im Hals, bei Lena nicht. Die Ärztin verschreibt einem von beiden ein Antibiotikum. Wem, und warum?"
+        id: schleim-farbe
+        text: "Karims Opa sagt über Lenas Husten: „Der Schleim ist grün, also sind es Bakterien, also braucht sie ein Antibiotikum.“ Was ist dazu richtig?"
         options:
-          - text: Beiden, denn Husten und Halsschmerzen sind immer ein sicheres Zeichen für Bakterien.
-            correct: false
-            info: Husten und Halsschmerzen haben oft Viren als Ursache. Dagegen hilft kein Antibiotikum.
-          - text: Lena, denn ihr Husten dauert schon vier Tage, das spricht für Bakterien.
-            correct: false
-            info: Dass ein Husten lange dauert, beweist keine Bakterien. Entscheidend ist, was der Test zeigt.
-          - text: Tarik, denn bei ihm wurden Bakterien nachgewiesen, und nur gegen die wirkt es.
+          - text: Die Farbe sagt nicht sicher, ob Bakterien oder Viren die Ursache sind. Das muss die Ärztin klären.
             correct: true
-            info: Richtig. Das Antibiotikum setzt an Teilen der Bakterien an. Bei Lena gibt es nichts zum Angreifen.
-        explanation: Antibiotika wirken nur bei Bakterien. Darum wird erst geprüft, ob Bakterien die Ursache sind.
+            info: Richtig. Grüner Schleim kommt auch bei Virusinfekten vor. Ein Antibiotikum hilft nur bei Bakterien.
+          - text: Grüner Schleim zeigt immer Bakterien an, darum ist ein Antibiotikum richtig.
+            correct: false
+            info: Die Farbe sagt nichts Sicheres über die Ursache. Viele Virusinfekte machen auch grünen Schleim.
+          - text: Grüner Schleim zeigt immer Viren an, darum hilft ein Antibiotikum nie.
+            correct: false
+            info: Auch das lässt sich an der Farbe nicht erkennen. Bakterien können ebenfalls die Ursache sein.
+        explanation: Ein Antibiotikum passt nur, wenn Bakterien die Ursache sind. Die Farbe des Schleims verrät das nicht sicher.
       - type: single-choice
         id: resistent-fehler
         text: "Tarik sagt: „Meine Bakterien haben sich an das Antibiotikum gewöhnt. Darum wirkt es nicht mehr.“ Was ist an diesem Satz falsch?"
