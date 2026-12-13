@@ -136,8 +136,8 @@ Seite kennen.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird. – Richtig. Ohne schlagende Härchen kommt der Schleim mit den Erregern nicht mehr voran, und eine Infektion wird wahrscheinlicher.
-  - ✗ Der Schleim fließt ohne Härchen schneller ab, weil nichts mehr den Schleim bremst. – Die Härchen sind es, die den Schleim bewegen. Ohne sie bleibt er liegen.
-  - ✗ Husten ersetzt die Härchen ganz, darum ändert sich für das Kind nichts. – Husten kann helfen, ersetzt aber den ständigen Abtransport durch die Härchen nicht.
+  - ✗ Der Schleim fließt ohne Härchen schneller ab, weil nichts mehr ihn bremst und die Erreger rasch weggespült werden. – Die Härchen sind es, die den Schleim bewegen. Ohne sie bleibt er liegen.
+  - ✗ Husten ersetzt die Härchen ganz, darum ändert sich für das Kind im Ergebnis nichts. – Husten kann helfen, ersetzt aber den ständigen Abtransport durch die Härchen nicht.
 - Lösung: Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird.
 - Erklärung: Der Bau bestimmt die Aufgabe. Flimmerhärchen schlagen den Schleim mit den Erregern weg. Fällt das aus, bleiben die Erreger länger.
 - Link: [../?via=tutor#flimmer-gelaehmt](../?via=tutor#flimmer-gelaehmt)

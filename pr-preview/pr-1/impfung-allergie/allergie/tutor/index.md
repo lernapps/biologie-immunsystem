@@ -84,6 +84,8 @@ eine Ärztin oder ein Arzt verordnet, zum Beispiel Antihistaminika. Sie blockier
 
 - **Allergen**: Ein harmloser Stoff, auf den die Abwehr bei einer Allergie reagiert, zum Beispiel Pollen.
 
+- **Antihistaminikum**: Ein Medikament, das die Wirkung von Histamin blockiert und so die Beschwerden einer Allergie lindert.
+
 - **Histamin**: Ein Botenstoff aus Mastzellen. Er löst Niesen, Schnupfen, Juckreiz und Schwellung aus.
 
 **Merke: Merke**
@@ -110,10 +112,10 @@ Fahndungsfotos, die Impfung und die Allergie. Die Klasse 9b ist längst wieder g
 - Aufgabe: Ein Medikament blockiert die Wirkung von Histamin. Ida nimmt es vor dem Pollenflug. Was geschieht beim Zweitkontakt mit Pollen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Pollen binden an IgE, und die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus. – Richtig. Die Reaktion der Abwehr läuft ab, doch das Histamin kann nicht mehr wirken.
-  - ✗ Die Mastzellen geben kein Histamin mehr ab, weil die IgE verschwinden. – Das Medikament blockiert das Histamin, nicht die IgE oder die Mastzellen.
-  - ✗ Die Allergie ist geheilt, denn die Abwehr erkennt die Pollen nicht mehr. – Die Abwehr erkennt die Pollen weiter. Nur die Folgen werden schwächer.
-- Lösung: Die Pollen binden an IgE, und die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus.
+  - ✓ Die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus. – Richtig. Die Reaktion der Abwehr läuft ab, doch das Histamin kann nicht mehr wirken.
+  - ✗ Die Mastzellen geben kein Histamin mehr ab, weil die IgE nach dem Medikament verschwunden sind. – Das Medikament blockiert das Histamin, nicht die IgE oder die Mastzellen.
+  - ✗ Die Allergie ist geheilt, denn die Abwehr erkennt die Pollen dauerhaft nicht mehr. – Die Abwehr erkennt die Pollen weiter. Nur die Folgen werden schwächer.
+- Lösung: Die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus.
 - Erklärung: Histamin löst die Beschwerden aus. Wird es blockiert, bleiben sie weitgehend aus.
 - Link: [../?via=tutor#antihistaminikum](../?via=tutor#antihistaminikum)
 
@@ -122,10 +124,10 @@ Fahndungsfotos, die Impfung und die Allergie. Die Klasse 9b ist längst wieder g
 - Aufgabe: Ida fragt, warum ein Antibiotikum nicht gegen ihren Heuschnupfen hilft. Was ist die richtige Antwort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Pollen sind Viren, und Antibiotika wirken nur gegen Bakterien. – Pollen sind keine Erreger, sondern Samen von Pflanzen. Sie sind harmlos.
-  - ✓ Es gibt keinen Bakterien-Erreger. Die Abwehr reagiert auf harmlose Pollen. – Richtig. Ein Antibiotikum setzt an Bakterien an. Bei der Allergie gibt es nichts zu bekämpfen.
-  - ✗ Das Antibiotikum erreicht die Mastzellen im Gewebe nicht. – Es liegt nicht am Weg im Körper. Es fehlt der Angriffspunkt, die Bakterien.
-- Lösung: Es gibt keinen Bakterien-Erreger. Die Abwehr reagiert auf harmlose Pollen.
+  - ✗ Pollen sind Viren, und Antibiotika wirken nur gegen Bakterien, aber nicht gegen Viren. – Pollen sind Blütenstaub und keine Erreger. Sie sind harmlos.
+  - ✓ Es gibt keine Bakterien als Ursache. Die Abwehr reagiert auf harmlosen Blütenstaub. – Richtig. Ein Antibiotikum setzt an Bakterien an. Bei der Allergie gibt es nichts zu bekämpfen.
+  - ✗ Das Antibiotikum erreicht die Mastzellen nicht, weil sie tief im Gewebe sitzen. – Es liegt nicht am Weg im Körper. Es fehlt der Angriffspunkt, die Bakterien.
+- Lösung: Es gibt keine Bakterien als Ursache. Die Abwehr reagiert auf harmlosen Blütenstaub.
 - Erklärung: Antibiotika wirken gegen Bakterien. Eine Allergie ist eine Fehlreaktion der Abwehr auf Harmloses.
 - Link: [../?via=tutor#antibiotikum-heuschnupfen](../?via=tutor#antibiotikum-heuschnupfen)
 

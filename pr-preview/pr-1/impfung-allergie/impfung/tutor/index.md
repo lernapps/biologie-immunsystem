@@ -80,7 +80,7 @@ Körperzellen lesen ihn und stellen das Antigen her. Ein Impfstoff löst die Kra
 #### Passive Impfung
 
 Bei der **passiven Impfung** bekommt der Körper fertige Antikörper gespritzt, zum Beispiel gegen Tetanus oder
-Tollwut. Das hilft sofort, weil die Antikörper schon da sind. Der Körper hat sie aber nicht selbst gebildet.
+Tollwut, eine Virus-Krankheit nach Tierbiss. Das hilft sofort, weil die Antikörper schon da sind. Der Körper hat sie aber nicht selbst gebildet.
 Er hat darum keine Gedächtniszellen, und die gespritzten Antikörper werden nach Wochen bis Monaten abgebaut.
 Der Schutz hält also nur kurz.
 
@@ -141,10 +141,10 @@ Harmlosem, etwa nach Pollen. Das ist eine Allergie, die du auf der nächsten Sei
 - Aufgabe: Ein Kind wird von einem Tier gebissen, das Tollwut haben könnte. Es bekommt nur fertige Antikörper gespritzt. Ist es sechs Monate später noch geschützt, und wie wäre es nach einer aktiven Impfung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, die fertigen Antikörper sind abgebaut. Nach aktiver Impfung bleiben Gedächtniszellen. – Richtig. Passiver Schutz hält nur Wochen bis Monate, aktiver baut ein Gedächtnis auf.
-  - ✗ Ja, denn gespritzte Antikörper bleiben ein Leben lang im Blut. – Fertige Antikörper werden nach Wochen bis Monaten abgebaut.
-  - ✗ Ja, denn der Körper bildet nach den fertigen Antikörpern selbst Gedächtniszellen. – Ohne Impfstoff sieht die Abwehr kein Antigen und bildet kein Gedächtnis.
-- Lösung: Nein, die fertigen Antikörper sind abgebaut. Nach aktiver Impfung bleiben Gedächtniszellen.
+  - ✓ Nein, die Antikörper sind abgebaut. Aktive Impfung bildet dagegen Gedächtniszellen. – Richtig. Passiver Schutz hält nur Wochen bis Monate, aktiver baut ein Gedächtnis auf.
+  - ✗ Ja, denn gespritzte Antikörper bleiben ein Leben lang im Blut und schützen weiter. – Fertige Antikörper werden nach Wochen bis Monaten abgebaut.
+  - ✗ Ja, denn der Körper bildet nach den fertigen Antikörpern selbst Gedächtniszellen dazu. – Ohne Impfstoff sieht die Abwehr kein Antigen und bildet kein Gedächtnis.
+- Lösung: Nein, die Antikörper sind abgebaut. Aktive Impfung bildet dagegen Gedächtniszellen.
 - Erklärung: Passiv schützt sofort und kurz, aktiv baut ein Gedächtnis auf und schützt lange.
 - Link: [../?via=tutor#tollwut-halbjahr](../?via=tutor#tollwut-halbjahr)
 

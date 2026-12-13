@@ -60,7 +60,7 @@ Interaktiv: Ein Körperumriss von vorn zeigt die Organe der Abwehr: Lymphknoten 
 
 Die Abwehrzellen entstehen und reifen in **Knochenmark** und **Thymus**. Sie treffen Erreger in den **Lymphknoten**
 und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Das **Knochenmark** liegt weich im Inneren von Becken- und Oberschenkelknochen. Dort entstehen die Blutzellen, auch die
-Abwehrzellen, und B-Zellen reifen heran. Es liegt im Knochen, weil es dort gut geschützt ist. Der **Thymus** liegt hinter
+Abwehrzellen, und B-Zellen reifen heran. Es liegt geschützt im Knochen. Der **Thymus** liegt hinter
 dem Brustbein, dort reifen T-Zellen und werden darauf geprüft, dass sie den eigenen Körper nicht angreifen.
 **Lymphknoten** sitzen am Hals, in den Achseln und in den Leisten. Die **Milz** liegt links oben im Bauch: Blut fließt
 durch sie, und Abwehrzellen prüfen es auf Erreger. Der Lymphknoten filtert also Lymphe, die Milz filtert Blut.
@@ -87,7 +87,7 @@ abgeben. Ein anderer Teil wird zu **Gedächtniszellen**, die dieselbe Antenne tr
 B-Zellen zu Hilfe, Killer-T-Zellen zerstören Körperzellen, in denen sich Viren vermehren. Sie erkennen
 diese Zellen an Bruchstücken des Erregers auf der Oberfläche. Antikörper kommen in die Zellen nicht hinein.
 
-Die **Lymphe** ist eine Flüssigkeit aus dem Gewebe, die durch Lymphbahnen zum Blut zurückfließt. In den **Lymphknoten** fließt sie durch kleine Kammern voller Abwehrzellen. Weil dort viele Zellen auf
+Die **Lymphe** ist eine Flüssigkeit aus dem Gewebe, die durch Lymphbahnen zum Blut zurückfließt. In den **Lymphknoten** fließt sie durch kleine Kammern voller Abwehrzellen. Die Lymphe vom Bein fließt durch die Leistenknoten. Weil dort viele Zellen auf
 engem Raum liegen, treffen Erreger schnell auf passende Zellen. Bei einer Infektion schwellen sie an, weil
 sich dort Abwehrzellen vermehren. Die **Milz** liegt links oben im Bauch. Blut fließt durch sie, und Abwehrzellen prüfen es dort auf Erreger.
 
@@ -147,10 +147,10 @@ Foto vorab zeigt, lernst du im nächsten Kapitel: bei der Impfung.
 - Aufgabe: Ein Test zeigt bei Mia Antikörper gegen Masernviren, aber keine gegen Mumps- und Rötelnviren. Was darf man daraus schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Mia ist gegen alle drei Viren geschützt, weil Antikörper gegen Viren allgemein wirken. – Antikörper passen nur zu einem Antigen. Die Masern-Antikörper schützen nicht vor Mumps oder Röteln.
-  - ✗ Mia hat Mumps und Röteln gerade, weil dagegen keine Antikörper da sind. – Dass keine Antikörper da sind, heißt nur, dass ihr Körper diese Viren nicht kennt.
-  - ✓ Mias Abwehr kennt das Masernvirus, durch Krankheit oder Impfung. Gegen Mumps und Röteln ist sie nicht geschützt. – Richtig. Ihre Abwehr kennt nur das Masernvirus, für die anderen gibt es noch kein Fahndungsfoto.
-- Lösung: Mias Abwehr kennt das Masernvirus, durch Krankheit oder Impfung. Gegen Mumps und Röteln ist sie nicht geschützt.
+  - ✗ Mia ist gegen alle drei Viren geschützt, weil Antikörper gegen Viren ganz allgemein wirken. – Antikörper passen nur zu einem Antigen. Die Masern-Antikörper schützen nicht vor Mumps oder Röteln.
+  - ✗ Mia hat Mumps und Röteln wohl gerade jetzt, weil dagegen keine Antikörper im Blut da sind. – Dass keine Antikörper da sind, heißt nur, dass ihr Körper diese Viren nicht kennt.
+  - ✓ Mias Abwehr kennt das Masernvirus, gegen Mumps und Röteln ist sie wohl nicht geschützt. – Richtig. Ihre Abwehr kennt nur das Masernvirus, für die anderen gibt es noch kein Fahndungsfoto.
+- Lösung: Mias Abwehr kennt das Masernvirus, gegen Mumps und Röteln ist sie wohl nicht geschützt.
 - Erklärung: Antikörper passen nur zu einem Antigen. Der Test zeigt, welche Erreger die Abwehr kennt.
 - Link: [../?via=tutor#antikoerper-test](../?via=tutor#antikoerper-test)
 
@@ -183,10 +183,10 @@ Foto vorab zeigt, lernst du im nächsten Kapitel: bei der Impfung.
 - Aufgabe: Tarik hat eine entzündete Stelle am Fuß. Nach zwei Tagen sind bei ihm Knoten in der Leiste geschwollen. Warum gerade dort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Erreger wandern zuerst in die Leiste und entzünden dort die Haut. – Die Erreger sitzen am Fuß. Die Schwellung in der Leiste kommt von Abwehrzellen.
-  - ✓ Die Lymphe vom Fuß fließt durch die Leistenknoten, dort treffen Erreger auf Abwehrzellen, die sich vermehren. – Richtig. Die Lymphknoten sind Filterstationen, und die Leistenknoten liegen auf dem Weg der Lymphe vom Bein.
-  - ✗ Die Leiste liegt über dem Knochenmark, das die Knochen anschwellen lässt. – Das Knochenmark liegt in den Knochen und lässt nichts anschwellen. Die Knoten sind Lymphknoten.
-- Lösung: Die Lymphe vom Fuß fließt durch die Leistenknoten, dort treffen Erreger auf Abwehrzellen, die sich vermehren.
+  - ✗ Die Erreger wandern zuerst in die Leiste und entzünden dort die Haut und auch die Knoten. – Die Erreger sitzen am Fuß. Die Schwellung in der Leiste kommt von Abwehrzellen.
+  - ✓ Die Lymphe vom Bein fließt durch die Leistenknoten, dort vermehren sich Abwehrzellen. – Richtig. Die Lymphknoten sind Filterstationen, und die Leistenknoten liegen auf dem Weg der Lymphe vom Bein.
+  - ✗ Die Leiste liegt über dem Knochenmark, das bei Entzündungen anschwellen kann. – Das Knochenmark liegt in den Knochen und lässt nichts anschwellen. Die Knoten sind Lymphknoten.
+- Lösung: Die Lymphe vom Bein fließt durch die Leistenknoten, dort vermehren sich Abwehrzellen.
 - Erklärung: Lymphknoten liegen an den Wegen der Lymphe. Dort schwillt es an, wo die Lymphe aus dem betroffenen Bereich vorbeifließt.
 - Link: [../?via=tutor#lymphknoten-leiste](../?via=tutor#lymphknoten-leiste)
 

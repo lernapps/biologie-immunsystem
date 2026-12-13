@@ -99,8 +99,8 @@ Interaktiv: Die Kurve zeigt über der Zeit, wie eine Infektion verläuft. Nach d
 
 Nach der Ansteckung merkst du nichts: Die Erreger müssen sich erst vermehren, bis es so viele sind,
 dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Sie dauert bei einer Erkältung meist
-1 bis 3 Tage, bei Grippe 1 bis 2. Ansteckend ist man, sobald man Erreger abgibt. Das ist schon ein bis zwei
-Tage vor den ersten Beschwerden so. So
+1 bis 3 Tage, bei Grippe 1 bis 2. Ansteckend ist man, sobald man Erreger abgibt. Das ist schon etwa einen
+Tag vor den ersten Beschwerden so. So
 breitet sich eine Welle auch aus, wenn man Kranke nach Hause schickt: Wer sich schon angesteckt hat, merkt
 es erst Tage später. Die **Infektionskurve** zeigt den Ablauf als Schema ohne Zahlen. Das schraffierte Band beginnt bei der Ansteckung. Warum das Fieber
 steigt, siehst du im Kapitel „Die Abwehr des Körpers“.
@@ -158,7 +158,7 @@ du auf der nächsten Seite.
 - Aufgabe: Im Labor wächst ein unbekannter Erreger in einer Schale mit reiner Nährlösung, ganz ohne Körperzellen, und seine Zahl verdoppelt sich jede Stunde. Was kannst du daraus schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es ist ein Virus, denn Viren vermehren sich in jeder Nährlösung, auch ohne Körperzellen. – Viren haben keinen eigenen Stoffwechsel. Ohne Körperzellen können sie sich nicht vermehren.
+  - ✗ Es ist ein Virus, denn Viren vermehren sich in jeder Nährlösung, auch ganz ohne Körperzellen. – Viren haben keinen eigenen Stoffwechsel. Ohne Körperzellen können sie sich nicht vermehren.
   - ✓ Es ist kein Virus, denn nur ein Erreger mit eigenem Stoffwechsel wächst ohne Körperzellen. – Richtig. Ein Bakterium hat alles Nötige selbst, so wie auch Pilze oder Einzeller. Ein Virus braucht Körperzellen.
   - ✗ Man kann nichts schließen, denn beide Erreger vermehren sich überall gleich. – Der Unterschied liegt im Stoffwechsel. Bakterien brauchen keine Körperzelle, Viren schon.
 - Lösung: Es ist kein Virus, denn nur ein Erreger mit eigenem Stoffwechsel wächst ohne Körperzellen.
@@ -170,10 +170,10 @@ du auf der nächsten Seite.
 - Aufgabe: Ein Labor zählt Erreger auf Händen. Welche Aussage passt zu den Messwerten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wasser allein entfernt fast alle Erreger, Seife ist nur Gewohnheit. – Mit Wasser allein bleiben im Beispiel 400 000 Erreger auf der Hand.
-  - ✗ Kurz zu spülen genügt, solange die Hände danach nicht mehr nass sind. – Nach 5 Sekunden sind noch 400 000 Erreger da. Die Dauer und die Seife machen den Unterschied.
-  - ✓ Mit Seife und genug Zeit bleiben viel weniger Erreger, kurzes Spülen entfernt kaum welche. – Richtig. Darum rät das BIÖG zu 20 bis 30 Sekunden mit Seife.
-- Lösung: Mit Seife und genug Zeit bleiben viel weniger Erreger, kurzes Spülen entfernt kaum welche.
+  - ✗ Wasser allein entfernt fast alle Erreger, Seife ist nur Gewohnheit und Aufwand. – Mit Wasser allein bleiben im Beispiel 400 000 Erreger auf der Hand.
+  - ✗ Kurz zu spülen genügt, solange die Hände danach gründlich abgetrocknet werden. – Nach 5 Sekunden sind noch 400 000 Erreger da. Die Dauer und die Seife machen den Unterschied.
+  - ✓ Seife und genug Zeit entfernen viel mehr Erreger als kurzes Spülen mit Wasser. – Richtig. Darum rät das BIÖG zu 20 bis 30 Sekunden mit Seife.
+- Lösung: Seife und genug Zeit entfernen viel mehr Erreger als kurzes Spülen mit Wasser.
 - Erklärung: Wie gründlich man wäscht, entscheidet, wie viele Erreger bleiben. Das ist der Schutz bei der Schmierinfektion.
 - Link: [../?via=tutor#haende-messung](../?via=tutor#haende-messung)
 
