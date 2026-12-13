@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Abwehr des Körpers
 summary: Wie Haut, Schleimhäute und Fresszellen alles Fremde abwehren und wie Antikörper und Gedächtniszellen einen bestimmten Erreger erkennen.
-pages: [recap, unspezifische-abwehr]
+pages: [recap, unspezifische-abwehr, spezifische-abwehr]

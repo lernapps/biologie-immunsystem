@@ -45,12 +45,12 @@
       <use href="#ia-dreieck" transform="translate(26 -28) rotate(180) scale(.8)"/>
       <rect x="-50" y="-19" width="100" height="38" rx="19" fill="#f6c8c4" stroke="#b3261e" stroke-width="3.5" stroke-dasharray="8 5"/>
     </g>
-    <g transform="translate(196 178) rotate(10)">
+    <g transform="translate(194 170) rotate(10)">
       <use href="#ia-dreieck" transform="translate(-14 21) scale(.7)"/>
       <use href="#ia-dreieck" transform="translate(14 21) scale(.7)"/>
       <rect x="-34" y="-13" width="68" height="26" rx="13" fill="#f6c8c4" stroke="#b3261e" stroke-width="3" stroke-dasharray="6 4"/>
     </g>
-    <path d="M124 140 C118 164 132 176 153 176" fill="none" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
+    <path d="M124 140 C118 160 132 168 151 168" fill="none" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
     <line x1="180" y1="222" x2="180" y2="259" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
     <use href="#ia-abwehr"/>
   </g>

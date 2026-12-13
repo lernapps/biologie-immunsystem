@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Impfung und Allergie
+summary: Wie eine Impfung der Abwehr ein Fahndungsfoto zeigt und wie eine Allergie entsteht, wenn die Abwehr Harmloses jagt.
+pages: [impfung, allergie]

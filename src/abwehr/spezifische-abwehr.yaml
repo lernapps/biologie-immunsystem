@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Spezifische Immunabwehr
+description: "Erklären, wie Antikörper und Gedächtniszellen einen bestimmten Erreger erkennen und unschädlich machen."
+competencies: [spezifische-abwehr]
+scope: |
+  Die spezifische Abwehr richtet sich gegen einen bestimmten Erreger. Antigene sind Merkmale (Eiweiße) auf der Oberfläche des Erregers. Antikörper sind Y-förmige Eiweiße, deren Enden nach dem Schlüssel-Schloss-Prinzip nur zu einem Antigen passen. Sie töten nicht selbst, sondern blockieren, verklumpen und markieren Erreger für Fresszellen. B-Zellen reifen im Knochenmark und werden zu Plasmazellen, die Antikörper herstellen, und zu Gedächtniszellen. T-Zellen reifen im Thymus; Killer-T-Zellen töten Körperzellen, in denen sich Viren vermehren. Lymphknoten und Milz filtern Lymphe und Blut. Gedächtniszellen erkennen denselben Erreger beim zweiten Mal sofort, darum erkrankt man an manchen Krankheiten nur einmal. Der Verlauf der Antikörper ist ein Schema ohne Zahlen.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Mia hatte als Kleinkind Masern. Masern bekommt sie nie wieder, aber jeden Winter wieder Schnupfen. Warum
+          erkennt ihr Körper die einen Erreger wieder und die anderen nicht? Die Fresszellen räumen alles Fremde weg, doch
+          für bestimmte Erreger gibt es eine **Spezialeinheit mit Fahndungsfotos**. Nach dieser Seite kannst du erklären,
+          wie Antikörper und Gedächtniszellen einen bestimmten Erreger erkennen und unschädlich machen.
+  - type: section
+    id: einstieg
+    title: Wo die Spezialeinheit sitzt
+    blocks:
+      - type: vue-component
+        component: KoerperumrissAbwehr
+        props:
+          alt: "Körperumriss von vorn. Die Ebene Abwehr zeigt Lymphknoten am Hals, in den Achseln und in den Leisten, die Milz links oben im Bauch, den Thymus hinter dem Brustbein und das Knochenmark in Becken und Oberschenkeln, verbunden durch Lymphbahnen."
+          legend: Ebenen des Körpers
+          layers:
+            - id: skelett
+              label: Skelett
+            - id: abwehr
+              label: Abwehr
+          shown: [abwehr]
+          status: "Eingeschaltet: {layers}."
+          none: keine Ebene
+        nojs: |
+          Ein Körperumriss von vorn zeigt die Organe der Abwehr: Lymphknoten am Hals, in den Achseln und in den Leisten, die
+          Milz links oben im Bauch, den Thymus hinter dem Brustbein und das Knochenmark in Becken und Oberschenkeln.
+          Lymphbahnen verbinden die Lymphknoten.
+      - type: text
+        text: |
+          Die Abwehrzellen entstehen und reifen in **Knochenmark** und **Thymus**. Sie treffen Erreger in den **Lymphknoten**
+          und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Was die Organe tun, erfährst du
+          gleich.
+  - type: section
+    id: erklaerung
+    title: Erkennen, markieren, merken
+    blocks:
+      - type: section
+        id: antikoerper
+        title: "Antigen und Antikörper: Schlüssel und Schloss"
+        blocks:
+          - type: text
+            text: |
+              Jeder Erreger trägt auf seiner Oberfläche Merkmale aus Eiweiß. Sie heißen **Antigene**. Ein **Antikörper** ist
+              ein Protein in Y-Form. Wie jedes Protein hat er eine feste Form, und die Enden der beiden Y-Arme sind Mulden,
+              die nur zu einem bestimmten Antigen passen, wie ein Schlüssel zu einem Schloss. Darum richtet sich ein
+              Antikörper nur gegen einen Erreger. Der Antikörper tötet ihn nicht selbst. Er blockiert den Erreger,
+              **verklumpt** mehrere Erreger oder **markiert** sie, sodass Fresszellen sie aufnehmen.
+          - type: labelled-figure
+            image: images/antikoerper-schluessel-schloss.svg
+            alt: "Vier Bilder. 1 Ein Erreger mit dreieckigen Antigenen. 2 Ein passender Antikörper bindet mit beiden Armen an zwei Antigene. 3 Ein Antikörper mit runden Enden passt nicht zu den Dreiecken. 4 Viele Antikörper haben Erreger zu einem Klumpen verbunden, eine Fresszelle nimmt ihn auf."
+            caption: Ein Antikörper passt nur zu seinem Antigen.
+            legend: true
+            labels:
+              - { marker: "1", x: 25, y: 25, text: Der Erreger trägt Antigene }
+              - { marker: "2", x: 75, y: 25, text: Der passende Antikörper bindet }
+              - { marker: "3", x: 25, y: 75, text: Ein anderer Antikörper passt nicht }
+              - { marker: "4", x: 75, y: 75, text: Verklumpte Erreger werden aufgenommen }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+      - type: section
+        id: zellen
+        title: "Die Zellen: B-Zellen, T-Zellen, Gedächtnis"
+        blocks:
+          - type: text
+            text: |
+              Dein Körper hat Millionen verschiedener **B-Zellen**, jede mit einem anderen Antikörper als Antenne auf der
+              Oberfläche. Reifen tun sie im Knochenmark. Passt ein Antigen zu einer B-Zelle, vermehrt sich genau diese Zelle.
+              Ein Teil der Nachkommen wird zu **Plasmazellen**, den Antikörperfabriken, die viele Antikörper ins Blut
+              abgeben. Ein anderer Teil wird zu **Gedächtniszellen**. **T-Zellen** reifen im Thymus. T-Helferzellen rufen
+              B-Zellen zu Hilfe, Killer-T-Zellen zerstören Körperzellen, in denen sich Viren vermehren, weil Antikörper
+              dorthin nicht kommen.
+          - type: text
+            text: |
+              In den **Lymphknoten** fließt die Lymphe durch kleine Kammern voller Abwehrzellen. Weil dort viele Zellen auf
+              engem Raum liegen, treffen Erreger schnell auf passende Zellen. Bei einer Infektion schwellen sie an, weil
+              sich dort Abwehrzellen vermehren. Die **Milz** filtert auf ähnliche Weise das Blut.
+      - type: section
+        id: gedaechtnis
+        title: Das Gedächtnis
+        blocks:
+          - type: text
+            text: |
+              Gedächtniszellen leben Jahre bis Jahrzehnte. Trifft der Körper denselben Erreger wieder, erkennen sie ihn sofort.
+              Es entstehen schneller und mehr Antikörper als beim ersten Mal, und der Erreger wird beseitigt, bevor er dich
+              krank macht. So bekommst du manche Krankheiten, etwa Masern, nur einmal. Schnupfen oder Grippe kommen dagegen
+              wieder. Grippeviren verändern ihre Oberfläche laufend, und Schnupfen machen sehr viele verschiedene Viren.
+              Ein neues Antigen passt nicht zum alten Fahndungsfoto.
+          - type: vue-component
+            component: InfektionsKurve
+            props:
+              alt: "Schema über der Zeit ohne Zahlen. Die Erreger steigen und fallen. Die Antikörper steigen verzögert und bleiben erhöht. Bei der zweiten Infektion steigen die Antikörper schneller und höher, die Erreger bleiben niedrig."
+              legend: Ebenen der Infektionskurve
+              layers:
+                - id: erreger
+                  label: Erreger
+                  description: "steigen nach der Ansteckung, erreichen einen Gipfel und fallen"
+                - id: fieber
+                  label: Fieber
+                  description: "steigt, wenn die Abwehr arbeitet, und fällt wieder"
+                - id: antikoerper
+                  label: Antikörper
+                  description: "steigen verzögert nach den Erregern und bleiben danach erhöht"
+                - id: gedaechtnis
+                  label: Gedächtniszellen
+                  description: "bleiben nach der Infektion und erkennen den Erreger wieder"
+                - id: zweit
+                  label: Zweite Infektion
+                  description: "derselbe Erreger später: Antikörper steigen schneller und höher, die Erreger bleiben niedrig"
+              shown: [erreger, antikoerper]
+              incubationLabel: Inkubationszeit
+              symptomsLabel: erste Beschwerden
+              timeLabel: Zeit
+              levelLabel: Menge oder Stärke
+              status: "Eingeschaltet: {layers}."
+              none: keine Ebene
+            nojs: |
+              Die Kurve zeigt über der Zeit die erste und eine zweite Infektion mit demselben Erreger. Beim ersten Mal steigen die
+              Antikörper erst verzögert nach den Erregern. Bei der zweiten Infektion steigen sie schneller und höher, weil Gedächtniszellen
+              den Erreger wiedererkennen, und die Erreger bleiben niedrig. Die Kurve ist ein Schema ohne Zahlenwerte.
+      - type: definition
+        term: Antigen
+        explanation: Ein Merkmal aus Eiweiß auf der Oberfläche eines Erregers, an dem die Abwehr ihn erkennt.
+      - type: definition
+        term: Antikörper
+        explanation: Ein Y-förmiges Protein, das genau zu einem Antigen passt und den Erreger blockiert, verklumpt oder markiert.
+      - type: definition
+        term: Gedächtniszelle
+        explanation: Eine Abwehrzelle, die nach einer Infektion bleibt und denselben Erreger später sofort wiedererkennt.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Antikörper töten nicht selbst. Sie passen nur zu einem Antigen und machen Erreger unschädlich oder für Fresszellen sichtbar. Gedächtniszellen sorgen dafür, dass die Abwehr beim zweiten Mal schneller ist.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: zellen-zuordnen
+        text: Was tut welche Zelle der Abwehr?
+        pairs:
+          - left: Plasmazelle
+            right: stellt viele Antikörper her
+          - left: Gedächtniszelle
+            right: bleibt nach der Infektion und erkennt denselben Erreger wieder
+          - left: Killer-T-Zelle
+            right: zerstört Körperzellen, in denen sich Viren vermehren
+          - left: Fresszelle
+            right: nimmt markierte und verklumpte Erreger auf
+        explanation: Die Spezialeinheit arbeitet arbeitsteilig. Plasmazellen stellen Antikörper her, Gedächtniszellen merken sich den Erreger, Killer-T-Zellen erreichen Viren in Zellen.
+      - type: single-choice
+        id: masern-mumps
+        text: Mia hat Antikörper gegen Masernviren im Blut. Jetzt steckt sie sich mit Mumpsviren an. Schützen die Masern-Antikörper sie vor Mumps?
+        options:
+          - text: Ja, denn beide Erreger sind Viren, und Antikörper wirken gegen alle Viren.
+            correct: false
+            info: Antikörper wirken nicht gegen alle Viren. Jeder passt nur zu einem Antigen.
+          - text: Ja, aber nur halb so stark wie gegen Masern.
+            correct: false
+            info: Es gibt kein halbes Passen. Das Antigen eines anderen Virus passt nicht in die Mulde.
+          - text: Nein, denn das Mumpsvirus trägt ein anderes Antigen, und es passt nicht in die Bindestelle.
+            correct: true
+            info: Richtig. Wie ein Schlüssel nur in sein Schloss passt, bindet ein Antikörper nur sein Antigen.
+        explanation: Die Form der Bindestelle passt nur zu einem Antigen. Gegen Mumps muss der Körper eigene Antikörper bilden.
+      - type: single-choice
+        id: zweite-infektion
+        text: Bei einer zweiten Infektion mit demselben Erreger bemerkt man oft nichts. Wie kommt das?
+        options:
+          - text: Die Antikörper der ersten Infektion töten die neuen Erreger sofort.
+            correct: false
+            info: Antikörper töten nicht selbst. Das Entscheidende ist, dass der Körper den Erreger wiedererkennt.
+          - text: Gedächtniszellen erkennen den Erreger sofort, und schnell entstehen viele Antikörper.
+            correct: true
+            info: Richtig. Die Erreger werden beseitigt, bevor sie sich stark vermehren und Beschwerden machen.
+          - text: Die Fresszellen sind beim zweiten Mal stärker geworden.
+            correct: false
+            info: Fresszellen reagieren immer gleich, sie sind unspezifisch. Das Gedächtnis gehört zur spezifischen Abwehr.
+        explanation: Das Gedächtnis macht die Abwehr schneller und stärker. Die Erreger bleiben darum niedrig.
+      - type: single-choice
+        id: grippe-immun
+        text: "Ida sagt: „Ich hatte letzten Winter Grippe, jetzt bin ich ein für alle Mal immun.“ Was stimmt an der Aussage nicht?"
+        options:
+          - text: Antikörper halten immer nur einen Winter, dann sind sie verbraucht.
+            correct: false
+            info: Gedächtniszellen leben Jahre. Das Problem liegt beim Virus, nicht an der Zeit.
+          - text: Grippeviren verändern ihre Oberfläche, darum passen die alten Antikörper oft nicht zu den neuen Viren.
+            correct: true
+            info: Richtig. Das neue Antigen passt nicht zum alten Fahndungsfoto, deshalb ist eine neue Grippeimpfung nötig.
+          - text: Gegen Viren bildet der Körper nie Gedächtniszellen.
+            correct: false
+            info: Auch gegen Viren entstehen Gedächtniszellen, zum Beispiel gegen Masernviren.
+        explanation: Das Gedächtnis erkennt nur dasselbe Antigen. Verändert sich das Virus, hilft es weniger.
+      - type: single-choice
+        id: bindestellen
+        text: Forscher stellen Antikörper her, die nur eine Bindestelle haben statt zwei. Was können diese Antikörper nicht mehr?
+        options:
+          - text: Erreger blockieren, weil das nur mit zwei Armen geht.
+            correct: false
+            info: Ein einzelner Arm kann ein Antigen schon blockieren.
+          - text: Erreger zu Klumpen verbinden, weil dafür ein Arm an jeden von zwei Erregern bindet.
+            correct: true
+            info: Richtig. Verklumpen braucht zwei Arme, einen für jeden Erreger.
+          - text: Antigene erkennen, weil das nur mit der Y-Form geht.
+            correct: false
+            info: Erkennen geschieht an der Bindestelle, und die haben sie.
+        explanation: Zum Verklumpen braucht ein Antikörper zwei Bindestellen. Blockieren und Erkennen gehen auch mit einer.
+  - type: section
+    id: ausblick
+    title: Und wenn man das Fahndungsfoto vorab zeigt?
+    blocks:
+      - type: text
+        text: |
+          Der Körper muss die Krankheit nicht erst durchmachen, um sich ein Fahndungsfoto zu merken. Wie man ihm das
+          Foto vorab zeigt, lernst du im nächsten Kapitel: bei der Impfung.

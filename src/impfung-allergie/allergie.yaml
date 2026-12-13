@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Allergie
+description: "Eine Allergie als Fehlreaktion des Immunsystems beschreiben und mit der Abwehr eines Erregers vergleichen."
+competencies: [allergie]
+scope: |
+  Eine Allergie ist eine überschießende Abwehrreaktion auf einen harmlosen Stoff, ein Allergen wie Pollen, Hausstaubmilbenkot, Tierhaare oder Nüsse. Beim Erstkontakt bildet der Körper IgE-Antikörper, die sich auf Mastzellen setzen (Sensibilisierung, noch ohne Beschwerden). Beim Zweitkontakt binden Allergene an zwei IgE, die Mastzelle schüttet Histamin aus, und es kommt zu Niesen, Schnupfen, Juckreiz und Schwellung. Eine schwere Reaktion (Anaphylaxie) ist ein Notfall: 112 anrufen. Eine Allergie ist nicht ansteckend und keine Infektion. Der Aufbau der Abwehr ist derselbe wie bei Erregern, nur das Ziel ist harmlos.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jedes Frühjahr niest Ida, ihre Augen jucken, die Nase läuft. Tarik, der neben ihr sitzt, merkt nichts. Beide atmen
+          dieselbe Luft mit denselben Pollen. Wie kommt der Unterschied? Nach dieser Seite kannst du eine **Allergie** als
+          Fehlreaktion des Immunsystems beschreiben und mit der Abwehr eines Erregers vergleichen.
+  - type: section
+    id: einstieg
+    title: Erst die Zahlen ansehen
+    blocks:
+      - type: table
+        caption: "Heuschnupfen bei Kindern und Jugendlichen in Deutschland (KiGGS Welle 2, RKI, 2014 bis 2017)"
+        header: [Angabe, Anteil]
+        rowHeaders: true
+        rows:
+          - ["jemals Heuschnupfen gehabt", "11,0 %"]
+          - ["aktuell Heuschnupfen", "8,8 %"]
+      - type: text
+        text: |
+          Etwa jedes zehnte Kind kennt Heuschnupfen. Warum reagiert die Abwehr auf Pollen, die nicht krank machen?
+  - type: section
+    id: erklaerung
+    title: Wenn die Spezialeinheit Harmloses jagt
+    blocks:
+      - type: text
+        text: |
+          Bei einer Allergie richtet sich die Abwehr gegen einen **harmlosen** Stoff, ein **Allergen**, zum Beispiel
+          Pollen, Hausstaubmilbenkot, Tierhaare oder Nüsse. Der Aufbau der Abwehr ist derselbe wie bei Erregern. Nur das Ziel
+          ist falsch: Es gibt nichts Gefährliches zu bekämpfen, und trotzdem kommt die volle Reaktion.
+      - type: labelled-figure
+        image: images/allergie-ablauf.svg
+        alt: "Vier Bilder. 1 Pollen gelangen an die Schleimhaut, eine Abwehrzelle bildet Y-förmige Antikörper. 2 Die Antikörper setzen sich auf eine Mastzelle mit vielen Körnchen. 3 Beim nächsten Kontakt binden Pollen an zwei benachbarte Antikörper auf der Mastzelle. 4 Die Mastzelle gibt ihre Körnchen ab, die Folgen sind Niesen und eine laufende Nase."
+        caption: So entsteht eine Allergie, hier ein Heuschnupfen.
+        legend: true
+        labels:
+          - { marker: "1", x: 25, y: 25, text: "Erstkontakt: Die Abwehr bildet IgE-Antikörper" }
+          - { marker: "2", x: 75, y: 25, text: "IgE sitzen auf Mastzellen, noch ohne Beschwerden" }
+          - { marker: "3", x: 25, y: 75, text: "Zweitkontakt: Pollen binden an zwei IgE" }
+          - { marker: "4", x: 75, y: 75, text: "Die Mastzelle gibt Histamin ab" }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Beim **Erstkontakt** hält die Abwehr das Allergen für gefährlich. Sie bildet **IgE**, eine Sorte Antikörper. Die
+          IgE setzen sich auf **Mastzellen**. Das sind Zellen, die viele Körnchen mit dem Botenstoff **Histamin** gefüllt
+          haben. Man spürt noch nichts. Das ist die **Sensibilisierung**. Beim **Zweitkontakt** binden Allergene an zwei
+          benachbarte IgE auf einer Mastzelle. Das ist das Signal, und die Mastzelle schüttet ihr Histamin aus. Histamin
+          weitet Gefäße und lässt Schleim fließen. Du musst niesen, die Nase läuft, es juckt, und die Schleimhaut schwillt an.
+      - type: text
+        text: |
+          Eine Allergie ist **keine Infektion** und nicht ansteckend. Bei einer schweren Reaktion mit Atemnot oder
+          Schwellung im Gesicht oder Hals ruft man sofort den Notruf **112**. Gegen die Beschwerden gibt es Mittel, die
+          eine Ärztin oder ein Arzt verordnet. Am besten hilft es, das Allergen zu meiden.
+      - type: definition
+        term: Allergie
+        explanation: Eine überschießende Reaktion der Abwehr auf einen harmlosen Stoff.
+      - type: definition
+        term: Allergen
+        explanation: Ein harmloser Stoff, auf den die Abwehr bei einer Allergie reagiert, zum Beispiel Pollen.
+      - type: definition
+        term: Histamin
+        explanation: Ein Botenstoff aus Mastzellen. Er löst Niesen, Schnupfen, Juckreiz und Schwellung aus.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Bei einer Allergie reagiert die Abwehr auf etwas Harmloses. Beim Erstkontakt wird sie vorbereitet, beim Zweitkontakt kommt die Reaktion.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      # ordering+
+      - type: ordering
+        id: allergie-ablauf
+        text: Bringe den Ablauf einer Pollenallergie in die richtige Reihenfolge.
+        items:
+          - Pollen gelangen zum ersten Mal an die Schleimhaut.
+          - Die Abwehr bildet IgE, und die IgE setzen sich auf Mastzellen.
+          - Beim nächsten Pollenflug binden Pollen an zwei IgE auf einer Mastzelle.
+          - Die Mastzelle gibt Histamin ab, und die Nase läuft.
+        explanation: Beim Erstkontakt wird die Abwehr vorbereitet. Die Beschwerden kommen erst beim Zweitkontakt.
+      - type: single-choice
+        id: vergleich-erreger
+        text: Eine Erkältung und eine Pollenallergie lösen beide eine Reaktion der Abwehr aus. Was unterscheidet sie?
+        options:
+          - text: Bei der Allergie fehlen die Antikörper, bei der Erkältung gibt es sie.
+            correct: false
+            info: Bei der Allergie werden Antikörper gebildet, nämlich IgE.
+          - text: Bei der Allergie richtet sich die Reaktion gegen einen harmlosen Stoff, bei der Erkältung gegen einen Erreger.
+            correct: true
+            info: Richtig. Der Ablauf ähnelt sich, nur das Ziel ist bei der Allergie harmlos.
+          - text: Eine Allergie ist ansteckend, eine Erkältung nicht.
+            correct: false
+            info: Eine Erkältung ist ansteckend, eine Allergie nicht.
+        explanation: Die Abwehr arbeitet in beiden Fällen ähnlich. Bei der Allergie ist ihr Ziel harmlos.
+      - type: number
+        id: heuschnupfen-zahl
+        text: In einer Jahrgangsstufe sind 200 Jugendliche. Wie viele davon haben laut der Tabelle oben vermutlich jemals Heuschnupfen gehabt?
+        answer: 22
+        tolerance: 1
+        unit: Jugendliche
+        mistakes:
+          - answer: 18
+            message: Du hast die 8,8 % genommen. Das ist der Anteil derer, die aktuell Heuschnupfen haben. Gefragt ist "jemals".
+        explanation: 11,0 % von 200 sind 22 Jugendliche. Das ist eine Schätzung nach der Studie.
+      - type: single-choice
+        id: zweitkontakt-warum
+        text: Idas erster Pollenflug im Leben verläuft ohne Beschwerden. Im Jahr darauf hat sie heftigen Schnupfen. Wie lässt sich das erklären?
+        options:
+          - text: Die Pollen sind im zweiten Jahr gefährlicher geworden.
+            correct: false
+            info: Pollen sind für alle gleich. Die Abwehr hat sich verändert.
+          - text: Beim ersten Mal wurden IgE gebildet, und sie sitzen auf Mastzellen. Nun lösen die Pollen die Reaktion aus.
+            correct: true
+            info: Richtig. Beim Erstkontakt wurde die Abwehr sensibilisiert, beim Zweitkontakt folgt die Reaktion.
+          - text: Ida hat sich bei Tarik mit der Allergie angesteckt.
+            correct: false
+            info: Eine Allergie ist keine Infektion und kann man nicht bekommen.
+        explanation: Die Sensibilisierung beim Erstkontakt bereitet die spätere Reaktion vor.
+      - type: single-choice
+        id: allergie-fehler
+        text: "Karim sagt: „Wenn ich neben Ida sitze, stecke ich mich bei ihr mit Heuschnupfen an.“ Was ist falsch?"
+        options:
+          - text: Heuschnupfen ist eine Fehlreaktion der Abwehr auf Pollen, keine Infektion. Man kann sich nicht anstecken.
+            correct: true
+            info: Richtig. Es gibt keinen Erreger, der übertragen wird.
+          - text: Man kann sich nur bei Erwachsenen anstecken, nicht bei Kindern.
+            correct: false
+            info: Man kann sich bei niemandem anstecken. Es gibt keinen Erreger.
+          - text: Man steckt sich an, aber erst nach einer Inkubationszeit von einigen Tagen.
+            correct: false
+            info: Eine Inkubationszeit gibt es nur bei Infektionen mit Erregern.
+        explanation: Eine Allergie ist keine Infektion. Sie entsteht in der eigenen Abwehr.
+  - type: section
+    id: ausblick
+    title: Die Stadt ist komplett
+    blocks:
+      - type: text
+        text: |
+          Du hast die ganze Stadt gesehen: Mauern und Tore, die Straßenreinigung, die Spezialeinheit mit den
+          Fahndungsfotos, die Impfung und die Allergie. Die Klasse 9b ist längst wieder gesund.
