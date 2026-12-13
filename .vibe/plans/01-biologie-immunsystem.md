@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 5
-failedChecks: { accessible: 1, app-content-guide: 3, checks-pass: 8, usable-at-360px: 1 }
+prePushFailures: 6
+failedChecks: { accessible: 1, app-content-guide: 3, checks-pass: 11, usable-at-360px: 1 }
 ---
 
 # Plan: biologie-immunsystem, first version

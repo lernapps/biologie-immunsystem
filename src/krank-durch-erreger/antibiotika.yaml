@@ -53,7 +53,7 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: |
-          Ein Bakterium ist eine Zelle mit eigenem Stoffwechsel. Außen liegt eine feste **Zellwand**. Sie gibt der Zelle ihre
+          Ein Bakterium ist eine Zelle mit eigenem Stoffwechsel. Im Inneren liegt das **Erbgut**, der Bauplan der Zelle. Außen liegt eine feste **Zellwand**. Sie gibt der Zelle ihre
           Form und hält sie zusammen, weil im Inneren viel Flüssigkeit nach außen drückt. Wächst das Bakterium und teilt
           sich, baut es die Wand immer neu auf.
       - type: text
@@ -80,7 +80,7 @@ blocks:
       - type: text
         text: |
           Bei jeder Teilung kann sich das Erbgut zufällig verändern. Selten macht eine Veränderung ein Bakterium
-          gegen ein Antibiotikum unempfindlich: Es ist **resistent**. Ohne Antibiotikum hat es keinen Vorteil. Mit
+          gegen ein Antibiotikum unempfindlich: Es ist **resistent**. Auch das ist Zufall. Ohne Antibiotikum hat es keinen Vorteil. Mit
           Antibiotikum sterben die empfindlichen Bakterien, das resistente überlebt und teilt sich weiter. Nicht dein
           Körper wird resistent, sondern die Bakterien.
       - type: text
@@ -88,7 +88,7 @@ blocks:
           In der Schale unten siehst du das vereinfacht: 40 Bakterien, eines davon von Anfang an resistent (die Raute).
           Jeden Tag teilen sich alle. Solange das Antibiotikum genommen wird, sterben 90 von 100 empfindlichen Bakterien am
           Tag, die resistenten nicht. Stelle die Tage der Einnahme ein, starte und gehe Tag für Tag weiter. Vergleiche
-          eine kurze mit einer langen Einnahme. Die Zahlen sind ein Modell, keine Messung.
+          eine kurze mit einer langen Einnahme. Die Zahlen sind ein Modell, keine Messung: In Wirklichkeit ist ein resistentes Bakterium viel seltener als eines von 40. Ein Antibiotikum nimmt man immer so lange, wie die Ärztin es verordnet.
       - type: vue-component
         component: Resistenzspiel
         props:
@@ -153,10 +153,7 @@ blocks:
               - ["2 Tage", "512", "1024"]
               - ["7 Tage", "0", "1024"]
         options:
-          - text: Wer nur 2 Tage einnimmt, bei dem erholen sich auch empfindliche Bakterien wieder.
-            correct: true
-            info: Richtig. In der Schale 2 Tage überleben 2 empfindliche Bakterien und vermehren sich wieder.
-          - text: Die lange Einnahme hat mehr resistente Bakterien erzeugt.
+          - text: Die lange Einnahme hat mehr resistente Bakterien erzeugt als die kurze Einnahme.
             correct: false
             info: In beiden Schalen sind es 1024 resistente Bakterien. Sie waren schon vorher da.
           - text: Die kurze Einnahme hat die Bakterien erst resistent gemacht.
@@ -165,48 +162,51 @@ blocks:
           - text: Nach 2 Tagen Einnahme sind alle Bakterien tot.
             correct: false
             info: An Tag 10 gibt es 512 empfindliche Bakterien, sie haben sich vermehrt.
+          - text: Bei nur 2 Tagen erholen sich auch die empfindlichen Bakterien wieder.
+            correct: true
+            info: Richtig. In der Schale mit 2 Tagen überleben 2 empfindliche Bakterien und vermehren sich wieder.
         explanation: Die kurze Einnahme lässt empfindliche Bakterien überleben. Die resistenten bleiben in beiden Fällen.
       - type: single-choice
-        id: rest-antibiotikum
-        text: Lena hat eine Erkältung. Tarik hat von seiner Mandelentzündung noch Antibiotika übrig und bietet sie ihr an. Was ist richtig?
+        id: abstrich-befund
+        text: "Lena hustet seit vier Tagen, Tarik hat Halsschmerzen. Ein Test zeigt bei Tarik Bakterien im Hals, bei Lena nicht. Die Ärztin verschreibt einem von beiden ein Antibiotikum. Wem, und warum?"
         options:
-          - text: Lena nimmt sie nicht, denn eine Erkältung kommt von Viren, und dagegen wirken Antibiotika nicht.
+          - text: Beiden, denn Husten und Halsschmerzen sind immer ein sicheres Zeichen für Bakterien.
+            correct: false
+            info: Husten und Halsschmerzen haben oft Viren als Ursache. Dagegen hilft kein Antibiotikum.
+          - text: Lena, denn ihr Husten dauert schon vier Tage, das spricht für Bakterien.
+            correct: false
+            info: Dass ein Husten lange dauert, beweist keine Bakterien. Entscheidend ist, was der Test zeigt.
+          - text: Tarik, denn bei ihm wurden Bakterien nachgewiesen, und nur gegen die wirkt es.
             correct: true
-            info: Richtig. Ein Antibiotikum findet am Virus keinen Angriffspunkt. Fremde Antibiotika nimmt man auch deshalb nicht.
-          - text: Lena nimmt sie, denn sie stärken auch das Immunsystem gegen Viren.
-            correct: false
-            info: Antibiotika stärken das Immunsystem nicht. Sie wirken nur gegen Bakterien.
-          - text: Lena nimmt nur die halbe Menge, dann wirkt es auch bei Viren.
-            correct: false
-            info: Auch eine kleine Menge greift keine Viren an. Eine falsche Dosis fördert eher Resistenzen.
-        explanation: Antibiotika wirken nur gegen Bakterien. Bei einer Erkältung helfen sie nicht.
+            info: Richtig. Das Antibiotikum setzt an Teilen der Bakterien an. Bei Lena gibt es nichts zum Angreifen.
+        explanation: Antibiotika wirken nur bei Bakterien. Darum wird erst geprüft, ob Bakterien die Ursache sind.
       - type: single-choice
         id: resistent-fehler
-        text: "Tarik sagt: „Ich habe zu oft Antibiotika genommen. Jetzt ist mein Körper resistent, und sie wirken bei mir nicht mehr.“ Was ist an diesem Satz falsch?"
+        text: "Tarik sagt: „Meine Bakterien haben sich an das Antibiotikum gewöhnt. Darum wirkt es nicht mehr.“ Was ist an diesem Satz falsch?"
         options:
-          - text: Resistent werden die Bakterien. Zufällig unempfindliche überleben und vermehren sich.
+          - text: Bakterien gewöhnen sich nicht. Zufällig unempfindliche überleben und vermehren sich.
             correct: true
-            info: Richtig. Der Körper verändert sich nicht, die Bakterien in ihm schon.
-          - text: Resistenz gibt es nur bei Viren, nicht bei Bakterien.
+            info: Richtig. Die Bakterien verändern sich nicht gezielt. Es bleiben die übrig, die zufällig resistent waren.
+          - text: Das Antibiotikum hat die Bakterien verändert und sie dadurch gezielt resistent gemacht.
             correct: false
-            info: Resistenz bei Bakterien ist das Hauptproblem. Viren haben dafür gar keine Zellwand.
-          - text: Der Körper ist resistent, aber nur bei Kindern, nicht bei Erwachsenen.
+            info: Das Mittel verändert die Bakterien nicht. Es lässt nur die unempfindlichen übrig.
+          - text: Tarik selbst ist resistent geworden, nicht seine Bakterien.
             correct: false
-            info: Der Körper wird nicht resistent, bei keinem Alter.
-        explanation: Eine Resistenz ist eine Eigenschaft der Bakterien. Der Körper bleibt, wie er ist.
+            info: Der Körper wird nicht resistent. Resistent sind die Bakterien.
+        explanation: Resistenz ist eine Eigenschaft einzelner Bakterien, die zufällig entstanden ist. Das Antibiotikum sortiert nur aus.
       - type: single-choice
         id: krankenhaus-vorhersage
         text: Ein Krankenhaus gibt sehr oft Antibiotika, auch bei Erkältungen. Was erwartest du nach einigen Jahren bei den Bakterien dort?
         options:
-          - text: Es gibt mehr resistente Bakterien, weil bei jeder Gabe die empfindlichen sterben und die resistenten bleiben.
-            correct: true
-            info: Richtig. Jede Gabe aussortiert die empfindlichen Bakterien, und die resistenten vermehren sich ungestört.
-          - text: Die Bakterien sterben aus, weil Antibiotika jedes Mal alle töten.
+          - text: Die Bakterien sterben aus, weil Antibiotika bei jeder Gabe wirklich alle Bakterien töten.
             correct: false
             info: Das eine resistente Bakterium überlebt jede Gabe und teilt sich weiter.
           - text: Die Bakterien stellen sich gezielt auf das Mittel ein, weil sie es spüren.
             correct: false
             info: Bakterien stellen sich nicht gezielt um. Zufällig unempfindliche überleben einfach.
+          - text: Es gibt mehr resistente Bakterien, weil mit jeder Gabe nur die empfindlichen sterben.
+            correct: true
+            info: Richtig. Jede Gabe sortiert die empfindlichen Bakterien aus, und die resistenten vermehren sich ungestört.
         explanation: Häufige Antibiotika-Gaben lassen vor allem resistente Bakterien übrig. Darum gibt man sie nur, wenn sie wirklich nötig sind.
   - type: section
     id: ausblick

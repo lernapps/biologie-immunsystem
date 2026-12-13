@@ -44,8 +44,7 @@ blocks:
           - type: text
             text: |
               Die äußerste Schicht der Oberhaut ist die **Hornschicht**. Sie besteht aus abgestorbenen Zellen, die eng
-              aneinanderliegen, ohne Lücken. Darum können Erreger nicht zwischen den Zellen hindurch, und weil die Zellen
-              tot sind, haben sie nichts, was Erreger nutzen können. Außerdem schilfern die obersten Zellen laufend ab und
+              aneinanderliegen, ohne Lücken. Darum können Erreger nicht zwischen den Zellen hindurch, und die Zellen leben nicht mehr, sie bieten Erregern darum kaum etwas zum Wachsen. Außerdem schilfern die obersten Zellen laufend ab und
               nehmen Erreger mit.
       - type: section
         id: tor
@@ -57,8 +56,8 @@ blocks:
               eine **Schleimhaut**. Das ist ein Tor, und darum hat es Wächter. In der Nase und den Atemwegen bildet die
               Schleimhaut zähen **Schleim**, der Erreger festklebt. Die Zellen tragen außerdem **Flimmerhärchen**, die
               schlagen den Schleim samt Erregern in Richtung Rachen. Von dort kommt er mit dem Husten heraus oder wird
-              verschluckt. Die Tränenflüssigkeit enthält ein Enzym, das die Zellwand von Bakterien angreift. Und die
-              **Magensäure** tötet viele Erreger ab, die mit dem Essen kommen, aber nicht alle.
+              verschluckt. Die Tränenflüssigkeit enthält ein Enzym, das die Zellwand von Bakterien angreift. Der Magensaft
+              enthält **Magensäure**, eine starke Säure. Viele Erreger, die mit dem Essen kommen, überleben sie nicht, aber nicht alle.
           - type: figure
             image: images/flimmerepithel.webp
             alt: "Schema einer Schleimhaut der Atemwege: längliche rosa Zellen mit dunklen Zellkernen, oben tragen sie feine Härchen."
@@ -145,19 +144,20 @@ blocks:
     id: uebung
     title: Aufgaben
     blocks:
-      - type: matching
-        id: mauer-zuordnen
-        text: Welcher Schutz hält welchen Erreger auf?
-        pairs:
-          - left: Erreger, die auf deiner Hand landen
-            right: Hornschicht der Haut
-          - left: Erreger, die du mit der Luft einatmest
-            right: Schleim und Flimmerhärchen
-          - left: Bakterien, die mit dem Essen kommen
-            right: Magensäure
-          - left: Bakterien, die schon unter der Haut sind
-            right: Fresszellen
-        explanation: Jeder Schutz sitzt dort, wo der Erreger auf den Körper trifft. Die Fresszellen arbeiten dort, wo Erreger schon eingedrungen sind.
+      - type: single-choice
+        id: flimmer-gelaehmt
+        text: Ein Reizstoff lähmt die Flimmerhärchen in der Nase und den Atemwegen. Was erwartest du?
+        options:
+          - text: Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird.
+            correct: true
+            info: Richtig. Ohne schlagende Härchen kommt der Schleim mit den Erregern nicht mehr voran, und eine Infektion wird wahrscheinlicher.
+          - text: Die Haut an der Hand lässt Erreger leichter durch, weil die Hornschicht dünner wird.
+            correct: false
+            info: Die Hornschicht der Haut hat mit den Flimmerhärchen nichts zu tun.
+          - text: Der Magen bildet mehr Säure, um die Erreger aus den Atemwegen zu töten.
+            correct: false
+            info: Die Magensäure reagiert nicht auf die Flimmerhärchen in den Atemwegen.
+        explanation: Der Bau bestimmt die Aufgabe. Flimmerhärchen schlagen den Schleim mit den Erregern weg. Fällt das aus, bleiben die Erreger länger.
       # ordering+
       - type: ordering
         id: phagozytose-reihenfolge
@@ -175,40 +175,40 @@ blocks:
           - text: Ja, denn die Zellwand schützt sie vor den Bakterien beim Aufnehmen.
             correct: false
             info: Die Zellwand hilft nicht beim Aufnehmen. Sie macht die Zelle starr.
-          - text: Nein, denn sie kann ihre Form nicht ändern und darum nichts umfließen.
-            correct: true
-            info: Richtig. Eine Fresszelle muss sich verformen, um einen Erreger zu umfließen. Eine starre Wand verhindert das.
           - text: Ja, denn ein Erreger kann durch die Zellwand hindurch hineingeschoben werden.
             correct: false
             info: Eine feste Wand lässt keinen Erreger hindurch. Das gilt auch für diese Zelle.
+          - text: Nein, denn sie kann ihre Form nicht ändern und darum nichts umfließen.
+            correct: true
+            info: Richtig. Eine Fresszelle muss sich verformen, um einen Erreger zu umfließen. Eine starre Wand verhindert das.
         explanation: Der Bau bestimmt die Aufgabe. Nur eine biegsame Hülle kann einen Erreger umfließen.
       - type: single-choice
         id: fieber-deuten
         text: Lena hat 38,6 °C Fieber. Wie lässt sich das deuten?
         options:
-          - text: Die Erreger erzeugen die Hitze, das Fieber ist die Krankheit.
-            correct: false
-            info: Erreger heizen den Körper nicht auf. Der Körper stellt seine Temperatur selbst höher ein.
-          - text: Die Abwehr hat versagt und kann die Erreger nicht mehr bekämpfen.
+          - text: Die Abwehr hat versagt und schafft es nicht mehr, die Erreger zu bekämpfen.
             correct: false
             info: Es ist umgekehrt. Fieber zeigt, dass die Abwehr arbeitet.
-          - text: Der Körper stellt die Temperatur höher ein, damit die Abwehr besser arbeitet.
+          - text: Der Körper hat die Temperatur selbst erhöht, damit die Abwehr besser arbeitet.
             correct: true
             info: Richtig. Bei höherer Temperatur arbeiten Abwehrzellen besser, und viele Erreger vermehren sich schlechter.
+          - text: Die Erreger erzeugen selbst die Hitze, darum ist das Fieber die Krankheit selbst.
+            correct: false
+            info: Erreger heizen den Körper nicht auf. Der Körper stellt seine Temperatur selbst höher ein.
         explanation: Fieber ist Teil der Abwehr und keine eigene Krankheit.
       - type: single-choice
         id: entzuendung-deuten
         text: Tarik hat sich einen Dorn in den Finger gestochen. Am nächsten Tag ist die Stelle rot, warm und etwas dick. Was ist dort geschehen?
         options:
-          - text: Die Blutgefäße haben sich geweitet, und es strömt mehr Blut mit Abwehrzellen hin.
+          - text: Erreger haben sich dort stark vermehrt, und ihre Wärme heizt die Stelle auf.
+            correct: false
+            info: Die Wärme kommt vom Blut, das die Abwehrzellen bringt, nicht von den Erregern.
+          - text: Das Blut staut sich, weil die Gefäße durch den Dorn verstopft sind.
+            correct: false
+            info: Die Gefäße sind nicht verstopft. Sie sind geweitet, damit mehr Blut mit Abwehrzellen kommt.
+          - text: Die Gefäße haben sich geweitet, und mehr Blut mit Abwehrzellen strömt hin.
             correct: true
             info: Richtig. Mehr Blut macht die Stelle rot und warm, die austretende Flüssigkeit lässt sie anschwellen.
-          - text: Die Erreger haben die Haut aufgeheizt und aufgeweicht.
-            correct: false
-            info: Die Wärme kommt vom Blut, das die Abwehrzellen bringt.
-          - text: Die Hornschicht wächst dort schneller und ist dicker geworden.
-            correct: false
-            info: So schnell wächst die Hornschicht nicht. Die Rötung kommt aus den Blutgefäßen darunter.
         explanation: Eine Entzündung zeigt, dass die Abwehr an der Stelle arbeitet.
   - type: section
     id: ausblick

@@ -143,16 +143,16 @@ blocks:
               - ["Mia", "Montag", "Donnerstag"]
               - ["Tarik", "Dienstag", "Freitag"]
         options:
-          - text: Bei allen vier dauerte es gleich lang bis zu den Beschwerden.
+          - text: Die Zeit bis zu den Beschwerden war bei allen vier gleich lang.
             correct: false
             info: Die Zeiten sind 1, 2, 3 und 3 Tage. Die Inkubationszeit ist von Fall zu Fall verschieden.
-          - text: Tarik hat sich bei jemand anderem angesteckt, weil er Lena später traf.
+          - text: Tarik muss sich bei jemand anderem angesteckt haben, weil er Lena später traf.
             correct: false
             info: Bei Tarik sind es 3 Tage, das passt zur Inkubationszeit. Ein anderer Ansteckungsweg ist nicht nötig.
-          - text: Die Zeiten liegen zwischen 1 und 3 Tagen. Das passt zu einer Ansteckung bei Lena.
+          - text: Die Zeiten liegen zwischen 1 und 3 Tagen, das passt zu einer Ansteckung bei Lena.
             correct: true
             info: Richtig. Die Inkubationszeit einer Erkältung beträgt meist 1 bis 3 Tage, und sie schwankt von Kind zu Kind.
-          - text: Karim ist am ansteckendsten, weil er als Erster krank wurde.
+          - text: Karim hat die Erkältung am stärksten weitergegeben, weil er als Erster krank wurde.
             correct: false
             info: Die Daten sagen nichts darüber, wie ansteckend jemand ist, nur wann die Beschwerden begannen.
         explanation: Aus Kontakt und Beschwerdebeginn kannst du die Inkubationszeit ablesen. Sie ist nicht bei jedem gleich.
@@ -163,21 +163,21 @@ blocks:
           - text: Bei Mia am Freitag, weil sie ihn zuerst getroffen hat.
             correct: false
             info: Von Freitag bis Dienstag sind es 4 Tage, das ist länger als die übliche Inkubationszeit.
-          - text: Bei Lena am Montag. Das wäre 1 Tag, bei Mia wären es 4 Tage.
-            correct: true
-            info: Richtig. 1 Tag passt zu einer Inkubationszeit von 1 bis 3 Tagen.
-          - text: Bei keinem, weil man erst nach 5 Tagen krank wird.
+          - text: Bei beiden gleich wahrscheinlich, weil beide erkältet waren.
             correct: false
-            info: Bei einer Erkältung dauert es meist 1 bis 3 Tage, nicht 5.
+            info: Wegen der Inkubationszeit passt nur einer der beiden Kontakte zeitlich gut.
+          - text: Bei Lena am Montag, weil der Abstand dann 1 Tag beträgt.
+            correct: true
+            info: Richtig. 1 Tag passt zu einer Inkubationszeit von 1 bis 3 Tagen, bei Mia wären es 4 Tage.
         explanation: Man rechnet vom Beschwerdebeginn rückwärts um 1 bis 3 Tage und sucht den Kontakt in dieser Zeit.
       - type: single-choice
         id: erreger-labor
         text: Im Labor wächst ein unbekannter Erreger in einer Schale mit reiner Nährlösung, ganz ohne Körperzellen, und seine Zahl verdoppelt sich jede Stunde. Was kannst du daraus schließen?
         options:
-          - text: Es ist ein Virus, denn Viren vermehren sich in jeder Nährlösung.
+          - text: Es ist ein Virus, denn Viren vermehren sich in jeder Nährlösung, auch ohne Körperzellen.
             correct: false
             info: Viren haben keinen eigenen Stoffwechsel. Ohne Körperzellen können sie sich nicht vermehren.
-          - text: Es ist ein Bakterium, denn nur ein Erreger mit eigenem Stoffwechsel vermehrt sich ohne Wirtszelle.
+          - text: Es ist ein Bakterium, denn nur es vermehrt sich ohne Wirtszelle in einer Nährlösung.
             correct: true
             info: Richtig. Ein Bakterium hat alles Nötige selbst und teilt sich auch in einer Nährlösung.
           - text: Man kann nichts schließen, denn beide Erreger vermehren sich überall gleich.
@@ -185,36 +185,43 @@ blocks:
             info: Der Unterschied liegt im Stoffwechsel. Bakterien brauchen keine Wirtszelle, Viren schon.
         explanation: Der Bau bestimmt die Vermehrung. Ein Bakterium ist eine Zelle mit Stoffwechsel, ein Virus nicht.
       - type: single-choice
-        id: kette-unterbrechen
-        text: Tarik hustet in die Hand und fasst danach die Türklinke an. Mia drückt die Klinke und holt danach ihr Brötchen aus der Tasche. Welche Maßnahme von Mia unterbricht die Kette sicher?
+        id: haende-nach-essen
+        text: "Mia sagt: „Ich wasche mir die Hände erst nach dem Essen, dann ist alles gut.“ Auf der Klinke saßen Erreger. Welchen Weg lässt Mia damit offen?"
         options:
-          - text: Sie hält beim Essen Abstand zu Tarik.
-            correct: false
-            info: Tarik ist nicht in der Nähe. Der Weg läuft über Klinke und Hände.
-          - text: Sie wäscht sich vor dem Essen die Hände mit Seife.
+          - text: Die Erreger an ihrer Hand kommen beim Essen an Mund und Brötchen.
             correct: true
-            info: Richtig. Seife und Wasser spülen Erreger von der Hand, bevor sie mit dem Brötchen an den Mund kommen.
-          - text: Sie isst das Brötchen schnell, bevor Erreger darauf kommen.
+            info: Richtig. Erst die Hände zu waschen, bevor sie das Essen anfassen, unterbricht den Weg.
+          - text: Die Erreger in der Luft werden beim Händewaschen nach dem Essen nicht erfasst.
             correct: false
-            info: Die Erreger kommen von ihrer Hand aufs Brötchen. Schnelles Essen unterbricht das nicht.
-        explanation: Die Erreger sitzen an der Hand, darum setzt der Schutz an der Hand an.
-      - type: multiple-choice
-        id: klassenfest
-        text: Beim Klassenfest stand eine Salatschüssel drei Stunden in der Sonne. Alle benutzten denselben Löffel. Zwei Kinder haben danach Durchfall. Welche Maßnahmen hätten das Risiko verringert?
+            info: Es geht um die Erreger an der Hand, nicht um die Luft.
+          - text: Die Erreger auf der Klinke sterben beim Essen von selbst ab.
+            correct: false
+            info: Viele Erreger bleiben eine Weile ansteckend, darum wäscht man die Hände rechtzeitig.
+        explanation: Der Schutz muss vor dem Weg zum Mund stehen. Hände waschen vor dem Essen unterbricht die Schmierinfektion.
+      - type: single-choice
+        id: salat-messreihe
+        text: Ein Labor misst Bakterien in Salat, der in der Sonne stand. Es erlaubt höchstens 1 000 Bakterien. Was sagt die Messreihe?
+        material:
+          - type: table
+            caption: Bakterien im Salat bei Wärme (erfundene Messwerte)
+            header: [Stunden in der Sonne, Bakterien]
+            rowHeaders: true
+            rows:
+              - ["0", "100"]
+              - ["1", "800"]
+              - ["2", "6 400"]
+              - ["3", "51 000"]
         options:
-          - text: Jeder nimmt ein eigenes Besteck.
-            correct: true
-            info: Richtig. So gelangen Erreger nicht von Hand zu Hand über den Löffel.
-          - text: Beim Husten Abstand zu den anderen halten.
+          - text: Nach 1 Stunde ist der Salat schon zu stark belastet und darf nicht mehr gegessen werden.
             correct: false
-            info: Das hilft gegen Tröpfchen. Hier sitzen Erreger am Löffel und im Salat.
-          - text: Der Salat bleibt bis zum Essen im Kühlen.
+            info: Nach 1 Stunde sind es 800, das liegt unter 1 000.
+          - text: Nach 2 Stunden ist die Grenze überschritten, darum gehört Salat in den Kühlschrank.
             correct: true
-            info: Richtig. Kälte bremst die Vermehrung von Bakterien im Essen.
-          - text: Jeder bekommt ein Taschentuch zum Husten.
+            info: Richtig. Bei Wärme vermehren sich Bakterien schnell, und nach 2 Stunden sind es mehr als 1 000.
+          - text: Die Zahl bleibt gleich, solange niemand den Salat isst und nichts hinzukommt.
             correct: false
-            info: Das hilft gegen Tröpfchen beim Husten, aber der Durchfall hier kommt aus Salat und Löffel.
-        explanation: Löffel und Salat sind die Wege in diesem Fall. Eigenes Besteck und Kühlung unterbrechen sie.
+            info: Die Bakterien teilen sich von selbst, auch wenn niemand isst.
+        explanation: Bakterien vermehren sich in der Wärme schnell. Kühles Lagern bremst sie.
   - type: section
     id: ausblick
     title: Und was dann?

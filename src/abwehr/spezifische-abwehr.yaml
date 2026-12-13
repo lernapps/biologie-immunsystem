@@ -51,15 +51,16 @@ blocks:
         blocks:
           - type: text
             text: |
-              Jeder Erreger trägt auf seiner Oberfläche Merkmale aus Eiweiß. Sie heißen **Antigene**. Ein **Antikörper** ist
+              Jeder Erreger trägt auf seiner Oberfläche Merkmale aus Eiweiß, bei Viren etwa auf der Hülle. Sie heißen **Antigene**. Ein **Antikörper** ist
               ein Protein in Y-Form. Wie jedes Protein hat er eine feste Form, und die Enden der beiden Y-Arme sind Mulden,
               die nur zu einem bestimmten Antigen passen, wie ein Schlüssel zu einem Schloss. Darum richtet sich ein
-              Antikörper nur gegen einen Erreger. Der Antikörper tötet ihn nicht selbst. Er blockiert den Erreger,
-              **verklumpt** mehrere Erreger oder **markiert** sie, sodass Fresszellen sie aufnehmen.
+              Antikörper nur gegen einen Erreger. Der Antikörper tötet ihn nicht selbst. Er blockiert den Erreger.
+              Weil er zwei Arme hat, kann er zwei Erreger zugleich festhalten und sie so **verklumpen**. Am Stiel erkennen
+              Fresszellen den Antikörper und nehmen den **markierten** Erreger auf.
           - type: labelled-figure
             image: images/antikoerper-schluessel-schloss.svg
             alt: "Vier Bilder. 1 Ein Erreger mit dreieckigen Antigenen. 2 Ein passender Antikörper bindet mit beiden Armen an zwei Antigene. 3 Ein Antikörper mit runden Enden passt nicht zu den Dreiecken. 4 Viele Antikörper haben Erreger zu einem Klumpen verbunden, eine Fresszelle nimmt ihn auf."
-            caption: Ein Antikörper passt nur zu seinem Antigen.
+            caption: "Ein Antikörper passt nur zu seinem Antigen. Die Zeichnung ist nicht maßstabsgetreu: Antikörper sind viel kleiner als Erreger."
             legend: true
             labels:
               - { marker: "1", x: 25, y: 25, text: Der Erreger trägt Antigene }
@@ -78,14 +79,14 @@ blocks:
               Dein Körper hat Millionen verschiedener **B-Zellen**, jede mit einem anderen Antikörper als Antenne auf der
               Oberfläche. Reifen tun sie im Knochenmark. Passt ein Antigen zu einer B-Zelle, vermehrt sich genau diese Zelle.
               Ein Teil der Nachkommen wird zu **Plasmazellen**, den Antikörperfabriken, die viele Antikörper ins Blut
-              abgeben. Ein anderer Teil wird zu **Gedächtniszellen**. **T-Zellen** reifen im Thymus. T-Helferzellen rufen
-              B-Zellen zu Hilfe, Killer-T-Zellen zerstören Körperzellen, in denen sich Viren vermehren, weil Antikörper
-              dorthin nicht kommen.
+              abgeben. Ein anderer Teil wird zu **Gedächtniszellen**, die dieselbe Antenne tragen. **T-Zellen** reifen im Thymus. T-Helferzellen rufen
+              B-Zellen zu Hilfe, Killer-T-Zellen zerstören Körperzellen, in denen sich Viren vermehren. Sie erkennen
+              diese Zellen an Bruchstücken des Erregers auf der Oberfläche. Antikörper kommen in die Zellen nicht hinein.
           - type: text
             text: |
-              In den **Lymphknoten** fließt die Lymphe durch kleine Kammern voller Abwehrzellen. Weil dort viele Zellen auf
+              Die **Lymphe** ist eine Flüssigkeit aus dem Gewebe, die durch Lymphbahnen zum Blut zurückfließt. In den **Lymphknoten** fließt sie durch kleine Kammern voller Abwehrzellen. Weil dort viele Zellen auf
               engem Raum liegen, treffen Erreger schnell auf passende Zellen. Bei einer Infektion schwellen sie an, weil
-              sich dort Abwehrzellen vermehren. Die **Milz** filtert auf ähnliche Weise das Blut.
+              sich dort Abwehrzellen vermehren. Die **Milz** liegt links oben im Bauch. Blut fließt durch sie, und Abwehrzellen prüfen es dort auf Erreger.
       - type: section
         id: gedaechtnis
         title: Das Gedächtnis
@@ -147,40 +148,50 @@ blocks:
     id: uebung
     title: Aufgaben
     blocks:
-      - type: matching
-        id: zellen-zuordnen
-        text: Was tut welche Zelle der Abwehr?
-        pairs:
-          - left: Plasmazelle
-            right: stellt viele Antikörper her
-          - left: Gedächtniszelle
-            right: bleibt nach der Infektion und erkennt denselben Erreger wieder
-          - left: Killer-T-Zelle
-            right: zerstört Körperzellen, in denen sich Viren vermehren
-          - left: Fresszelle
-            right: nimmt markierte und verklumpte Erreger auf
-        explanation: Die Spezialeinheit arbeitet arbeitsteilig. Plasmazellen stellen Antikörper her, Gedächtniszellen merken sich den Erreger, Killer-T-Zellen erreichen Viren in Zellen.
       - type: single-choice
-        id: masern-mumps
-        text: Mia hat Antikörper gegen Masernviren im Blut. Jetzt steckt sie sich mit Mumpsviren an. Schützen die Masern-Antikörper sie vor Mumps?
+        id: killer-t-mangel
+        text: Ein Kind hat zu wenige Killer-T-Zellen. Gegen welche Erreger ist sein Schutz vor allem geschwächt?
         options:
-          - text: Ja, denn beide Erreger sind Viren, und Antikörper wirken gegen alle Viren.
+          - text: Gegen Bakterien, die frei im Blut und in der Lymphe schwimmen.
             correct: false
-            info: Antikörper wirken nicht gegen alle Viren. Jeder passt nur zu einem Antigen.
-          - text: Ja, aber nur halb so stark wie gegen Masern.
-            correct: false
-            info: Es gibt kein halbes Passen. Das Antigen eines anderen Virus passt nicht in die Mulde.
-          - text: Nein, denn das Mumpsvirus trägt ein anderes Antigen, und es passt nicht in die Bindestelle.
+            info: Freie Bakterien erreichen Antikörper und Fresszellen. Dafür braucht es keine Killer-T-Zellen.
+          - text: Gegen Viren, die sich in Körperzellen vermehren.
             correct: true
-            info: Richtig. Wie ein Schlüssel nur in sein Schloss passt, bindet ein Antikörper nur sein Antigen.
-        explanation: Die Form der Bindestelle passt nur zu einem Antigen. Gegen Mumps muss der Körper eigene Antikörper bilden.
+            info: Richtig. In den Zellen sind die Viren für Antikörper unerreichbar, darum zerstören Killer-T-Zellen die befallenen Zellen.
+          - text: Gegen Giftstoffe, die ins Blut gelangt sind und dort kreisen.
+            correct: false
+            info: Freie Giftstoffe blockieren Antikörper. Dafür braucht es keine Killer-T-Zellen.
+        explanation: "Killer-T-Zellen erreichen, was Antikörper nicht erreichen: Viren in Körperzellen."
+      - type: single-choice
+        id: antikoerper-test
+        text: Ein Test zeigt bei Mia Antikörper gegen Masernviren, aber keine gegen Mumps- und Rötelnviren. Was darf man daraus schließen?
+        material:
+          - type: table
+            caption: Antikörper-Test von Mia
+            header: [Virus, Antikörper im Blut]
+            rowHeaders: true
+            rows:
+              - ["Masern", "ja"]
+              - ["Mumps", "nein"]
+              - ["Röteln", "nein"]
+        options:
+          - text: Mia ist gegen alle drei Viren geschützt, weil Antikörper gegen Viren allgemein wirken.
+            correct: false
+            info: Antikörper passen nur zu einem Antigen. Die Masern-Antikörper schützen nicht vor Mumps oder Röteln.
+          - text: Mia hat Mumps und Röteln gerade, weil dagegen keine Antikörper da sind.
+            correct: false
+            info: Dass keine Antikörper da sind, heißt nur, dass ihr Körper diese Viren nicht kennt.
+          - text: Mia hatte Masern oder wurde geimpft. Gegen Mumps und Röteln ist sie nicht geschützt.
+            correct: true
+            info: Richtig. Ihre Abwehr kennt nur das Masernvirus, für die anderen gibt es noch kein Fahndungsfoto.
+        explanation: Antikörper passen nur zu einem Antigen. Der Test zeigt, welche Erreger die Abwehr kennt.
       - type: single-choice
         id: zweite-infektion
         text: Bei einer zweiten Infektion mit demselben Erreger bemerkt man oft nichts. Wie kommt das?
         options:
-          - text: Die Antikörper der ersten Infektion töten die neuen Erreger sofort.
+          - text: Beim zweiten Mal reicht die unspezifische Abwehr allein aus, die spezifische wird nicht gebraucht.
             correct: false
-            info: Antikörper töten nicht selbst. Das Entscheidende ist, dass der Körper den Erreger wiedererkennt.
+            info: Die Abwehr ist schneller, weil das Gedächtnis den Erreger wiedererkennt. Das gehört zur spezifischen Abwehr.
           - text: Gedächtniszellen erkennen den Erreger sofort, und schnell entstehen viele Antikörper.
             correct: true
             info: Richtig. Die Erreger werden beseitigt, bevor sie sich stark vermehren und Beschwerden machen.
@@ -192,13 +203,13 @@ blocks:
         id: grippe-immun
         text: "Ida sagt: „Ich hatte letzten Winter Grippe, jetzt bin ich ein für alle Mal immun.“ Was stimmt an der Aussage nicht?"
         options:
-          - text: Antikörper halten immer nur einen Winter, dann sind sie verbraucht.
-            correct: false
-            info: Gedächtniszellen leben Jahre. Das Problem liegt beim Virus, nicht an der Zeit.
-          - text: Grippeviren verändern ihre Oberfläche, darum passen die alten Antikörper oft nicht zu den neuen Viren.
+          - text: Grippeviren verändern ihre Oberfläche, darum passen alte Antikörper oft nicht mehr.
             correct: true
             info: Richtig. Das neue Antigen passt nicht zum alten Fahndungsfoto, deshalb ist eine neue Grippeimpfung nötig.
-          - text: Gegen Viren bildet der Körper nie Gedächtniszellen.
+          - text: Antikörper halten immer nur einen Winter, dann sind sie aufgebraucht und der Körper vergisst sie.
+            correct: false
+            info: Gedächtniszellen leben Jahre. Das Problem liegt beim Virus, nicht an der Zeit.
+          - text: Gegen Viren bildet der Körper nie Gedächtniszellen, nur gegen Bakterien.
             correct: false
             info: Auch gegen Viren entstehen Gedächtniszellen, zum Beispiel gegen Masernviren.
         explanation: Das Gedächtnis erkennt nur dasselbe Antigen. Verändert sich das Virus, hilft es weniger.
@@ -206,15 +217,15 @@ blocks:
         id: bindestellen
         text: Forscher stellen Antikörper her, die nur eine Bindestelle haben statt zwei. Was können diese Antikörper nicht mehr?
         options:
-          - text: Erreger blockieren, weil das nur mit zwei Armen geht.
-            correct: false
-            info: Ein einzelner Arm kann ein Antigen schon blockieren.
-          - text: Erreger zu Klumpen verbinden, weil dafür ein Arm an jeden von zwei Erregern bindet.
-            correct: true
-            info: Richtig. Verklumpen braucht zwei Arme, einen für jeden Erreger.
-          - text: Antigene erkennen, weil das nur mit der Y-Form geht.
+          - text: Antigene erkennen, denn das gelingt nur mit der vollständigen Y-Form und beiden Armen.
             correct: false
             info: Erkennen geschieht an der Bindestelle, und die haben sie.
+          - text: Erreger blockieren, denn das gelingt nur mit zwei Armen zugleich.
+            correct: false
+            info: Ein einzelner Arm kann ein Antigen schon blockieren.
+          - text: Erreger verklumpen, denn dafür braucht er einen Arm für jeden Erreger.
+            correct: true
+            info: Richtig. Verklumpen braucht zwei Arme, einen für jeden Erreger.
         explanation: Zum Verklumpen braucht ein Antikörper zwei Bindestellen. Blockieren und Erkennen gehen auch mit einer.
   - type: section
     id: ausblick

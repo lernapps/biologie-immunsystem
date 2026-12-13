@@ -81,10 +81,9 @@ blocks:
           - type: text
             text: |
               Ein **Lebendimpfstoff** enthält abgeschwächte Erreger. Sie können sich noch vermehren, machen aber die
-              Krankheit nicht aus, zum Beispiel bei Masern. Ein **Totimpfstoff** enthält abgetötete Erreger oder nur
-              Bruchstücke, zum Beispiel bei Tetanus. Ein **mRNA-Impfstoff** enthält nur den Bauplan für ein Antigen.
-              Körperzellen lesen ihn und stellen das Antigen her. Kein Impfstoff enthält einen Erreger, der die Krankheit
-              auslöst.
+              Krankheit nicht aus, zum Beispiel bei Masern. Ein **Totimpfstoff** enthält abgetötete Erreger, Bruchstücke
+              oder entschärfte Giftstoffe, zum Beispiel bei Tetanus. Ein **mRNA-Impfstoff** enthält nur den Bauplan für ein Antigen.
+              Körperzellen lesen ihn und stellen das Antigen her. Ein Impfstoff löst die Krankheit in der Regel nicht aus.
       - type: section
         id: passiv
         title: Passive Impfung
@@ -112,7 +111,7 @@ blocks:
             text: |
               Wer geimpft ist, schützt sich und andere. Sind viele Menschen geschützt, kann ein Erreger sich kaum ausbreiten.
               Das heißt **Gemeinschaftsschutz**. Davon haben auch Babys und Menschen etwas, die nicht geimpft werden können.
-              Bei Masern braucht man dafür etwa 95 von 100 geschützten Menschen. Eine Impfung kann Rötung an der Einstichstelle
+              Bei Masern braucht man dafür etwa 95 von 100 geschützten Menschen, ein Richtwert. Weil dann fast jede Ansteckungskette bei einem Geschützten endet. Eine Impfung kann Rötung an der Einstichstelle
               oder leichtes Fieber machen. Das ist keine Krankheit, sondern ein Zeichen, dass die Abwehr arbeitet.
           - type: table
             caption: "Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin; 2024 Stand 25. September)"
@@ -142,24 +141,24 @@ blocks:
     blocks:
       - type: single-choice
         id: tetanus-sofort
-        text: Karim kann nicht sagen, ob er gegen Tetanus geschützt ist. Die Ärztin will ihn sofort schützen. Was hilft sofort, und warum hält es nur kurz?
+        text: Karim bekommt am selben Tag fertige Tetanus-Antikörper und einen Tetanus-Impfstoff. Was bewirkt jedes von beiden, und wann?
         options:
-          - text: Ein Impfstoff mit abgeschwächten Erregern. Er hält nicht lange, weil sich die Erreger nicht vermehren.
+          - text: Der Impfstoff schützt sofort, die Antikörper erst nach Wochen und dann lange.
             correct: false
-            info: Ein Impfstoff schützt erst nach Tagen bis Wochen, dann aber lange.
-          - text: Fertige Antikörper. Sie wirken sofort, werden aber nach Wochen bis Monaten abgebaut.
+            info: Es ist umgekehrt. Fertige Antikörper wirken sofort, der Impfstoff braucht Tage bis Wochen.
+          - text: Beide schützen sofort und gleich lange, denn beide enthalten fertige Antikörper.
+            correct: false
+            info: Nur die passive Impfung enthält Antikörper. Der Impfstoff zeigt der Abwehr ein Antigen, und sie bildet selbst welche.
+          - text: Die Antikörper schützen sofort, aber kurz. Der Impfstoff schützt später lange.
             correct: true
-            info: Richtig. Das ist eine passive Impfung. Der Körper hat keine Gedächtniszellen gebildet.
-          - text: Ein Antibiotikum. Es hält nicht lange, weil die Bakterien resistent werden.
-            correct: false
-            info: Ein Antibiotikum ist keine Impfung und gibt keinen Schutz im Voraus.
-        explanation: Sofortiger Schutz kommt von fertigen Antikörpern. Sie halten nicht lange, weil der Körper kein Gedächtnis aufgebaut hat.
+            info: "Richtig. Die Ärztin kombiniert beides: schnell und lang."
+        explanation: Passiv schützt sofort und kurz, aktiv schützt nach Tagen bis Wochen und lange.
       - type: single-choice
         id: masern-daten
         text: Schau auf die Tabelle der Masernfälle. In den Jahren 2020 bis 2022 gab es sehr wenige Fälle. Was darf man daraus schließen?
         material:
           - type: table
-            caption: Gemeldete Masernfälle in Deutschland
+            caption: "Gemeldete Masernfälle in Deutschland (2024: Stand 25. September)"
             header: [Jahr, Fälle]
             rowHeaders: true
             rows:
@@ -170,56 +169,56 @@ blocks:
               - ["2023", "79"]
               - ["2024", "553"]
         options:
-          - text: Die Impfung hat die Masern in diesen Jahren besiegt, sonst wären sie 2024 nicht wieder gestiegen.
+          - text: Die Impfung hat die Masern in diesen Jahren besiegt, sonst wären sie 2024 nicht wieder so stark gestiegen.
             correct: false
             info: Der Anstieg 2024 passt nicht zu "besiegt". Die Zahlen allein zeigen nicht, was die Ursache war.
-          - text: Die niedrigen Zahlen können auch mit den Corona-Maßnahmen zusammenhängen. Die Tabelle allein beweist keine Ursache.
-            correct: true
-            info: Richtig. Das RKI nennt die Corona-Maßnahmen als einen Grund für den Rückgang.
           - text: Die Impfung wirkt nicht, weil die Zahlen 2024 wieder gestiegen sind.
             correct: false
-            info: Dass es mit weniger Schutz wieder mehr Fälle gibt, spricht eher für die Impfung.
-        explanation: Zahlen zeigen einen Verlauf, aber nicht die Ursache. Man braucht weitere Angaben, etwa zum Impfstatus der Erkrankten.
+            info: Aus der Tabelle allein lässt sich auch das nicht schließen. Die Impfquote steht nicht darin.
+          - text: Die niedrigen Zahlen können auch von den Corona-Maßnahmen kommen. Eine Ursache beweist die Tabelle nicht.
+            correct: true
+            info: Richtig. Das RKI nennt die Corona-Maßnahmen als einen Grund für den Rückgang. Für eine Ursache bräuchte man weitere Daten, etwa den Impfstatus der Erkrankten.
+        explanation: Zahlen zeigen einen Verlauf, aber nicht die Ursache. Man braucht weitere Angaben.
       - type: multiple-choice
         id: impfstoff-aussagen
         text: Welche Aussagen über Impfstoffe stimmen?
         options:
-          - text: Ein Totimpfstoff kann die Krankheit nicht auslösen.
+          - text: Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile oder abgetötete Erreger.
             correct: true
-            info: Richtig. Er enthält nur abgetötete Erreger oder Bruchstücke.
+            info: Richtig. Er kann sich nicht vermehren.
           - text: Eine Impfung ist die Krankheit in klein, darum bekommt man davon Beschwerden wie bei der Krankheit.
             correct: false
-            info: Impfstoffe lösen die Krankheit nicht aus. Rötung oder leichtes Fieber sind Zeichen der Abwehr.
-          - text: Ein mRNA-Impfstoff enthält einen Bauplan für ein Antigen und keinen vermehrungsfähigen Erreger.
+            info: Impfstoffe lösen die Krankheit in der Regel nicht aus. Rötung oder leichtes Fieber sind Zeichen der Abwehr.
+          - text: Ein mRNA-Impfstoff enthält einen Bauplan für ein Antigen, aber keinen vermehrungsfähigen Erreger.
             correct: true
             info: Richtig. Körperzellen stellen nach dem Bauplan das Antigen her.
           - text: Bei einer Impfung muss der Körper die Krankheit erst durchmachen, damit er sich etwas merkt.
             correct: false
             info: Das Gedächtnis entsteht schon, wenn die Abwehr das Antigen sieht.
-        explanation: Alle Impfstoffe zeigen der Abwehr ein Antigen, ohne die Krankheit auszulösen.
+        explanation: Alle Impfstoffe zeigen der Abwehr ein Antigen, ohne in der Regel die Krankheit auszulösen.
       - type: multiple-choice
         id: fakt-wertung
-        text: Welche dieser Aussagen sind Wertungen und keine Fakten?
+        text: Welche Aussagen sind Fakten, die man mit einer Quelle prüfen kann?
         options:
-          - text: Bei Masern sind etwa 95 von 100 geschützte Menschen nötig für Gemeinschaftsschutz.
-            correct: false
-            info: Das ist ein Fakt. Man kann ihn mit einer Quelle prüfen.
-          - text: Eine Schule sollte nur geimpfte Kinder aufnehmen.
+          - text: 2024 wurden mehr Masernfälle gemeldet als 2021.
             correct: true
-            info: Richtig. Das ist eine Wertung, denn sie sagt, was jemand für richtig hält.
+            info: Richtig. Das lässt sich mit den Meldezahlen des RKI prüfen.
+          - text: Impfreaktionen sind harmlos.
+            correct: false
+            info: Das ist ungenau. Meist sind sie mild, aber "harmlos" ist eine Einschätzung und kein prüfbarer Fakt.
           - text: Eine Impfung kann Rötung an der Einstichstelle machen.
-            correct: false
-            info: Das ist ein Fakt und lässt sich beobachten und belegen.
-          - text: Impfen ist wichtiger als jede andere Vorsorge.
             correct: true
-            info: Richtig. Das ist eine Wertung, denn "wichtiger" hängt davon ab, was man wichtig findet.
+            info: Richtig. Das ist eine beschriebene Impfreaktion.
+          - text: Jede Familie sollte selbst entscheiden, ob sie impft.
+            correct: false
+            info: Das ist eine Wertung. Sie sagt, was jemand für richtig hält.
         explanation: Ein Fakt lässt sich mit Quellen und Zahlen prüfen. Eine Wertung sagt, was jemand für richtig oder wichtig hält.
       - type: open-task
         id: impfurteil
-        task: "In der Gemeinde Neustadt sinkt die Masern-Impfquote von 95 auf 85 von 100. Der Gemeinderat fragt: Soll die Schule einen Impfnachweis verlangen? Schreibe dein Urteil in zwei bis vier Sätzen. Nenne einen Fakt aus dieser Seite und sage, welche Wertung du dazu hast."
+        task: "In der Gemeinde Neustadt (erfunden) sinkt die Masern-Impfquote von 95 auf 85 von 100. Der Gemeinderat fragt: Soll die Gemeinde mehr für Impfangebote an Schulen werben? Schreibe dein Urteil in zwei bis vier Sätzen. Nenne einen Fakt aus dieser Seite und sage, welche Wertung du dazu hast."
         points:
           - {
-              text: "Ein Fakt wird genannt, zum Beispiel: Bei etwa 95 von 100 Geschützten gibt es Gemeinschaftsschutz, darunter nicht mehr.",
+              text: "Ein Fakt wird genannt, zum Beispiel: Für Gemeinschaftsschutz sind bei Masern etwa 95 von 100 Geschützte nötig.",
               source: /impfung-allergie/impfung/#erklaerung,
             }
           - {
@@ -227,10 +226,10 @@ blocks:
               kind: form,
             }
         solution: |
-          Beispiel: Bei 85 von 100 liegt die Quote unter den etwa 95 von 100, die für Gemeinschaftsschutz nötig sind. Weil dann
-          auch Babys und Kinder, die nicht geimpft werden können, weniger geschützt sind, finde ich einen Nachweis richtig.
-          Das ist meine Wertung. Eine andere Wertung kann zum Beispiel sein, dass jede Familie selbst entscheiden soll. Gut ist
-          jede Antwort, die Fakt und Wertung trennt und begründet.
+          Beispiel: Bei Masern sind etwa 95 von 100 geschützte Menschen nötig, damit sich der Erreger kaum ausbreitet. Bei 85
+          von 100 liegt die Gemeinde darunter. Weil dann auch Babys, die nicht geimpft werden können, weniger geschützt sind,
+          finde ich mehr Werbung für Impfangebote richtig. Das ist meine Wertung. Eine andere Wertung kann sein, dass jede
+          Familie frei entscheiden soll. Gut ist jede Antwort, die Fakt und Wertung trennt und begründet.
   - type: section
     id: ausblick
     title: Wenn die Abwehr zu viel sieht

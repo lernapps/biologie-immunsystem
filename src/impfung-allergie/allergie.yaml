@@ -23,7 +23,7 @@ blocks:
         header: [Angabe, Anteil]
         rowHeaders: true
         rows:
-          - ["jemals Heuschnupfen gehabt", "11,0 %"]
+          - ["jemals Heuschnupfen (ärztlich festgestellt)", "11,0 %"]
           - ["aktuell Heuschnupfen", "8,8 %"]
       - type: text
         text: |
@@ -52,7 +52,7 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Beim **Erstkontakt** hält die Abwehr das Allergen für gefährlich. Sie bildet **IgE**, eine Sorte Antikörper. Die
+          Beim **Erstkontakt** hält die Abwehr das Allergen für gefährlich. Sie bildet **IgE**, eine Sorte Antikörper, die Plasmazellen herstellen. Die
           IgE setzen sich auf **Mastzellen**. Das sind Zellen, die viele Körnchen mit dem Botenstoff **Histamin** gefüllt
           haben. Man spürt noch nichts. Das ist die **Sensibilisierung**. Beim **Zweitkontakt** binden Allergene an zwei
           benachbarte IgE auf einer Mastzelle. Das ist das Signal, und die Mastzelle schüttet ihr Histamin aus. Histamin
@@ -94,54 +94,40 @@ blocks:
         id: vergleich-erreger
         text: Eine Erkältung und eine Pollenallergie lösen beide eine Reaktion der Abwehr aus. Was unterscheidet sie?
         options:
-          - text: Bei der Allergie fehlen die Antikörper, bei der Erkältung gibt es sie.
+          - text: Bei der Allergie fehlen Antikörper, bei der Erkältung gibt es sie.
             correct: false
             info: Bei der Allergie werden Antikörper gebildet, nämlich IgE.
-          - text: Bei der Allergie richtet sich die Reaktion gegen einen harmlosen Stoff, bei der Erkältung gegen einen Erreger.
+          - text: Bei der Allergie gibt es keinen Erreger, den man bekämpfen müsste.
             correct: true
-            info: Richtig. Der Ablauf ähnelt sich, nur das Ziel ist bei der Allergie harmlos.
-          - text: Eine Allergie ist ansteckend, eine Erkältung nicht.
+            info: Richtig. Der Ablauf ähnelt sich, nur das Ziel der Reaktion ist bei der Allergie harmlos.
+          - text: Eine Allergie ist eine Infektion, die nur bei Pollen vorkommen kann.
             correct: false
-            info: Eine Erkältung ist ansteckend, eine Allergie nicht.
+            info: Eine Allergie ist keine Infektion. Sie entsteht in der eigenen Abwehr.
         explanation: Die Abwehr arbeitet in beiden Fällen ähnlich. Bei der Allergie ist ihr Ziel harmlos.
       - type: number
         id: heuschnupfen-zahl
-        text: In einer Jahrgangsstufe sind 200 Jugendliche. Wie viele davon haben laut der Tabelle oben vermutlich jemals Heuschnupfen gehabt?
+        text: In einer Gruppe sind 200 Kinder und Jugendliche zwischen 0 und 17 Jahren. Wie viele davon haben laut der Tabelle oben vermutlich jemals Heuschnupfen gehabt?
         answer: 22
         tolerance: 1
-        unit: Jugendliche
+        unit: Kinder und Jugendliche
         mistakes:
           - answer: 18
             message: Du hast die 8,8 % genommen. Das ist der Anteil derer, die aktuell Heuschnupfen haben. Gefragt ist "jemals".
-        explanation: 11,0 % von 200 sind 22 Jugendliche. Das ist eine Schätzung nach der Studie.
+        explanation: 11,0 % von 200 sind 22. Das ist eine Schätzung nach der Studie. Bei den Älteren (14 bis 17 Jahre) ist der Anteil höher.
       - type: single-choice
-        id: zweitkontakt-warum
-        text: Idas erster Pollenflug im Leben verläuft ohne Beschwerden. Im Jahr darauf hat sie heftigen Schnupfen. Wie lässt sich das erklären?
+        id: sensibilisiert
+        text: Bei Tarik findet eine Ärztin IgE gegen Birkenpollen im Blut. Er hat nie Beschwerden. Was passt dazu?
         options:
-          - text: Die Pollen sind im zweiten Jahr gefährlicher geworden.
-            correct: false
-            info: Pollen sind für alle gleich. Die Abwehr hat sich verändert.
-          - text: Beim ersten Mal wurden IgE gebildet, und sie sitzen auf Mastzellen. Nun lösen die Pollen die Reaktion aus.
+          - text: Tarik ist sensibilisiert. Beschwerden kommen erst, wenn Pollen die Mastzellen auslösen.
             correct: true
-            info: Richtig. Beim Erstkontakt wurde die Abwehr sensibilisiert, beim Zweitkontakt folgt die Reaktion.
-          - text: Ida hat sich bei Tarik mit der Allergie angesteckt.
+            info: Richtig. IgE auf Mastzellen sind die Vorbereitung. Erst die Pollen beim Zweitkontakt lösen Histamin aus.
+          - text: Tarik hat sich bei Ida angesteckt, aber die Krankheit ist bisher noch nicht ausgebrochen.
             correct: false
-            info: Eine Allergie ist keine Infektion und kann man nicht bekommen.
-        explanation: Die Sensibilisierung beim Erstkontakt bereitet die spätere Reaktion vor.
-      - type: single-choice
-        id: allergie-fehler
-        text: "Karim sagt: „Wenn ich neben Ida sitze, stecke ich mich bei ihr mit Heuschnupfen an.“ Was ist falsch?"
-        options:
-          - text: Heuschnupfen ist eine Fehlreaktion der Abwehr auf Pollen, keine Infektion. Man kann sich nicht anstecken.
-            correct: true
-            info: Richtig. Es gibt keinen Erreger, der übertragen wird.
-          - text: Man kann sich nur bei Erwachsenen anstecken, nicht bei Kindern.
+            info: Eine Allergie ist keine Infektion. Man kann sich nicht anstecken.
+          - text: Tarik hat IgE, darum hat er trotz fehlender Beschwerden zugleich schon Heuschnupfen.
             correct: false
-            info: Man kann sich bei niemandem anstecken. Es gibt keinen Erreger.
-          - text: Man steckt sich an, aber erst nach einer Inkubationszeit von einigen Tagen.
-            correct: false
-            info: Eine Inkubationszeit gibt es nur bei Infektionen mit Erregern.
-        explanation: Eine Allergie ist keine Infektion. Sie entsteht in der eigenen Abwehr.
+            info: Heuschnupfen heißt Beschwerden. Ohne Beschwerden ist er nur sensibilisiert.
+        explanation: Sensibilisiert heißt, dass die Abwehr vorbereitet ist. Zur Allergie gehört, dass beim Zweitkontakt Beschwerden entstehen.
   - type: section
     id: ausblick
     title: Die Stadt ist komplett
