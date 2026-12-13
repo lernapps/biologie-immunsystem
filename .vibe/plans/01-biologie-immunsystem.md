@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 5
-failedChecks: { app-content-guide: 3, checks-pass: 2 }
+failedChecks: { app-content-guide: 3, checks-pass: 3 }
 ---
 
 # Plan: biologie-immunsystem, first version
@@ -26,6 +26,7 @@ Lernende der Klassen 9-10 verfolgen eine Erkältungswelle in einer Klasse und ba
 
 <!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
+- Hinweis `explainer-text-load` (nur Hinweis) bleibt auf Seiten, wo Bau → Funktion → Grund (Nachtrag 7) den Text braucht (Entscheidung, Grund: Nachtrag 7 geht vor).
 - Archetype: `explainer` (Format 2, `strand: biologie/mensch`), weil Lernende Seiten lesen und Übungen lösen; Simulation und Infektionskurve als Komponenten. (Vorgabe des Auftrags)
 
 ## Notes

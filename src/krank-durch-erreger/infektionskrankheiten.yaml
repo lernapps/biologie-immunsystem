@@ -30,7 +30,7 @@ blocks:
           - ["Freitag", "12"]
       - type: text
         text: |
-          Die Zahl verdoppelt sich täglich. Wie geht das?
+          Lena hatte am Montag die ersten Beschwerden und wurde mittags abgeholt. Warum werden es trotzdem jeden Tag mehr?
   - type: section
     id: erklaerung
     title: Wie eine Infektion entsteht und verläuft
@@ -38,8 +38,8 @@ blocks:
       - type: text
         text: |
           Eine **Infektion** beginnt, wenn **Erreger** in den Körper gelangen und sich dort vermehren. Erreger sind meist
-          Bakterien oder Viren. Bakterien vermehren sich selbst durch Teilung, auch in einem Lebensmittel. Viren haben
-          keinen eigenen Stoffwechsel und vermehren sich darum nur in Körperzellen. Machen sie Beschwerden, ist es eine
+          Bakterien oder Viren. Bakterien sind Zellen mit eigenem Stoffwechsel. Sie vermehren sich darum selbst durch Teilung, auch im Essen. Viren sind keine Zellen: Erbgut in einer Eiweißhülle, ohne
+          eigenen Stoffwechsel. Sie vermehren sich darum nur in Körperzellen. Machen sie Beschwerden, ist es eine
           **Infektionskrankheit**.
       - type: definition
         term: Infektion
@@ -68,15 +68,15 @@ blocks:
             text: |
               Der Weg der Erreger von einem Körper zum nächsten heißt **Übertragungsweg**.
 
-              - **Tröpfchen und Aerosole:** Husten, Niesen und Sprechen schleudern winzige Tröpfchen in die Luft, die man
-                einatmen kann. Darum: in die Armbeuge husten, Abstand halten.
+              - **Tröpfchen und Aerosole:** Husten, Niesen und Sprechen schleudern Tröpfchen in die Luft. Aerosole sind
+                noch feinere Tröpfchen, die länger in der Luft schweben. Darum: Abstand halten, in ein Taschentuch husten, sonst in die Armbeuge.
               - **Schmierinfektion:** Erreger bleiben an Händen und Türklinken und kommen mit der Hand an Mund, Nase
-                oder Augen. Darum: Hände mit Seife waschen.
-              - **Lebensmittel und Wasser:** Erreger vermehren sich in schlecht gelagertem Essen. Darum: Küchenhygiene.
+                oder Augen. Darum: Hände mit Seife und Wasser 20 bis 30 Sekunden waschen. Das spült die Erreger ab.
+              - **Lebensmittel und Wasser:** Bakterien vermehren sich in schlecht gelagertem Essen. Darum: Essen kühl lagern, Hände vor dem Essen waschen.
               - **Überträger:** Stechende Insekten und Zecken tragen Erreger von Körper zu Körper.
           - type: definition
             term: Tröpfcheninfektion
-            explanation: Ansteckung durch eingeatmete Tröpfchen eines Kranken.
+            explanation: Ansteckung durch eingeatmete Tröpfchen oder Aerosole eines Kranken.
           - type: definition
             term: Schmierinfektion
             explanation: Ansteckung über Hände oder Dinge, die Mund, Nase oder Augen berühren.
@@ -87,7 +87,7 @@ blocks:
           - type: vue-component
             component: InfektionsKurve
             props:
-              alt: "Schema über der Zeit ohne Zahlen. Die Erreger steigen nach der Ansteckung, erreichen einen Gipfel und fallen. Das Fieber steigt kurz danach. Ein Band markiert die Inkubationszeit bis zu den ersten Beschwerden."
+              alt: "Schema über der Zeit ohne Zahlen. Die Erreger steigen nach der Ansteckung, erreichen einen Gipfel und fallen. Das Fieber steigt, wenn die Beschwerden beginnen. Ein Band markiert die Inkubationszeit bis zu den ersten Beschwerden."
               legend: Ebenen der Infektionskurve
               layers:
                 - id: erreger
@@ -95,7 +95,7 @@ blocks:
                   description: "steigen nach der Ansteckung, erreichen einen Gipfel und fallen"
                 - id: fieber
                   label: Fieber
-                  description: "steigt kurz nach den Erregern und fällt wieder"
+                  description: "steigt, wenn die Beschwerden beginnen, und fällt wieder"
               shown: [erreger]
               incubationLabel: Inkubationszeit
               symptomsLabel: erste Beschwerden
@@ -106,16 +106,17 @@ blocks:
             nojs: |
               Die Kurve zeigt über der Zeit, wie eine Infektion verläuft. Nach der Ansteckung steigt die Zahl der Erreger,
               erreicht einen Gipfel und fällt wieder. In der Inkubationszeit zwischen Ansteckung und ersten Beschwerden
-              steigen die Erreger schon. Das Fieber steigt kurz nach den Erregern und fällt wieder. Die Kurve ist ein
+              steigen die Erreger schon. Das Fieber steigt, wenn die Beschwerden beginnen, und fällt wieder. Die Kurve ist ein
               Schema ohne Zahlenwerte.
           - type: text
             text: |
               Nach der Ansteckung merkst du nichts: Die Erreger müssen sich erst vermehren, bis es so viele sind,
-              dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Sie dauert bei einer Erkältung meist 1
-              bis 3 Tage, bei Grippe 1 bis 2. Weil sich die Erreger schon dann vermehren, kann man andere schon
-              anstecken, bevor man etwas spürt. Bei der Grippe gilt das schon einen Tag vor den ersten Beschwerden. So wächst die Welle
-              weiter. Die **Infektionskurve** zeigt den Ablauf als Schema ohne Zahlen;
-              warum das Fieber steigt, siehst du in Kapitel 2.
+              dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Sie dauert bei einer Erkältung meist
+              1 bis 3 Tage, bei Grippe 1 bis 2. Ansteckend ist man, sobald man Erreger abgibt. Bei der Grippe ist das schon
+              einen Tag vor den ersten Beschwerden so, bei der Erkältung am Anfang der Beschwerden am stärksten. So
+              breitet sich eine Welle auch aus, wenn man Kranke nach Hause schickt: Wer sich schon angesteckt hat, merkt
+              es erst Tage später. Die **Infektionskurve** zeigt den Ablauf als Schema ohne Zahlen. Das schraffierte Band beginnt bei der Ansteckung. Warum das Fieber
+              steigt, siehst du in Kapitel 2.
           - type: definition
             term: Inkubationszeit
             explanation: Zeit von der Ansteckung bis zu den ersten Beschwerden.
@@ -123,78 +124,93 @@ blocks:
             title: Merke
             blocks:
               - type: text
-                text: Schutz muss zum Übertragungsweg passen. Schon in der Inkubationszeit steckt man an.
+                text: Schutz muss zum Übertragungsweg passen. Zwischen Ansteckung und Beschwerden vergehen Tage.
   - type: section
     id: uebung
     title: Aufgaben
     blocks:
       - type: single-choice
         id: weg-erkennen
-        text: Mia hustet am anderen Ende des Raums in ihre offene Hand. Danach gibt sie Tarik die Hand. Tarik reibt sich die Nase. Auf welchem Weg kommen die Erreger zu Tarik?
+        text: Karim war nie in der Nähe eines Kranken. Am Samstag aß er Salat vom Buffet, der stundenlang in der Sonne stand. Am Sonntag hat er Durchfall. Auf welchem Weg haben ihn die Erreger am ehesten erreicht?
         options:
-          - text: Er atmet Tröpfchen ein, die Mia in seine Richtung gehustet hat.
+          - text: Über Tröpfchen, die jemand im Raum gehustet hat.
             correct: false
-            info: Mia hustet am anderen Ende des Raums und in ihre Hand. Die Tröpfchen kommen nicht bis zu Tarik.
-          - text: Die Erreger gelangen von Mias Hand über Tariks Hand in seine Nase.
+            info: Kein Kontakt zu Kranken, kein Husten im Fall.
+          - text: Über eine Mücke, die ihn gestochen hat.
+            correct: false
+            info: Von einem Stich steht nichts im Fall.
+          - text: Über das Essen, in dem sich Bakterien vermehrt haben.
             correct: true
-            info: Richtig. Das ist eine Schmierinfektion. Erreger wandern über Hände und Dinge zu Mund, Nase oder Augen.
-          - text: Die Erreger schweben als Aerosole durch den Raum und erreichen ihn so.
+            info: Richtig. In der Wärme vermehren sich Bakterien im Essen schnell.
+          - text: Über seine Hände, mit denen er eine Türklinke berührt hat.
             correct: false
-            info: Aerosole können in der Luft bleiben. Der Fall nennt aber den Handschlag und die Nase, und der führt über die Hand.
-        explanation: Wo die Erreger auf ihrem Weg sitzen, bestimmt den Übertragungsweg. Hier sitzen sie auf den Händen.
-      - type: number
-        id: inkubation-rechnen
-        text: Lena steckt sich am Dienstagmorgen an. Am Donnerstagmorgen hat sie die ersten Beschwerden. Wie viele Tage dauert ihre Inkubationszeit?
-        answer: 2
-        tolerance: 0
-        unit: Tage
-        mistakes:
-          - answer: 3
-            message: Du hast Dienstag, Mittwoch und Donnerstag gezählt. Die Inkubationszeit ist der Abstand zwischen Ansteckung und ersten Beschwerden.
-          - answer: 1
-            message: Von Dienstag bis Donnerstag sind es zwei volle Tage, nicht einer.
-        explanation: Vom Dienstagmorgen zum Donnerstagmorgen sind es 2 Tage. Das passt zu einer Erkältung (1 bis 3 Tage).
+            info: Der Fall nennt keine Klinke.
+        explanation: Hier sitzen die Erreger im Essen, das in der Wärme stand.
+      - type: multiple-choice
+        id: inkubation-tage
+        text: Karim trifft Lena am Montagnachmittag. Lena hat seit Montagmorgen eine Erkältung und steckt Karim an. Danach sehen sie sich nicht mehr. An welchen Tagen können Karims erste Beschwerden mit der Inkubationszeit einer Erkältung beginnen?
+        options:
+          - text: noch am Montagabend
+            correct: false
+            info: Die Erreger müssen sich erst vermehren.
+          - text: am Dienstag
+            correct: true
+            info: Richtig. Das wäre 1 Tag.
+          - text: am Donnerstag
+            correct: true
+            info: Richtig. Das wären 3 Tage.
+          - text: am Samstag
+            correct: false
+            info: Das wären 5 Tage, zu lang.
+          - text: am Mittwoch
+            correct: true
+            info: Richtig. Das wären 2 Tage.
+        explanation: "1 bis 3 Tage ab Montag: Dienstag bis Donnerstag."
       - type: single-choice
         id: welle-erklaeren
-        text: Lena fehlt seit Montag. Trotzdem werden am Mittwoch, Donnerstag und Freitag immer mehr Kinder krank. Wie lässt sich das erklären?
+        text: Herr Okafor schickt am Montag alle Kinder mit Beschwerden nach Hause. Trotzdem fehlen am Mittwoch und Donnerstag weitere Kinder. Wie lässt sich das erklären?
         options:
-          - text: Die Kinder werden erst krank, wenn Lena zurückkommt.
+          - text: Wer sich ansteckt, hat sofort Beschwerden. Die Kinder haben sich am Mittwoch angesteckt.
             correct: false
-            info: Die Erreger sind schon bei den Kindern. Sie müssen nicht auf Lena warten.
-          - text: Wer sich ansteckt, hat sofort Beschwerden. Die Kinder haben sich also erst am Mittwoch angesteckt.
-            correct: false
-            info: Zwischen Ansteckung und Beschwerden liegt die Inkubationszeit. Die Kinder konnten sich schon am Montag oder davor anstecken.
-          - text: Die Kinder haben sich schon angesteckt, bevor Lena zu Hause blieb. Ihre Beschwerden kommen erst nach der Inkubationszeit.
+            info: Die Inkubationszeit verzögert die Beschwerden.
+          - text: Die Kinder hatten sich schon am Montag angesteckt. Ihre Beschwerden kamen erst nach der Inkubationszeit.
             correct: true
-            info: Richtig. Die Erreger haben sich in den Kindern vermehrt. Beschwerden kommen später, und angesteckt haben sich manche sogar vorher.
-        explanation: Die Inkubationszeit verzögert die Beschwerden. Darum sieht man die Ansteckung erst Tage später.
+            info: Richtig. Die Erreger vermehrten sich unbemerkt.
+          - text: Die Erreger wandern aus dem Klassenzimmer zu den Kindern nach Hause und stecken sie dort an.
+            correct: false
+            info: Erreger brauchen einen Übertragungsweg, sie wandern nicht von allein.
+        explanation: Eine Ansteckung zeigt sich erst Tage später.
       - type: single-choice
-        id: armbeuge-warum
-        text: Herr Okafor sagt, man soll in die Armbeuge husten und nicht in die Hand. Warum?
+        id: armbeuge-vergleich
+        text: Ida hustet in die Armbeuge. Tarik hustet in die Hand und fasst danach die Türklinke an. Mia drückt die Klinke eine Minute später. Wer von den dreien hat nun ein Risiko für eine Schmierinfektion?
         options:
-          - text: Der Stoff des Ärmels tötet die Erreger ab.
+          - text: Ida, weil die Erreger in der Armbeuge bleiben und von dort an die Klinke kommen.
             correct: false
-            info: Der Stoff fängt Tröpfchen auf, tötet aber nicht die Erreger.
-          - text: Die Hand berührt später Stifte und Türklinken, und so geht es als Schmierinfektion weiter.
+            info: Die Armbeuge fasst man nicht an Dinge.
+          - text: Mia, weil Tariks Hand die Erreger auf die Klinke gebracht hat.
             correct: true
-            info: Richtig. Die Armbeuge fasst man nicht an Dinge, die Hand schon.
-          - text: Die Hand ist zu klein und lässt Tröpfchen vorbeifliegen.
+            info: Richtig. Die Erreger wandern von Tariks Hand über die Klinke an Mias Hand.
+          - text: Niemand, weil Erreger auf der trockenen Klinke sofort sterben.
             correct: false
-            info: Auch die Hand fängt Tröpfchen auf. Das Problem ist, was danach mit der Hand geschieht.
-        explanation: Wer in die Hand hustet, hat Erreger an der Hand. Wer die Armbeuge nimmt, bleibt für Dinge und Hände sauber.
-      - type: matching
-        id: schutz-zuordnen
-        text: Welcher Schutz passt zu welchem Übertragungsweg?
-        pairs:
-          - left: Hände 20 bis 30 Sekunden mit Seife waschen
-            right: Schmierinfektion
-          - left: In die Armbeuge husten und Abstand halten
-            right: Tröpfcheninfektion
-          - left: Nur sauberes Wasser trinken
-            right: Lebensmittel und Wasser
-        distractors:
-          - Überträger wie Mücken und Zecken
-        explanation: Der Schutz setzt dort an, wo der Erreger unterwegs ist. Seife entfernt Erreger von den Händen, die Armbeuge fängt Tröpfchen auf, sauberes Wasser enthält keine Erreger.
+            info: Viele Erreger bleiben auf Oberflächen eine Weile ansteckend.
+        explanation: Wer in die Hand hustet, bringt Erreger auf alles, was er anfasst.
+      - type: multiple-choice
+        id: klassenfest
+        text: Beim Klassenfest geht eine Salatschüssel herum, alle benutzen denselben Löffel. Zwei Kinder haben danach Durchfall. Welche Maßnahmen hätten das Risiko verringert?
+        options:
+          - text: Alle waschen sich vor dem Essen 20 bis 30 Sekunden die Hände mit Seife.
+            correct: true
+            info: Richtig. Seife und Wasser spülen Erreger von den Händen.
+          - text: Beim Husten Abstand zu den anderen halten.
+            correct: false
+            info: Das hilft gegen Tröpfchen, nicht gegen Erreger im Essen.
+          - text: Der Salat steht bis zum Essen im Kühlen.
+            correct: true
+            info: Richtig. Kälte bremst Bakterien im Essen.
+          - text: Jeder Gast bekommt ein Taschentuch.
+            correct: false
+            info: Das hilft gegen Tröpfchen, nicht gegen Erreger im Essen.
+        explanation: Saubere Hände und kühles Essen unterbrechen beide Wege.
   - type: section
     id: ausblick
     title: Und was dann?
