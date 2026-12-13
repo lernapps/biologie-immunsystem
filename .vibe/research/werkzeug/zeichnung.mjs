@@ -1,4 +1,6 @@
-// Setzt src/images/koerper-gesamt.svg in src/components/KoerperumrissZeichnung.ts um (Baum der SVG-Elemente).
+// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
+// CC BY-SA 4.0, Oliver Jägle.
+// Setzt src/images/koerper-gesamt.svg in src/components/KoerperumrissAbwehrZeichnung.ts um (Baum der SVG-Elemente).
 // Aufruf: node .vibe/research/werkzeug/zeichnung.mjs   (danach formatiert das Skript die Datei mit vp fmt)
 import { readFileSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -7,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const svg = readFileSync(resolve(root, "src/images/koerper-gesamt.svg"), "utf8");
-const out = resolve(root, "src/components/KoerperumrissZeichnung.ts");
+const out = resolve(root, "src/components/KoerperumrissAbwehrZeichnung.ts");
 
 /** Liest die Elemente (ohne Text) als Baum {t, a, c}. Die SVGs sind einfach: keine Kommentare, kein CDATA. */
 function parse(text) {
@@ -39,7 +41,9 @@ const layers = parts
   .map((n) => n.a.id.slice("ebene-".length));
 
 const ts = `// The drawing of the body outline with its layers, generated from the own drawing koerper-gesamt.svg (src/images/):
-// the tree of its SVG elements, which Koerperumriss.vue renders. Own work, CC BY-SA 4.0, Oliver Jägle.
+// the tree of its SVG elements, which KoerperumrissAbwehr.vue renders.
+// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
+// CC BY-SA 4.0, Oliver Jägle.
 // A component may not load files, so the paths are in the bundle.
 
 /** One SVG element of the drawing: its tag, its attributes and its children. */

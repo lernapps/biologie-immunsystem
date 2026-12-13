@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 5
-failedChecks: { app-content-guide: 3, checks-pass: 3 }
+failedChecks: { accessible: 1, app-content-guide: 3, checks-pass: 7, usable-at-360px: 1 }
 ---
 
 # Plan: biologie-immunsystem, first version

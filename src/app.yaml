@@ -27,6 +27,14 @@ sources:
     url: https://www.msdmanuals.com/de/heim/infektionen/infektionen-mit-atemwegsviren/erkältung
   - title: Lernhelfer, Infektionskrankheiten
     url: https://www.lernhelfer.de/index.php/schuelerlexikon/biologie/artikel/infektionskrankheiten
+  - title: DAK, Erkältung, wie lange ansteckend
+    url: https://www.dak.de/dak/gesundheit/erkrankungen/lungen-und-atemwegserkrankungen/erkaeltung/erkaeltung-wie-lange-ansteckend_154100
+  - title: BIÖG, infektionsschutz.de, Hygiene beim Husten und Niesen
+    url: https://www.infektionsschutz.de/hygienetipps/hygiene-beim-husten-und-niesen/
+  - title: RKI, GrippeWeb (Hinweise zur Armbeuge)
+    url: https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Ueber-GrippeWeb/grippeweb.html
+  - title: Gesundheit.gv.at, Händewaschen
+    url: https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
 scope:
   text: |
     Die App erklärt, wie Infektionskrankheiten durch Bakterien und Viren übertragen werden und verlaufen, wie Antibiotika

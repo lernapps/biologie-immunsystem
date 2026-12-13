@@ -130,87 +130,91 @@ blocks:
     title: Aufgaben
     blocks:
       - type: single-choice
-        id: weg-erkennen
-        text: Karim war nie in der Nähe eines Kranken. Am Samstag aß er Salat vom Buffet, der stundenlang in der Sonne stand. Am Sonntag hat er Durchfall. Auf welchem Weg haben ihn die Erreger am ehesten erreicht?
+        id: welle-tabelle
+        text: Herr Okafor notiert, wann vier Kinder Kontakt zu Lena hatten und wann ihre Beschwerden begannen. Welche Aussage passt zu den Daten?
+        material:
+          - type: table
+            caption: Kontakt zu Lena und erste Beschwerden
+            header: [Kind, Kontakt mit Lena, Beschwerden ab]
+            rowHeaders: true
+            rows:
+              - ["Karim", "Montag", "Dienstag"]
+              - ["Ida", "Montag", "Mittwoch"]
+              - ["Mia", "Montag", "Donnerstag"]
+              - ["Tarik", "Dienstag", "Freitag"]
         options:
-          - text: Über Tröpfchen, die jemand im Raum gehustet hat.
+          - text: Bei allen vier dauerte es gleich lang bis zu den Beschwerden.
             correct: false
-            info: Kein Kontakt zu Kranken, kein Husten im Fall.
-          - text: Über eine Mücke, die ihn gestochen hat.
+            info: Die Zeiten sind 1, 2, 3 und 3 Tage. Die Inkubationszeit ist von Fall zu Fall verschieden.
+          - text: Tarik hat sich bei jemand anderem angesteckt, weil er Lena später traf.
             correct: false
-            info: Von einem Stich steht nichts im Fall.
-          - text: Über das Essen, in dem sich Bakterien vermehrt haben.
+            info: Bei Tarik sind es 3 Tage, das passt zur Inkubationszeit. Ein anderer Ansteckungsweg ist nicht nötig.
+          - text: Die Zeiten liegen zwischen 1 und 3 Tagen. Das passt zu einer Ansteckung bei Lena.
             correct: true
-            info: Richtig. In der Wärme vermehren sich Bakterien im Essen schnell.
-          - text: Über seine Hände, mit denen er eine Türklinke berührt hat.
+            info: Richtig. Die Inkubationszeit einer Erkältung beträgt meist 1 bis 3 Tage, und sie schwankt von Kind zu Kind.
+          - text: Karim ist am ansteckendsten, weil er als Erster krank wurde.
             correct: false
-            info: Der Fall nennt keine Klinke.
-        explanation: Hier sitzen die Erreger im Essen, das in der Wärme stand.
-      - type: multiple-choice
-        id: inkubation-tage
-        text: Karim trifft Lena am Montagnachmittag. Lena hat seit Montagmorgen eine Erkältung und steckt Karim an. Danach sehen sie sich nicht mehr. An welchen Tagen können Karims erste Beschwerden mit der Inkubationszeit einer Erkältung beginnen?
-        options:
-          - text: noch am Montagabend
-            correct: false
-            info: Die Erreger müssen sich erst vermehren.
-          - text: am Dienstag
-            correct: true
-            info: Richtig. Das wäre 1 Tag.
-          - text: am Donnerstag
-            correct: true
-            info: Richtig. Das wären 3 Tage.
-          - text: am Samstag
-            correct: false
-            info: Das wären 5 Tage, zu lang.
-          - text: am Mittwoch
-            correct: true
-            info: Richtig. Das wären 2 Tage.
-        explanation: "1 bis 3 Tage ab Montag: Dienstag bis Donnerstag."
+            info: Die Daten sagen nichts darüber, wie ansteckend jemand ist, nur wann die Beschwerden begannen.
+        explanation: Aus Kontakt und Beschwerdebeginn kannst du die Inkubationszeit ablesen. Sie ist nicht bei jedem gleich.
       - type: single-choice
-        id: welle-erklaeren
-        text: Herr Okafor schickt am Montag alle Kinder mit Beschwerden nach Hause. Trotzdem fehlen am Mittwoch und Donnerstag weitere Kinder. Wie lässt sich das erklären?
+        id: inkubation-rueckwaerts
+        text: Karim hatte am Freitag Kontakt zu Mia und am Montag zu Lena. Beide hatten da schon eine Erkältung. Am Dienstag hat Karim die ersten Beschwerden. Bei wem hat er sich wahrscheinlich angesteckt?
         options:
-          - text: Wer sich ansteckt, hat sofort Beschwerden. Die Kinder haben sich am Mittwoch angesteckt.
+          - text: Bei Mia am Freitag, weil sie ihn zuerst getroffen hat.
             correct: false
-            info: Die Inkubationszeit verzögert die Beschwerden.
-          - text: Die Kinder hatten sich schon am Montag angesteckt. Ihre Beschwerden kamen erst nach der Inkubationszeit.
+            info: Von Freitag bis Dienstag sind es 4 Tage, das ist länger als die übliche Inkubationszeit.
+          - text: Bei Lena am Montag. Das wäre 1 Tag, bei Mia wären es 4 Tage.
             correct: true
-            info: Richtig. Die Erreger vermehrten sich unbemerkt.
-          - text: Die Erreger wandern aus dem Klassenzimmer zu den Kindern nach Hause und stecken sie dort an.
+            info: Richtig. 1 Tag passt zu einer Inkubationszeit von 1 bis 3 Tagen.
+          - text: Bei keinem, weil man erst nach 5 Tagen krank wird.
             correct: false
-            info: Erreger brauchen einen Übertragungsweg, sie wandern nicht von allein.
-        explanation: Eine Ansteckung zeigt sich erst Tage später.
+            info: Bei einer Erkältung dauert es meist 1 bis 3 Tage, nicht 5.
+        explanation: Man rechnet vom Beschwerdebeginn rückwärts um 1 bis 3 Tage und sucht den Kontakt in dieser Zeit.
       - type: single-choice
-        id: armbeuge-vergleich
-        text: Ida hustet in die Armbeuge. Tarik hustet in die Hand und fasst danach die Türklinke an. Mia drückt die Klinke eine Minute später. Wer von den dreien hat nun ein Risiko für eine Schmierinfektion?
+        id: erreger-labor
+        text: Im Labor wächst ein unbekannter Erreger in einer Schale mit reiner Nährlösung, ganz ohne Körperzellen, und seine Zahl verdoppelt sich jede Stunde. Was kannst du daraus schließen?
         options:
-          - text: Ida, weil die Erreger in der Armbeuge bleiben und von dort an die Klinke kommen.
+          - text: Es ist ein Virus, denn Viren vermehren sich in jeder Nährlösung.
             correct: false
-            info: Die Armbeuge fasst man nicht an Dinge.
-          - text: Mia, weil Tariks Hand die Erreger auf die Klinke gebracht hat.
+            info: Viren haben keinen eigenen Stoffwechsel. Ohne Körperzellen können sie sich nicht vermehren.
+          - text: Es ist ein Bakterium, denn nur ein Erreger mit eigenem Stoffwechsel vermehrt sich ohne Wirtszelle.
             correct: true
-            info: Richtig. Die Erreger wandern von Tariks Hand über die Klinke an Mias Hand.
-          - text: Niemand, weil Erreger auf der trockenen Klinke sofort sterben.
+            info: Richtig. Ein Bakterium hat alles Nötige selbst und teilt sich auch in einer Nährlösung.
+          - text: Man kann nichts schließen, denn beide Erreger vermehren sich überall gleich.
             correct: false
-            info: Viele Erreger bleiben auf Oberflächen eine Weile ansteckend.
-        explanation: Wer in die Hand hustet, bringt Erreger auf alles, was er anfasst.
+            info: Der Unterschied liegt im Stoffwechsel. Bakterien brauchen keine Wirtszelle, Viren schon.
+        explanation: Der Bau bestimmt die Vermehrung. Ein Bakterium ist eine Zelle mit Stoffwechsel, ein Virus nicht.
+      - type: single-choice
+        id: kette-unterbrechen
+        text: Tarik hustet in die Hand und fasst danach die Türklinke an. Mia drückt die Klinke und holt danach ihr Brötchen aus der Tasche. Welche Maßnahme von Mia unterbricht die Kette sicher?
+        options:
+          - text: Sie hält beim Essen Abstand zu Tarik.
+            correct: false
+            info: Tarik ist nicht in der Nähe. Der Weg läuft über Klinke und Hände.
+          - text: Sie wäscht sich vor dem Essen die Hände mit Seife.
+            correct: true
+            info: Richtig. Seife und Wasser spülen Erreger von der Hand, bevor sie mit dem Brötchen an den Mund kommen.
+          - text: Sie isst das Brötchen schnell, bevor Erreger darauf kommen.
+            correct: false
+            info: Die Erreger kommen von ihrer Hand aufs Brötchen. Schnelles Essen unterbricht das nicht.
+        explanation: Die Erreger sitzen an der Hand, darum setzt der Schutz an der Hand an.
       - type: multiple-choice
         id: klassenfest
-        text: Beim Klassenfest geht eine Salatschüssel herum, alle benutzen denselben Löffel. Zwei Kinder haben danach Durchfall. Welche Maßnahmen hätten das Risiko verringert?
+        text: Beim Klassenfest stand eine Salatschüssel drei Stunden in der Sonne. Alle benutzten denselben Löffel. Zwei Kinder haben danach Durchfall. Welche Maßnahmen hätten das Risiko verringert?
         options:
-          - text: Alle waschen sich vor dem Essen 20 bis 30 Sekunden die Hände mit Seife.
+          - text: Jeder nimmt ein eigenes Besteck.
             correct: true
-            info: Richtig. Seife und Wasser spülen Erreger von den Händen.
+            info: Richtig. So gelangen Erreger nicht von Hand zu Hand über den Löffel.
           - text: Beim Husten Abstand zu den anderen halten.
             correct: false
-            info: Das hilft gegen Tröpfchen, nicht gegen Erreger im Essen.
-          - text: Der Salat steht bis zum Essen im Kühlen.
+            info: Das hilft gegen Tröpfchen. Hier sitzen Erreger am Löffel und im Salat.
+          - text: Der Salat bleibt bis zum Essen im Kühlen.
             correct: true
-            info: Richtig. Kälte bremst Bakterien im Essen.
-          - text: Jeder Gast bekommt ein Taschentuch.
+            info: Richtig. Kälte bremst die Vermehrung von Bakterien im Essen.
+          - text: Jeder bekommt ein Taschentuch zum Husten.
             correct: false
-            info: Das hilft gegen Tröpfchen, nicht gegen Erreger im Essen.
-        explanation: Saubere Hände und kühles Essen unterbrechen beide Wege.
+            info: Das hilft gegen Tröpfchen beim Husten, aber der Durchfall hier kommt aus Salat und Löffel.
+        explanation: Löffel und Salat sind die Wege in diesem Fall. Eigenes Besteck und Kühlung unterbrechen sie.
   - type: section
     id: ausblick
     title: Und was dann?

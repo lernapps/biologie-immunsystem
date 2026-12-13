@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Krank durch Bakterien und Viren
 summary: Wie Erreger von Mensch zu Mensch kommen, wie eine Infektion verläuft und warum Antibiotika nur gegen Bakterien helfen.
-pages: [recap, infektionskrankheiten]
+pages: [recap, infektionskrankheiten, antibiotika]
