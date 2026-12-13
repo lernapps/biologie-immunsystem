@@ -85,3 +85,10 @@ Masern, KiGGS), Allergieinformationsdienst, Klexikon. Bei Klexikon nicht überno
 3. Aufbau wie oben; Bau, Funktion, Grund vor den Fragen; Tabelle in `.vibe/research/struktur-funktion.md` ergänzen.
 4. Bilder mit Nachweis in `src/images/`; Komponenten mit `.test.ts`.
 5. `npx vp check --fix`, `npx --no -- lernapps check`, Seiten bei 360 und 1280 px ansehen, Commit.
+
+## Rules learned from mistakes
+
+- Die Fehler, die Prüfer bei allen Apps des Epics fanden, gelten hier: richtige Option nicht die längste oder freundlichste und nicht meist an Platz 1; keine Figur behauptet etwas offensichtlich Falsches; keine Wörter der Frage in der richtigen Option; die Regel steht nicht im Aufgabentext; „immer/nie“ nicht nur in falschen Optionen; keine absurden Ablenker.
+- YAML: Text mit Doppelpunkt oder Komma in Anführungszeichen setzen; Listen in Blockform schreiben (das Format-Werkzeug bricht `{ … }` mit Komma um).
+- Eine Recap-Seite am Anfang der App hat keine Figur (`recap-no-setting`); Bilder von Bakterien und Viren gehören auf die Seite `antibiotika`.
+- Text je Seite höchstens 350 Wörter und höchstens vier Textblöcke hintereinander (`explainer-text-load`); Abbildung oder Komponente dazwischenschieben.
