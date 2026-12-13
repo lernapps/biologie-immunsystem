@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 6
-failedChecks: { accessible: 1, app-content-guide: 3, checks-pass: 11, usable-at-360px: 1 }
+failedChecks: { accessible: 1, app-content-guide: 3, checks-pass: 12, usable-at-360px: 1 }
 ---
 
 # Plan: biologie-immunsystem, first version
@@ -190,12 +190,12 @@ Später ein Kapitel ergänzen: Ordner `src/<kapitel>/` mit `chapter.yaml`, Seite
 - [x] Gemeinsame Bausteine: Komponenten Groessenleiste (nm aktiv, #1A7F54), KoerperumrissAbwehr (ebene-abwehr per Fable-Agent, Kontrast ≥3:1, melden an Orchestrator), Resistenzspiel (Logikmodul + Test); alle bei 360 und 1280 px ansehen
 - [x] Kapitel 1: Seite recap (vermehrung-der-bakterien, viren, hygiene) mit Größenleiste, und Seite antibiotika mit Resistenzspiel, Zellwand-Schema (Fable nach Vorlagenprüfung) und Übungen
 - [x] Kapitel 2: recap proteine und Seite unspezifische-abwehr mit Körperumriss Ebene Abwehr, Phagozytose-Schema, Fieber/Entzündung und Übungen; Infektionskurve v2
-- [ ] Kapitel 2: Seite spezifische-abwehr mit Schlüssel-Schloss-Schema, Antikörperbau, B-/Plasma-/Gedächtniszellen, Kurve 1./2. Infektion (v3) und Übungen
-- [ ] Kapitel 3: Seite impfung (aktiv/passiv, Impfstoffarten als Schema, RKI-Daten Masern in src/data, Kurve v4, Fall zur Impfentscheidung mit eigenem Urteil) und Seite allergie (Sensibilisierung/Auslösung, Mastzelle mit IgE, KiGGS-Daten, Vergleich mit Erregerabwehr)
-- [ ] Glossar, Medienübersicht (author/licence je Bild), Quellenliste in app.yaml, README und LICENSE nach Regeln (Oliver Jägle, MIT, CC BY-SA 4.0), Struktur-und-Funktion-Tabelle für alle Seiten, Eigenschaftsprüfung aller Übungen per Skript
+- [x] Kapitel 2: Seite spezifische-abwehr mit Schlüssel-Schloss-Schema, Antikörperbau, B-/Plasma-/Gedächtniszellen, Kurve 1./2. Infektion (v3) und Übungen
+- [x] Kapitel 3: Seite impfung (aktiv/passiv, Impfstoffarten als Schema, RKI-Daten Masern in src/data, Kurve v4, Fall zur Impfentscheidung mit eigenem Urteil) und Seite allergie (Sensibilisierung/Auslösung, Mastzelle mit IgE, KiGGS-Daten, Vergleich mit Erregerabwehr)
+- [x] Glossar, Medienübersicht (author/licence je Bild), Quellenliste in app.yaml, README und LICENSE nach Regeln (Oliver Jägle, MIT, CC BY-SA 4.0), Struktur-und-Funktion-Tabelle für alle Seiten, Eigenschaftsprüfung aller Übungen per Skript
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
