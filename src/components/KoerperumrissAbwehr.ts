@@ -1,11 +1,11 @@
 // What KoerperumrissAbwehr.vue decides without the DOM: which layers the learner can switch, which attributes a part
 // of the drawing gets while some layers are on, and the sentence that names the layers on.
-// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
-// CC BY-SA 4.0, Oliver Jägle.
+// Körperumriss aus lernapps/biologie-nerven (work), das auf biologie-kreislauf (#411) und biologie-koerper (#410)
+// beruht; Ebene Abwehr ergänzt; eigene Zeichnung CC BY-SA 4.0, Oliver Jägle.
 import type { Part } from "./KoerperumrissAbwehrZeichnung.ts";
 
-/** The layers the learner can switch; the outline is always on, the layer of the nerves is still empty. */
-export const known = ["skelett", "muskeln", "verdauung", "atmung", "kreislauf", "abwehr"] as const;
+/** The layers the learner can switch, in the order from below; the outline is always on. */
+export const known = ["skelett", "muskeln", "verdauung", "atmung", "kreislauf", "nerven", "hormone", "abwehr"] as const;
 
 /** The id of a layer the learner can switch. */
 export type SwitchId = (typeof known)[number];

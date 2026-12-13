@@ -1,5 +1,5 @@
-// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
-// CC BY-SA 4.0, Oliver Jägle.
+// Körperumriss aus lernapps/biologie-nerven (work), das auf biologie-kreislauf (#411) und biologie-koerper (#410)
+// beruht; Ebene Abwehr ergänzt; eigene Zeichnung CC BY-SA 4.0, Oliver Jägle.
 // Baut KoerperumrissAbwehr.vue allein als Bibliothek (vue bleibt außen) in einen temporären Ordner und gibt die
 // gzip-Größe von JS und CSS aus. Grenze für eine Komponente: 20 kB gzip.
 // Aufruf: node .vibe/research/werkzeug/groesse.mjs [Pfad zu einer anderen .vue-Datei]

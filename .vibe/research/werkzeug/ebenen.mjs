@@ -1,8 +1,9 @@
-// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
-// CC BY-SA 4.0, Oliver Jägle.
+// Körperumriss aus lernapps/biologie-nerven (work), das auf biologie-kreislauf (#411) und biologie-koerper (#410)
+// beruht; Ebene Abwehr ergänzt; eigene Zeichnung CC BY-SA 4.0, Oliver Jägle.
 // Erzeugt die Ebenen Atmung, Kreislauf und Abwehr des Körperumrisses: koerper-atmung.svg, koerper-kreislauf.svg,
 // koerper-abwehr.svg, die drei *-mit-umriss.svg und die Gruppen in koerper-gesamt.svg.
-// Aufruf: node .vibe/research/werkzeug/ebenen.mjs   (danach zeichnung.mjs für KoerperumrissZeichnung.ts)
+// Die Ebene Abwehr liegt in koerper-gesamt.svg als oberste, über Nerven und Hormonen (ebenen-nerven-hormone.mjs).
+// Aufruf: node .vibe/research/werkzeug/ebenen.mjs   (danach zeichnung.mjs für KoerperumrissAbwehrZeichnung.ts)
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -219,17 +220,15 @@ gesamt = gesamt
   .replace("</defs>", `${atMuster("ge-at-")}${krMuster("ge-kr-")}${abMuster("ge-ab-")}</defs>`)
   .replace(/<g id="ebene-atmung"(\/>|>.*<\/g>)\n/, `${g("atmung", atmung("ge-at-"))}\n`)
   .replace(/<g id="ebene-abwehr"(\/>|>.*<\/g>)\n/, "")
-  .replace(
-    /<g id="ebene-kreislauf"(\/>|>.*<\/g>)\n/,
-    `${g("kreislauf", kreislauf("ge-kr-"))}\n${g("abwehr", abwehr("ge-ab-"))}\n`,
-  )
+  .replace(/<g id="ebene-kreislauf"(\/>|>.*<\/g>)\n/, `${g("kreislauf", kreislauf("ge-kr-"))}\n`)
+  .replace("</svg>", `${g("abwehr", abwehr("ge-ab-"))}\n</svg>`)
   .replace(
     /<title id="ge-titel">.*<\/title>/,
-    `<title id="ge-titel">Körper des Menschen mit Skelett, Muskeln, Verdauungsorganen, Atmungsorganen, Kreislauf und Abwehr</title>`,
+    `<title id="ge-titel">Körper des Menschen mit Skelett, Muskeln, Verdauungsorganen, Atmungsorganen, Kreislauf, Nervensystem, Hormondrüsen und Abwehr</title>`,
   )
   .replace(
     /<desc id="ge-beschr">.*<\/desc>/,
-    `<desc id="ge-beschr">Körperumriss von vorn mit sechs übereinander liegenden Ebenen: Skelett, Muskeln, Verdauungsorgane, Atmungsorgane (Luftröhre, Lunge, Zwerchfell), Kreislauf (Herz und Blutgefäße) und Abwehr (Lymphknoten, Lymphbahnen, Thymus, Milz, Knochenmark). Die Ebenen lassen sich einzeln ein- und ausblenden.</desc>`,
+    `<desc id="ge-beschr">Körperumriss von vorn mit acht übereinander liegenden Ebenen: Skelett, Muskeln, Verdauungsorgane, Atmungsorgane (Luftröhre, Lunge, Zwerchfell), Kreislauf (Herz und Blutgefäße), Nervensystem (Gehirn, Rückenmark, Nerven), Hormondrüsen (Hypophyse, Schilddrüse, Nebennieren, Bauchspeicheldrüse) und Abwehr (Lymphknoten, Lymphbahnen, Thymus, Milz, Knochenmark). Die Ebenen lassen sich einzeln ein- und ausblenden.</desc>`,
   );
 writeFileSync(gesamtPfad, gesamt);
 
@@ -251,5 +250,8 @@ for (const { name, f } of [
   );
 console.log(
   `Abwehr-Linie/Kreislauf-Linie ${k(AB.linie, KR.linie)}, Abwehr-Linie/Atmung-Linie ${k(AB.linie, AT.linie)}`,
+);
+console.log(
+  `Abwehr-Linie/Nerven-Linie ${k(AB.linie, "#3d4a5c")}, Abwehr-Linie/Hormon-Linie ${k(AB.linie, "#6b5a00")}; Füllung Abwehr/Nerven ${k(AB.flaeche, "#d5dbe5")}, Abwehr/Hormone ${k(AB.flaeche, "#f4e88a")}`,
 );
 console.log(`Atmung-Linie/Kreislauf-Linie ${k(AT.linie, KR.linie)}, Füllungen ${k(AT.flaeche, KR.flaeche)}`);

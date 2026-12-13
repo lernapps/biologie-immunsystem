@@ -1,5 +1,5 @@
-// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
-// CC BY-SA 4.0, Oliver Jägle.
+// Körperumriss aus lernapps/biologie-nerven (work), das auf biologie-kreislauf (#411) und biologie-koerper (#410)
+// beruht; Ebene Abwehr ergänzt; eigene Zeichnung CC BY-SA 4.0, Oliver Jägle.
 import { expect, test } from "vite-plus/test";
 import { attrsOf, known, statusSentence, toggled, type Layer } from "./KoerperumrissAbwehr.ts";
 import { parts, type Part } from "./KoerperumrissAbwehrZeichnung.ts";
@@ -11,15 +11,29 @@ const ids = (list: Part[]): string[] =>
 const group = (layer: string): Part | undefined => parts.find((part) => part.a["id"] === `ebene-${layer}`);
 
 test("the drawing has the outline and each layer as a group with content, in the order from below", () => {
-  const layers = ["umriss", "skelett", "muskeln", "verdauung", "atmung", "kreislauf", "abwehr"];
+  const layers = ["umriss", "skelett", "muskeln", "verdauung", "atmung", "kreislauf", "nerven", "hormone", "abwehr"];
   for (const layer of layers) expect(group(layer)?.c?.length ?? 0).toBeGreaterThan(0);
   const order = parts.flatMap((part) => (part.a["id"]?.startsWith("ebene-") ? [part.a["id"].slice(6)] : []));
-  expect(order).toEqual([...layers, "nerven"]);
+  expect(order).toEqual(layers);
 });
 
-test("the layer of the nerves is still an empty placeholder", () => {
-  expect(group("nerven")).toBeDefined();
-  expect(group("nerven")?.c).toBeUndefined();
+test("the nerves and the hormone glands have their own colours and their own pattern", () => {
+  const nerves = JSON.stringify(group("nerven"));
+  expect(nerves).toContain("#3d4a5c");
+  expect(nerves).toContain("url(#ge-ne-blaetter)");
+  expect(nerves).toContain('"t":"circle"');
+  const glands = JSON.stringify(group("hormone"));
+  expect(glands).toContain("#6b5a00");
+  expect(glands).toContain("url(#ge-ho-tropfen)");
+});
+
+test("the layer of the immune system shares no colour and no pattern with the nerves and the hormone glands", () => {
+  const colours = (layer: string): string[] => [
+    ...new Set(JSON.stringify(group(layer)).match(/#[0-9a-f]{6}\b|url\(#[a-z-]+\)/g)),
+  ];
+  const immune = colours("abwehr");
+  expect(immune.toSorted()).toEqual(["#2e6b2e", "#cfe8c8", "url(#ge-ab-rauten)"]);
+  for (const other of ["nerven", "hormone"]) for (const colour of colours(other)) expect(immune).not.toContain(colour);
 });
 
 test("the lungs and the heart have their own pattern, not only their own colour", () => {
@@ -75,8 +89,14 @@ const display = (layer: string, on: string[]): string | undefined => {
   return part ? attrsOf(part, on)["display"] : "missing";
 };
 
-test("the learner can switch the layer of the immune system, like the five layers before it", () => {
-  expect(known).toEqual(["skelett", "muskeln", "verdauung", "atmung", "kreislauf", "abwehr"]);
+test("the learner can switch all eight layers; the layer of the immune system is the one on top", () => {
+  expect(known).toEqual(["skelett", "muskeln", "verdauung", "atmung", "kreislauf", "nerven", "hormone", "abwehr"]);
+  for (const layer of known) {
+    expect(display(layer, [])).toBe("none");
+    expect(display(layer, [layer])).toBeUndefined();
+    for (const other of known) if (other !== layer) expect(display(other, [layer])).toBe("none");
+  }
+  expect(display("abwehr", [...known])).toBeUndefined();
 });
 
 test("the layer of the immune system is off until its switch is used; the outline is always on", () => {
@@ -87,7 +107,8 @@ test("the layer of the immune system is off until its switch is used; the outlin
   expect(on).toEqual(["abwehr"]);
   expect(display("abwehr", on)).toBeUndefined();
   expect(display("skelett", on)).toBe("none");
-  expect(display("nerven", ["nerven"])).toBe("none");
+  expect(display("nerven", on)).toBe("none");
+  expect(display("hormone", on)).toBe("none");
   on = toggled(on, "abwehr");
   expect(display("abwehr", on)).toBe("none");
 });

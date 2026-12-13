@@ -1,5 +1,5 @@
-// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
-// CC BY-SA 4.0, Oliver Jägle.
+// Körperumriss aus lernapps/biologie-nerven (work), das auf biologie-kreislauf (#411) und biologie-koerper (#410)
+// beruht; Ebene Abwehr ergänzt; eigene Zeichnung CC BY-SA 4.0, Oliver Jägle.
 // Setzt src/images/koerper-gesamt.svg in src/components/KoerperumrissAbwehrZeichnung.ts um (Baum der SVG-Elemente).
 // Aufruf: node .vibe/research/werkzeug/zeichnung.mjs   (danach formatiert das Skript die Datei mit vp fmt)
 import { readFileSync, writeFileSync } from "node:fs";
@@ -42,8 +42,8 @@ const layers = parts
 
 const ts = `// The drawing of the body outline with its layers, generated from the own drawing koerper-gesamt.svg (src/images/):
 // the tree of its SVG elements, which KoerperumrissAbwehr.vue renders.
-// Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr; eigene Zeichnung
-// CC BY-SA 4.0, Oliver Jägle.
+// Körperumriss aus lernapps/biologie-nerven (work), das auf biologie-kreislauf (#411) und biologie-koerper (#410)
+// beruht; Ebene Abwehr ergänzt; eigene Zeichnung CC BY-SA 4.0, Oliver Jägle.
 // A component may not load files, so the paths are in the bundle.
 
 /** One SVG element of the drawing: its tag, its attributes and its children. */

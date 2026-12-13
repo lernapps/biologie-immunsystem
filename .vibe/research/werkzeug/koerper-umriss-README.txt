@@ -1,8 +1,10 @@
 KÖRPERUMRISS MIT ORGAN-EBENEN (Biologie Klasse 5-6; Ebene Abwehr für Klasse 9-10)
 ==================================================================================
 
-Herkunft: Körperumriss aus lernapps/biologie-kreislauf (#411, #410), erweitert um die Ebene Abwehr;
-eigene Zeichnung CC BY-SA 4.0, Oliver Jägle. Die Dateien liegen in src/images/ (koerper-*.svg) und
+Herkunft: Körperumriss aus lernapps/biologie-nerven (work), das auf biologie-kreislauf (#411) und
+biologie-koerper (#410) beruht; Ebene Abwehr ergänzt; eigene Zeichnung CC BY-SA 4.0, Oliver Jägle.
+Acht Ebenen: skelett, muskeln, verdauung, atmung, kreislauf, nerven, hormone (alle unverändert aus
+biologie-nerven) und abwehr (oben auf). Die Dateien liegen in src/images/ (koerper-*.svg) und
 src/components/ (KoerperumrissAbwehr.vue, .ts, .test.ts, KoerperumrissAbwehrZeichnung.ts).
 
 Lizenz: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.de)
@@ -28,11 +30,18 @@ koerper-atmung-mit-umriss.svg      Atmung auf Umriss
 koerper-kreislauf-mit-umriss.svg   Kreislauf auf Umriss
 koerper-abwehr.svg                 nur Organe der Abwehr, transparent
 koerper-abwehr-mit-umriss.svg      Abwehr auf Umriss
-koerper-gesamt.svg                 alle Ebenen übereinander + leerer Platzhalter (Nerven)
+koerper-nerven.svg                 nur Gehirn, Rückenmark und Nerven, transparent
+koerper-hormone.svg                nur Hormondrüsen (mit Gehirn-Linie und Nieren zur Orientierung), transparent
+koerper-nerven-mit-umriss.svg      Nerven auf Umriss
+koerper-hormone-mit-umriss.svg     Hormondrüsen auf Umriss
+koerper-gesamt.svg                 alle acht Ebenen übereinander
 koerper-umriss-README.txt          diese Datei
 werkzeug/ebenen.mjs                Erzeuger-Skript für Atmung, Kreislauf und Abwehr: schreibt die sechs
                                    Dateien oben neu und setzt die Gruppen in koerper-gesamt.svg
                                    (mehrfach ausführbar); gibt die Kontrastwerte aus
+werkzeug/ebenen-nerven-hormone.mjs Erzeuger-Skript für Nerven und Hormone (aus biologie-nerven), gleiche
+                                   Arbeitsweise. Reihenfolge: ebenen-nerven-hormone.mjs, ebenen.mjs (setzt
+                                   Abwehr als oberste Gruppe, Titel und Beschreibung), zeichnung.mjs
 werkzeug/zeichnung.mjs             setzt koerper-gesamt.svg in src/components/
                                    KoerperumrissAbwehrZeichnung.ts um (formatiert mit vp fmt)
 werkzeug/groesse.mjs               baut KoerperumrissAbwehr.vue allein und gibt die gzip-Größe aus
@@ -43,19 +52,19 @@ preview/                           PNG-Kontrollbilder (360/1280 px, weiß/dunkel
                                    je Ebene "gesamt-<ebene>-*", Ausschnitte "zoom-*")
 
 Alle SVGs: viewBox="0 0 400 900", Hintergrund transparent, kein Text, kein Skript,
-keine externen Verweise, keine Schriften. Größe: 3-64 kB (gesamt: 64 kB).
-Die gebaute Komponente KoerperumrissAbwehr (alle Ebenen, minifiziert, ohne vue) ist gzip 13,0 kB groß
-(JS 12,7 kB + CSS 0,3 kB; Grenze 20 kB). Zum Vergleich, gleich gemessen: das Original ohne Abwehr 12,0 kB.
+keine externen Verweise, keine Schriften. Größe: 3-83 kB (gesamt: 83 kB).
+Die gebaute Komponente KoerperumrissAbwehr (alle Ebenen, minifiziert, ohne vue) ist gzip 15,4 kB groß
+(JS 15,1 kB + CSS 0,3 kB; Grenze 20 kB). Mit sechs Ebenen (ohne Nerven und Hormone) waren es 13,0 kB.
 Jede Datei hat <title> und <desc> (deutsch) und role="img".
 
 GRUPPEN-IDs
 -----------
-ebene-umriss, ebene-skelett, ebene-muskeln, ebene-verdauung, ebene-atmung, ebene-kreislauf, ebene-abwehr
+ebene-umriss, ebene-skelett, ebene-muskeln, ebene-verdauung, ebene-atmung, ebene-kreislauf, ebene-nerven,
+ebene-hormone, ebene-abwehr
 Teil-Gruppen in ebene-abwehr (von unten nach oben): abwehr-knochenmark, abwehr-lymphbahnen, abwehr-thymus,
 abwehr-milz, abwehr-lymphknoten
-Platzhalter (leer, nur in koerper-gesamt.svg): ebene-nerven
 Reihenfolge in koerper-gesamt.svg von unten nach oben:
-umriss, skelett, muskeln, verdauung, atmung, kreislauf, abwehr, nerven.
+umriss, skelett, muskeln, verdauung, atmung, kreislauf, nerven, hormone, abwehr.
 Schalten z. B. per CSS  #ebene-muskeln{display:none}  oder Attribut display="none".
 In koerper-gesamt.svg sind alle Ebenen sichtbar; die Muskeln verdecken dann große
 Teile des Skeletts. Für die Seiten also Ebenen gezielt ein-/ausblenden.
@@ -84,7 +93,15 @@ Kreislauf  Linie #6b1a6b (Violett-Purpur), Füllung #e3b5e3
            Arterien DURCHGEZOGEN, Venen GESTRICHELT (Stärke 3, Aorta und Hohlvene 5).
            Keine Rot/Blau-Kodierung: Arterie und Vene unterscheiden sich nur über die
            Strichart, die Ebene von allen anderen über Farbe UND Gitter/Hülle.
-
+Nerven     Linie #3d4a5c (Schiefergrau-Blau), Füllung #d5dbe5
+           Muster: dünne durchgezogene Nervenlinien (Stärke 1,3-2,2) auf heller Hülle mit
+           kleinen Knoten (helle Kreise mit dunklem Rand) am Rückenmark und an Verzweigungen;
+           Rückenmark als dunkler Strang mit hellem Kern; Großhirn glatt gefüllt mit
+           Furchen-Linien, Kleinhirn mit feinen Querlinien (Muster)
+Hormone    Linie #6b5a00 (Olivgold), Füllung #f4e88a; Nieren nur hell (#fbf7d9, gestrichelt)
+           Muster: kleine Tropfen in Schilddrüse, Nebennieren und Bauchspeicheldrüse;
+           Hypophyse als Kreis mit Punkt am Stiel unter der Kappe des Hypothalamus;
+           Großhirn-Umriss nur als gestrichelte Orientierungslinie
 Abwehr     Linie #2e6b2e (Grün), Füllung #cfe8c8
            Muster: kleine Rauten (Thymus, Milz, Lymphknoten, Knochenmark). Lymphknoten als kleine
            Bohnen mit Einbuchtung; Lymphbahnen als PUNKTLINIE (Perlschnur, Stärke 2,1) auf heller
@@ -102,7 +119,10 @@ koerper-kreislauf.svg            kr-gitter
 koerper-kreislauf-mit-umriss.svg kru-gitter
 koerper-abwehr.svg               ab-rauten
 koerper-abwehr-mit-umriss.svg    abu-rauten
-koerper-gesamt.svg               ge-mu-faser-…, ge-vd-punkte, ge-at-blaeschen, ge-kr-gitter, ge-ab-rauten
+koerper-gesamt.svg               ge-mu-faser-…, ge-vd-punkte, ge-at-blaeschen, ge-kr-gitter, ge-ne-blaetter,
+                                 ge-ho-tropfen, ge-ab-rauten
+koerper-nerven.svg / -mit-umriss ne-blaetter / neu-blaetter
+koerper-hormone.svg / -mit-umriss ho-tropfen / hou-tropfen
 title/desc-IDs: um-, sk-, mu-, vd-, at-, kr-, ab-, sku-, muu-, vdu-, atu-, kru-, abu-, ge-
 (jeweils …titel / …beschr)
 
@@ -115,6 +135,8 @@ Verdauung        5,1                              3,6                          5
 Atmung           6,0                              4,9                          6,8
 Kreislauf        9,3                              6,0                         10,6
 Abwehr           5,7                              4,9                          6,4
+Nerven           8,0                              6,5                          9,0
+Hormone          6,0                              5,4                          6,8
 Gegen die helle Körperfläche liegen alle Linien über 4,5:1. Auf der EIGENEN Füllung
 erreichen Muskel- und Verdauungslinien nur ca. 3,6-3,7:1 (über 3:1 für Grafik, unter
 4,5:1) - das folgt aus den vorgegebenen Farbpaaren. Auf dunklem Seitenhintergrund
@@ -277,3 +299,13 @@ Allgemein
 - Die Figur ist streng spiegelsymmetrisch (rechte Bildhälfte gespiegelt), außer den
   Ebenen Verdauung, Atmung (Herzbucht), Kreislauf (Herz, Aorta, Hohlvene) und Abwehr (Milz, Thymus-Lappen,
   Brustmilchgang).
+
+ABWEHR GEGEN NERVEN UND HORMONE (acht Ebenen)
+---------------------------------------------
+Helligkeitskontrast der Linien: Abwehr/Nerven 1,4:1, Abwehr/Hormone 1,1:1; Füllungen 1,1 und 1,0. Die
+Unterscheidung trägt also nicht die Helligkeit, sondern dreierlei: Farbton (Grün gegen Schiefergrau und
+Olivgold-Gelb), Muster (Rauten gegen Querlinien und gefüllte Tropfen) und Form/Strichart (Bohnen und
+PUNKTLINIE gegen durchgezogene dünne Nervenlinien mit Kreis-Knoten und gegen kompakte Drüsen).
+Berührungen, wenn alle drei an sind: die Hals-Lymphknoten liegen über den Flügeln der Schilddrüse, die
+Milz berührt die Nebenniere rechts im Bild am Rand, der Thymus liegt über dem Rückenmark; die Abwehr liegt
+oben und bleibt ganz sichtbar. Kontrollbilder (Playwright, 360 und 1280 px) wurden angesehen.
