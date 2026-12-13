@@ -11,9 +11,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          In der Klasse 9b fehlt am Montag Lena. Am Freitag sind es zwölf Kinder. Wie wird aus einem kranken Kind eine
-          ganze Welle? Nach dieser Seite kannst du erklären, wie **Erreger** von Mensch zu Mensch kommen, wie eine
-          Infektion abläuft und woran du einen Schutz erkennst, der zum Weg passt.
+          Die Klasse 9b mit ihrem Lehrer Herrn Okafor: mit Lena, Tarik, Mia, Ida und Karim. Nach dieser Seite kannst du
+          erklären, wie **Erreger** von Mensch zu Mensch kommen, wie eine Infektion abläuft und welcher Schutz zu
+          welchem Weg passt.
   - type: section
     id: einstieg
     title: Erst die Zahlen ansehen
@@ -30,8 +30,7 @@ blocks:
           - ["Freitag", "12"]
       - type: text
         text: |
-          Die Zahl verdoppelt sich jeden Tag. Lena ist aber seit Montag zu Hause und steckt niemanden mehr an. Wie kann es
-          trotzdem so schnell mehr werden? Die Erklärung kommt jetzt Schritt für Schritt.
+          Die Zahl verdoppelt sich täglich. Wie geht das?
   - type: section
     id: erklaerung
     title: Wie eine Infektion entsteht und verläuft
@@ -39,27 +38,19 @@ blocks:
       - type: text
         text: |
           Eine **Infektion** beginnt, wenn **Erreger** in den Körper gelangen und sich dort vermehren. Erreger sind meist
-          Bakterien oder Viren. Bakterien sind winzige Zellen, die sich selbst durch Teilung vermehren, auch in einem
-          Lebensmittel. Viren haben keinen eigenen Stoffwechsel. Sie vermehren sich darum nur in Körperzellen. Erst wenn
-          die Erreger Beschwerden machen, spricht man von einer **Infektionskrankheit**. Man kann sich auch anstecken, ohne
-          etwas zu merken.
+          Bakterien oder Viren. Bakterien vermehren sich selbst durch Teilung, auch in einem Lebensmittel. Viren haben
+          keinen eigenen Stoffwechsel und vermehren sich darum nur in Körperzellen. Machen sie Beschwerden, ist es eine
+          **Infektionskrankheit**.
       - type: definition
         term: Infektion
-        explanation: Eine Infektion ist das Eindringen und Vermehren von Erregern im Körper.
+        explanation: Eindringen und Vermehren von Erregern im Körper.
       - type: definition
         term: Erreger
-        explanation: Ein Erreger ist ein Bakterium, ein Virus oder ein anderer Winzling, der eine Infektion auslösen kann.
-      - type: definition
-        term: Infektionskrankheit
-        explanation: Eine Infektionskrankheit ist eine Infektion, die Beschwerden macht.
+        explanation: Ein Bakterium, ein Virus oder ein anderer Winzling, der eine Infektion auslösen kann.
       - type: section
         id: wege
         title: Auf welchen Wegen Erreger zu dir kommen
         blocks:
-          - type: text
-            text: |
-              Damit sich ein Erreger vermehren kann, muss er erst in einen Körper gelangen. Der Weg heißt
-              **Übertragungsweg**. Viele Erreger sind so klein, dass man sie nicht sieht, darum bemerkst du den Weg nicht.
           - type: labelled-figure
             image: images/ansteckungswege.svg
             alt: "Vier Bilder mit Strichfiguren. 1 Eine Person hustet, kleine Tröpfchen fliegen zu einer zweiten Person. 2 Eine Hand berührt eine Türklinke und danach den Mund. 3 Ein Essen und ein Glas Wasser mit Erregern. 4 Eine Mücke sticht in einen Arm, eine Zecke sitzt auf der Haut."
@@ -75,43 +66,64 @@ blocks:
             licence: CC-BY-SA-4.0
           - type: text
             text: |
-              - **Tröpfchen und Aerosole:** Beim Husten, Niesen und Sprechen gelangen winzige Tröpfchen in die Luft. Wer
-                sie einatmet, kann sich anstecken. Darum hilft es, in die Armbeuge zu husten und Abstand zu halten.
-              - **Schmierinfektion:** Erreger bleiben an den Händen und an Dingen wie Türklinken. Mit der Hand gelangen sie
-                an Mund, Nase oder Augen. Darum hilft es, die Hände mit Seife zu waschen.
-              - **Lebensmittel und Wasser:** Erreger vermehren sich in Essen, das schlecht aufbewahrt wurde. Darum hilft
-                sauberes Wasser und gute Küchenhygiene.
-              - **Überträger:** Stechende Insekten und Zecken tragen Erreger von einem Körper zum nächsten.
+              Der Weg der Erreger von einem Körper zum nächsten heißt **Übertragungsweg**.
+
+              - **Tröpfchen und Aerosole:** Husten, Niesen und Sprechen schleudern winzige Tröpfchen in die Luft, die man
+                einatmen kann. Darum: in die Armbeuge husten, Abstand halten.
+              - **Schmierinfektion:** Erreger bleiben an Händen und Türklinken und kommen mit der Hand an Mund, Nase
+                oder Augen. Darum: Hände mit Seife waschen.
+              - **Lebensmittel und Wasser:** Erreger vermehren sich in schlecht gelagertem Essen. Darum: Küchenhygiene.
+              - **Überträger:** Stechende Insekten und Zecken tragen Erreger von Körper zu Körper.
           - type: definition
             term: Tröpfcheninfektion
-            explanation: Bei einer Tröpfcheninfektion atmet man Tröpfchen ein, die ein Kranker beim Husten, Niesen oder Sprechen in die Luft abgibt.
+            explanation: Ansteckung durch eingeatmete Tröpfchen eines Kranken.
           - type: definition
             term: Schmierinfektion
-            explanation: Bei einer Schmierinfektion gelangen Erreger über Hände oder Dinge an Mund, Nase oder Augen.
+            explanation: Ansteckung über Hände oder Dinge, die Mund, Nase oder Augen berühren.
       - type: section
         id: verlauf
         title: Was zwischen Ansteckung und Erkältung passiert
         blocks:
-          - type: text
-            text: |
-              Nach der Ansteckung merkst du zuerst nichts. Die Erreger müssen sich erst vermehren, bis es so viele sind,
-              dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Bei einer Erkältung dauert sie meist 1
-              bis 3 Tage, bei einer Grippe 1 bis 2 Tage. Dann beginnen die Beschwerden. Erst nach einigen Tagen
-              erholst du dich. Wichtig: Weil die Erreger sich schon in der Inkubationszeit vermehren, kann man
-              andere schon anstecken, bevor man etwas spürt. Bei der Grippe gilt das bereits einen Tag vor den ersten
-              Beschwerden. So wächst die Welle in der Klasse weiter, obwohl Lena längst zu Hause ist.
-          - type: definition
-            term: Inkubationszeit
-            explanation: Die Inkubationszeit ist die Zeit von der Ansteckung bis zu den ersten Beschwerden.
           - type: vue-component
             component: InfektionsKurve
-            props: {}
-            nojs: ""
+            props:
+              alt: "Schema über der Zeit ohne Zahlen. Die Erreger steigen nach der Ansteckung, erreichen einen Gipfel und fallen. Das Fieber steigt kurz danach. Ein Band markiert die Inkubationszeit bis zu den ersten Beschwerden."
+              legend: Ebenen der Infektionskurve
+              layers:
+                - id: erreger
+                  label: Erreger
+                  description: "steigen nach der Ansteckung, erreichen einen Gipfel und fallen"
+                - id: fieber
+                  label: Fieber
+                  description: "steigt kurz nach den Erregern und fällt wieder"
+              shown: [erreger]
+              incubationLabel: Inkubationszeit
+              symptomsLabel: erste Beschwerden
+              timeLabel: Zeit
+              levelLabel: Menge oder Stärke
+              status: "Eingeschaltet: {layers}."
+              none: keine Ebene
+            nojs: |
+              Die Kurve zeigt über der Zeit, wie eine Infektion verläuft. Nach der Ansteckung steigt die Zahl der Erreger,
+              erreicht einen Gipfel und fällt wieder. In der Inkubationszeit zwischen Ansteckung und ersten Beschwerden
+              steigen die Erreger schon. Das Fieber steigt kurz nach den Erregern und fällt wieder. Die Kurve ist ein
+              Schema ohne Zahlenwerte.
+          - type: text
+            text: |
+              Nach der Ansteckung merkst du nichts: Die Erreger müssen sich erst vermehren, bis es so viele sind,
+              dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Sie dauert bei einer Erkältung meist 1
+              bis 3 Tage, bei Grippe 1 bis 2. Weil sich die Erreger schon dann vermehren, kann man andere schon
+              anstecken, bevor man etwas spürt. Bei der Grippe gilt das schon einen Tag vor den ersten Beschwerden. So wächst die Welle
+              weiter. Die **Infektionskurve** zeigt den Ablauf als Schema ohne Zahlen;
+              warum das Fieber steigt, siehst du in Kapitel 2.
+          - type: definition
+            term: Inkubationszeit
+            explanation: Zeit von der Ansteckung bis zu den ersten Beschwerden.
           - type: note
             title: Merke
             blocks:
               - type: text
-                text: Erreger gelangen auf bestimmten Wegen in den Körper. Zwischen Ansteckung und ersten Beschwerden liegt die Inkubationszeit. In dieser Zeit steckt man schon andere an.
+                text: Schutz muss zum Übertragungsweg passen. Schon in der Inkubationszeit steckt man an.
   - type: section
     id: uebung
     title: Aufgaben
@@ -189,6 +201,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Kinder der 9b haben sich angesteckt. Aber was machen Bakterien und Viren im Körper genau, und warum helfen
-          Antibiotika nur bei manchen Krankheiten? Das siehst du auf der nächsten Seite. Danach lernst du, wie sich
-          dein Körper wehrt.
+          Die Kinder der 9b haben sich angesteckt. Warum helfen Antibiotika nur bei manchen Krankheiten? Das siehst
+          du auf der nächsten Seite.
