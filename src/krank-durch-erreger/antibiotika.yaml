@@ -11,7 +11,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Tarik hat eine bakterielle Mandelentzündung. Seine Ärztin verschreibt ihm ein **Antibiotikum**. Lenas Erkältung
+          Einige Wochen nach der Erkältungswelle hat Tarik eine bakterielle Mandelentzündung. Seine Ärztin verschreibt ihm ein **Antibiotikum**. Lenas Erkältung
           dagegen behandelt sie nicht damit. Warum hilft das Mittel bei Tarik, aber nicht bei Lena? Nach dieser Seite
           kannst du erklären, wie Antibiotika wirken, wo ihre Grenze liegt und wie **Resistenzen** entstehen.
   - type: section
@@ -21,14 +21,14 @@ blocks:
       - type: figure
         image: images/kokken-rem.jpg
         alt: "Schwarzweißes Elektronenmikroskop-Bild: viele runde Bakterien in einem Haufen, unten ein Balken von 5 Mikrometern."
-        caption: Kugelförmige Bakterien (Kokken) im Elektronenmikroskop. Der Balken ist 5 µm lang.
+        caption: Kugelförmige Bakterien (Kokken, so heißen runde Bakterien) im Elektronenmikroskop. Der Balken ist 5 µm lang.
         source: "CDC Public Health Image Library, PHIL 7820, https://phil.cdc.gov/Details.aspx?pid=7820"
         author: "CDC / Janice Haney Carr, Jeff Hageman"
         licence: LicenseRef-PD
       - type: figure
         image: images/grippeviren-tem.jpg
         alt: "Elektronenmikroskop-Bild: mehrere runde Grippeviren, deren Oberfläche mit kleinen Spitzen besetzt ist."
-        caption: Grippeviren im Elektronenmikroskop (eingefärbt). Ein Grippevirus ist etwa 100 nm groß, rund 20-mal kleiner als ein Bakterium.
+        caption: Grippeviren im Elektronenmikroskop (eingefärbt). Ein Grippevirus ist etwa 100 nm groß und damit viel kleiner als ein Bakterium. 1 µm sind 1 000 nm.
         source: "CDC Public Health Image Library, PHIL 10072, https://phil.cdc.gov/Details.aspx?pid=10072"
         author: "CDC / Dr. F. A. Murphy"
         licence: LicenseRef-PD
@@ -88,7 +88,7 @@ blocks:
           In der Schale unten siehst du das vereinfacht: 40 Bakterien, eines davon von Anfang an resistent (die Raute).
           Jeden Tag teilen sich alle. Solange das Antibiotikum genommen wird, sterben 90 von 100 empfindlichen Bakterien am
           Tag, die resistenten nicht. Stelle die Tage der Einnahme ein, starte und gehe Tag für Tag weiter. Vergleiche
-          eine kurze mit einer langen Einnahme. Die Zahlen sind ein Modell, keine Messung: In Wirklichkeit ist ein resistentes Bakterium viel seltener als eines von 40. Ein Antibiotikum nimmt man immer so lange, wie die Ärztin es verordnet.
+          eine kurze mit einer langen Einnahme. Die Zahlen sind ein Modell, keine Messung: In Wirklichkeit ist ein resistentes Bakterium viel seltener als eines von 40. Im Modell fehlt die Abwehr des Körpers. Bei kurzer Einnahme erholen sich die empfindlichen Bakterien wieder, und die Krankheit kommt zurück. Darum nimmt man ein Antibiotikum immer so lange, wie die Ärztin es verordnet.
       - type: vue-component
         component: Resistenzspiel
         props:

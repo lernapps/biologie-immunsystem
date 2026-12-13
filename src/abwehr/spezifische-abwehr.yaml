@@ -39,8 +39,9 @@ blocks:
       - type: text
         text: |
           Die Abwehrzellen entstehen und reifen in **Knochenmark** und **Thymus**. Sie treffen Erreger in den **Lymphknoten**
-          und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Was die Organe tun, erfährst du
-          gleich.
+          und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Der **Thymus** liegt hinter dem Brustbein, die
+          **Milz** links oben im Bauch, **Lymphknoten** liegen am Hals, in den Achseln und in den Leisten, das
+          **Knochenmark** in Becken und Oberschenkelknochen. Was die Organe tun, erfährst du gleich.
   - type: section
     id: erklaerung
     title: Erkennen, markieren, merken
@@ -181,7 +182,7 @@ blocks:
           - text: Mia hat Mumps und Röteln gerade, weil dagegen keine Antikörper da sind.
             correct: false
             info: Dass keine Antikörper da sind, heißt nur, dass ihr Körper diese Viren nicht kennt.
-          - text: Mia hatte Masern oder wurde geimpft. Gegen Mumps und Röteln ist sie nicht geschützt.
+          - text: Mia hatte Masern. Gegen Mumps und Röteln ist sie nicht geschützt.
             correct: true
             info: Richtig. Ihre Abwehr kennt nur das Masernvirus, für die anderen gibt es noch kein Fahndungsfoto.
         explanation: Antikörper passen nur zu einem Antigen. Der Test zeigt, welche Erreger die Abwehr kennt.
@@ -213,6 +214,20 @@ blocks:
             correct: false
             info: Auch gegen Viren entstehen Gedächtniszellen, zum Beispiel gegen Masernviren.
         explanation: Das Gedächtnis erkennt nur dasselbe Antigen. Verändert sich das Virus, hilft es weniger.
+      - type: single-choice
+        id: lymphknoten-hals
+        text: Der Arzt tastet bei Lena geschwollene Knoten am Hals. Was bedeutet das?
+        options:
+          - text: In den Lymphknoten vermehren sich Abwehrzellen, weil dort eine Infektion bekämpft wird.
+            correct: true
+            info: Richtig. In den Lymphknoten treffen Erreger auf passende Abwehrzellen, und diese vermehren sich.
+          - text: Die Erreger haben sich in den Lymphknoten eingenistet und lassen sie anschwellen.
+            correct: false
+            info: Die Schwellung kommt von den Abwehrzellen, die sich dort vermehren.
+          - text: Die Knochen am Hals wachsen, weil das Knochenmark mehr Zellen bildet.
+            correct: false
+            info: Lymphknoten sind keine Knochen. Das Knochenmark liegt in den Knochen und bildet Zellen.
+        explanation: Geschwollene Lymphknoten zeigen, dass dort Abwehrzellen arbeiten.
       - type: single-choice
         id: bindestellen
         text: Forscher stellen Antikörper her, die nur eine Bindestelle haben statt zwei. Was können diese Antikörper nicht mehr?

@@ -111,8 +111,13 @@ blocks:
             text: |
               Wer geimpft ist, schützt sich und andere. Sind viele Menschen geschützt, kann ein Erreger sich kaum ausbreiten.
               Das heißt **Gemeinschaftsschutz**. Davon haben auch Babys und Menschen etwas, die nicht geimpft werden können.
-              Bei Masern braucht man dafür etwa 95 von 100 geschützten Menschen, ein Richtwert. Weil dann fast jede Ansteckungskette bei einem Geschützten endet. Eine Impfung kann Rötung an der Einstichstelle
+              Bei Masern braucht man dafür etwa 95 von 100 geschützten Menschen, ein Richtwert. Dann endet fast jede Ansteckungskette bei einem Geschützten. Eine Impfung kann Rötung an der Einstichstelle
               oder leichtes Fieber machen. Das ist keine Krankheit, sondern ein Zeichen, dass die Abwehr arbeitet.
+          - type: text
+            text: |
+              Der starke Rückgang der Masernfälle 2020 bis 2022 hängt laut RKI auch mit den Corona-Maßnahmen zusammen. Wichtig
+              fürs Urteilen: Ein **Fakt** lässt sich mit einer Quelle prüfen. Eine **Wertung** sagt, was jemand für richtig oder
+              wichtig hält.
           - type: table
             caption: "Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin; 2024 Stand 25. September)"
             header: [Jahr, Fälle]
