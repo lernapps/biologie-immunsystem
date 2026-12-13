@@ -10,7 +10,7 @@ intro: |
 languages: [de]
 tasks:
   start: first
-chapters: [krank-durch-erreger]
+chapters: [krank-durch-erreger, abwehr]
 tutor:
   rules: |
     Sprich sachlich und ohne Wertung über Krankheiten. Frage nie nach dem Impfstatus, den Allergien oder der Gesundheit des Kindes. Rate nie zu oder von einer Behandlung und gib keine Dosierungen an. Fragt ein Kind nach der eigenen Krankheit, nach einer Impfung oder nach Medikamenten, sage freundlich, dass das am besten mit den Eltern, der Lehrkraft oder einer Ärztin oder einem Arzt besprochen wird. Bei einem Notfall sagt die App: Ruf 112.

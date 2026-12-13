@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Proteine kurz wiederholen, bevor es um die Abwehr geht."
+recap: [biologie/proteine]
+scope: |
+  Wiederholung: Proteine bestehen aus Aminosäuren. Ihre Form passt zu ihrer Aufgabe. Sie sind Baustoffe, Enzyme, Hormone oder Antikörper.
+blocks:
+  - type: section
+    id: wiederholung
+    title: Was du schon weißt
+    blocks:
+      - type: text
+        text: |
+          Diese Seite wiederholt kurz die Proteine. Neue Aufgaben gibt es hier nicht.
+
+          - **Proteine** bestehen aus vielen Aminosäuren, die wie Perlen auf einer Kette aufgereiht sind.
+          - Die Kette faltet sich zu einer bestimmten Form. Diese Form bestimmt die Aufgabe: Wie ein Schlüssel nur in
+            ein bestimmtes Schloss passt, passt ein Protein nur zu bestimmten Stoffen.
+          - Proteine sind zum Beispiel Baustoffe, Enzyme, Hormone und **Antikörper**. Von den Antikörpern handelt dieses
+            Kapitel.

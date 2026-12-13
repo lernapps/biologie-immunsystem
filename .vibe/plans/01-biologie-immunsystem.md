@@ -27,6 +27,7 @@ Lernende der Klassen 9-10 verfolgen eine Erkältungswelle in einer Klasse und ba
 <!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
 - Hinweis `explainer-text-load` (nur Hinweis) bleibt auf Seiten, wo Bau → Funktion → Grund (Nachtrag 7) den Text braucht (Entscheidung, Grund: Nachtrag 7 geht vor).
+- Größenleiste: keine eigene Komponente; die Seite nutzt Fotos mit Maßstab und `zoom-leiste-nm.svg` (aus #403), Block `figure` reicht (`prefer-built-in-block`).
 - Archetype: `explainer` (Format 2, `strand: biologie/mensch`), weil Lernende Seiten lesen und Übungen lösen; Simulation und Infektionskurve als Komponenten. (Vorgabe des Auftrags)
 
 ## Notes
@@ -186,8 +187,8 @@ Später ein Kapitel ergänzen: Ordner `src/<kapitel>/` mit `chapter.yaml`, Seite
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Zoom-Leiste von #403 (zoom-leiste-cm/mm/um.svg, work), zoom-leiste-nm.svg in derselben Form anlegen (nm aktiv #1A7F54, Punkte als Strichmarken) und melden. Ebene Abwehr wie vereinbart; Grün nur für uns. Inkubationszeit Erkältung und Taschentuch/Armbeuge mit zweiter Quelle (RKI-Ratgeber, gesund.bund.de) belegen. Textmenge ok, mit Zwischenüberschriften gliedern. Vor der nächsten Seite einmal den Fachprüfer nur über die Übungen dieser Seite.
-- [ ] Gemeinsame Bausteine: Komponenten Groessenleiste (nm aktiv, #1A7F54), KoerperumrissAbwehr (ebene-abwehr per Fable-Agent, Kontrast ≥3:1, melden an Orchestrator), Resistenzspiel (Logikmodul + Test); alle bei 360 und 1280 px ansehen
-- [ ] Kapitel 1: Seite recap (vermehrung-der-bakterien, viren, hygiene) mit Größenleiste, und Seite antibiotika mit Resistenzspiel, Zellwand-Schema (Fable nach Vorlagenprüfung) und Übungen
+- [x] Gemeinsame Bausteine: Komponenten Groessenleiste (nm aktiv, #1A7F54), KoerperumrissAbwehr (ebene-abwehr per Fable-Agent, Kontrast ≥3:1, melden an Orchestrator), Resistenzspiel (Logikmodul + Test); alle bei 360 und 1280 px ansehen
+- [x] Kapitel 1: Seite recap (vermehrung-der-bakterien, viren, hygiene) mit Größenleiste, und Seite antibiotika mit Resistenzspiel, Zellwand-Schema (Fable nach Vorlagenprüfung) und Übungen
 - [ ] Kapitel 2: recap proteine und Seite unspezifische-abwehr mit Körperumriss Ebene Abwehr, Phagozytose-Schema, Fieber/Entzündung und Übungen; Infektionskurve v2
 - [ ] Kapitel 2: Seite spezifische-abwehr mit Schlüssel-Schloss-Schema, Antikörperbau, B-/Plasma-/Gedächtniszellen, Kurve 1./2. Infektion (v3) und Übungen
 - [ ] Kapitel 3: Seite impfung (aktiv/passiv, Impfstoffarten als Schema, RKI-Daten Masern in src/data, Kurve v4, Fall zur Impfentscheidung mit eigenem Urteil) und Seite allergie (Sensibilisierung/Auslösung, Mastzelle mit IgE, KiGGS-Daten, Vergleich mit Erregerabwehr)

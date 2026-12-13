@@ -41,7 +41,7 @@ blocks:
     title: Wo ein Antibiotikum ansetzt
     blocks:
       - type: labelled-figure
-        image: images/bakterium-schnitt.png
+        image: images/bakterium-schnitt.webp
         alt: "Schnitt durch ein stäbchenförmiges Bakterium. 1 Zellwand, die helle gelbgrüne Hülle außen um die Zelle. 2 Erbgut, das grüne Knäuel in der Mitte."
         caption: Ein Bakterium im Schnitt.
         legend: true
