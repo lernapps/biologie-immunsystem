@@ -179,12 +179,13 @@ Später ein Kapitel ergänzen: Ordner `src/<kapitel>/` mit `chapter.yaml`, Seite
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite K1 infektionskrankheiten: Text mit Bau/Funktion/Grund, Bilder (BioArt/Servier/CDC) mit Nachweis, Komponente InfektionsKurve v1 (mit Test, Text ohne JS), 5 Übungen nach Nachtrag 4; Tabelle struktur-funktion.md; Prüfer Lernende und Fach über die Seite
+- [x] Musterseite K1 infektionskrankheiten: Text mit Bau/Funktion/Grund, Bilder (BioArt/Servier/CDC) mit Nachweis, Komponente InfektionsKurve v1 (mit Test, Text ohne JS), 5 Übungen nach Nachtrag 4; Tabelle struktur-funktion.md; Prüfer Lernende und Fach über die Seite
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Zoom-Leiste von #403 (zoom-leiste-cm/mm/um.svg, work), zoom-leiste-nm.svg in derselben Form anlegen (nm aktiv #1A7F54, Punkte als Strichmarken) und melden. Ebene Abwehr wie vereinbart; Grün nur für uns. Inkubationszeit Erkältung und Taschentuch/Armbeuge mit zweiter Quelle (RKI-Ratgeber, gesund.bund.de) belegen. Textmenge ok, mit Zwischenüberschriften gliedern. Vor der nächsten Seite einmal den Fachprüfer nur über die Übungen dieser Seite.
 - [ ] Gemeinsame Bausteine: Komponenten Groessenleiste (nm aktiv, #1A7F54), KoerperumrissAbwehr (ebene-abwehr per Fable-Agent, Kontrast ≥3:1, melden an Orchestrator), Resistenzspiel (Logikmodul + Test); alle bei 360 und 1280 px ansehen
 - [ ] Kapitel 1: Seite recap (vermehrung-der-bakterien, viren, hygiene) mit Größenleiste, und Seite antibiotika mit Resistenzspiel, Zellwand-Schema (Fable nach Vorlagenprüfung) und Übungen
 - [ ] Kapitel 2: recap proteine und Seite unspezifische-abwehr mit Körperumriss Ebene Abwehr, Phagozytose-Schema, Fieber/Entzündung und Übungen; Infektionskurve v2
