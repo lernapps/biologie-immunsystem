@@ -21,7 +21,7 @@ Ich kann ... (Wortlaut der Karte), je Kapitel; Seite (Datei, Aufgaben-Ids):
 
 - Kapitel `krank-durch-erreger` (Seiten `recap`, `infektionskrankheiten`, `antibiotika`): `infektionskrankheiten` (Übungen: welle-tabelle, inkubation-rueckwaerts, erreger-labor, kette-unterbrechen, klassenfest), `antibiotika` (zellwand-mittel, tabelle-deuten, rest-antibiotikum, resistent-fehler, krankenhaus-vorhersage; Komponente Resistenzspiel).
 - Kapitel `abwehr` (`recap` Proteine, `unspezifische-abwehr`, `spezifische-abwehr`): unspezifische-abwehr (mauer-zuordnen, phagozytose-reihenfolge, zellwand-fresszelle, fieber-deuten, entzuendung-deuten), spezifische-abwehr (zellen-zuordnen, masern-mumps, zweite-infektion, grippe-immun, bindestellen; Komponente KoerperumrissAbwehr).
-- Kapitel `impfung-allergie` (`impfung`, `allergie`): impfung (tetanus-sofort, masern-daten, impfstoff-aussagen, fakt-wertung, impfurteil als open-task), allergie (allergie-ablauf, vergleich-erreger, heuschnupfen-zahl, zweitkontakt-warum, allergie-fehler).
+- Kapitel `impfung-allergie` (`impfung`, `allergie`): impfung (tollwut-halbjahr, masern-daten, impfstoff-aussagen, fakt-wertung, impfurteil als open-task), allergie (antihistaminikum, antibiotikum-heuschnupfen, heuschnupfen-zahl, zweitkontakt-warum, allergie-fehler).
 - Recap-Seiten ohne Übung: `krank-durch-erreger/recap.yaml` (vermehrung-der-bakterien, viren, hygiene; ohne Figur, wegen `recap-no-setting`), `abwehr/recap.yaml` (proteine).
 
 Nicht hier: Bau und Vermehrung von Bakterien und Viren (#403), Hygiene und sexuell übertragbare Infektionen (#413),
@@ -63,7 +63,7 @@ Frage in der Lösung.
 
 Bilder zuerst frei: NIAID BioArt (gemeinfrei), Servier (CC BY 4.0), CDC PHIL (gemeinfrei), Wellcome (CC BY). Eigene
 Zeichnungen (Fable-Agent, CC BY-SA 4.0, Oliver Jägle): `images/ansteckungswege.svg` (vier Teilbilder, Ziffern 1-4, Legende über
-`labelled-figure`). Kein Text im SVG, 35 Einheiten unten rechts frei. Weitere eigene Zeichnungen: phagozytose.svg, antikoerper-schluessel-schloss.svg, impfstoffarten.svg, allergie-ablauf.svg (je 2x2 bzw. 1x3, Ziffernmarker). Freie Bilder: Servier (haut-schnitt, flimmerepithel, bakterium-schnitt, CC BY 4.0), CDC PHIL (kokken-rem, grippeviren-tem), zoom-leiste-nm.svg (abgeleitet aus #403). Farben: Erreger rot #b3261e/#f6c8c4, Abwehrzellen grün #2e6b2e/#cfe8c8, Antikörper blau #1f5f8b/#bfe0f2. Komponenten in `src/components/`: `InfektionsKurve`
+`labelled-figure`). Kein Text im SVG, 35 Einheiten unten rechts frei. Weitere eigene Zeichnungen: phagozytose.svg, antikoerper-schluessel-schloss.svg, impfstoffarten.svg, antihistaminikum.svg (je 2x2 bzw. 1x3, Ziffernmarker). Freie Bilder: Servier (haut-schnitt, flimmerepithel, bakterium-schnitt, CC BY 4.0), CDC PHIL (kokken-rem, grippeviren-tem), zoom-leiste-nm.svg (abgeleitet aus #403). Farben: Erreger rot #b3261e/#f6c8c4, Abwehrzellen grün #2e6b2e/#cfe8c8, Antikörper blau #1f5f8b/#bfe0f2. Komponenten in `src/components/`: `InfektionsKurve`
 (Schema der Infektionskurve ohne Zahlen, Ebenen schaltbar; wächst über `layers`; Herkunft im Dateikopf). 
 Jedes Bild mit `source`, `author`, `licence` (SPDX). `alt` sagt, was zu sehen ist.
 

@@ -123,7 +123,7 @@ export function curve(id: LayerId, wide: boolean, boosted: boolean): Curve {
 }
 
 /** The y of the names at the line ends: above the end, pushed apart so that no two overlap. */
-export function labelRows(ends: number[], gap = 17): number[] {
+export function labelRows(ends: number[], gap = 22): number[] {
   const low = frame.top - 8;
   const high = frame.bottom - 6;
   const idx = ends.map((_, i) => i).sort((a, b) => (ends[a] as number) - (ends[b] as number));

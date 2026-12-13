@@ -119,7 +119,7 @@ blocks:
               fürs Urteilen: Ein **Fakt** lässt sich mit einer Quelle prüfen. Eine **Wertung** sagt, was jemand für richtig oder
               wichtig hält.
           - type: table
-            caption: "Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin 15/2024 und 39/2024; 2024 Stand 25. September)"
+            caption: "Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin 15/2024 und RKI-Bericht Stand 1. März 2025)"
             header: [Jahr, Fälle]
             rowHeaders: true
             rows:
@@ -128,7 +128,7 @@ blocks:
               - ["2021", "8"]
               - ["2022", "15"]
               - ["2023", "79"]
-              - ["2024", "553"]
+              - ["2024", "645"]
       - type: definition
         term: Impfstoff
         explanation: Ein Mittel, das der Abwehr ein Antigen zeigt, ohne dass man die Krankheit bekommt.
@@ -145,25 +145,25 @@ blocks:
     title: Aufgaben
     blocks:
       - type: single-choice
-        id: tetanus-sofort
-        text: Karim bekommt am selben Tag fertige Tetanus-Antikörper und einen Tetanus-Impfstoff. Was bewirkt jedes von beiden, und wann?
+        id: tollwut-halbjahr
+        text: Ein Kind wird von einem Tier gebissen, das Tollwut haben könnte. Es bekommt nur fertige Antikörper gespritzt. Ist es sechs Monate später noch geschützt, und wie wäre es nach einer aktiven Impfung?
         options:
-          - text: Der Impfstoff schützt sofort, die Antikörper erst nach Wochen und dann lange.
-            correct: false
-            info: Es ist umgekehrt. Fertige Antikörper wirken sofort, der Impfstoff braucht Tage bis Wochen.
-          - text: Beide schützen sofort und gleich lange, denn beide enthalten fertige Antikörper.
-            correct: false
-            info: Nur die passive Impfung enthält Antikörper. Der Impfstoff zeigt der Abwehr ein Antigen, und sie bildet selbst welche.
-          - text: Die Antikörper schützen sofort, aber kurz. Der Impfstoff schützt später lange.
+          - text: Nein, die fertigen Antikörper sind abgebaut. Nach aktiver Impfung bleiben Gedächtniszellen.
             correct: true
-            info: "Richtig. Die Ärztin kombiniert beides: schnell und lang."
-        explanation: Passiv schützt sofort und kurz, aktiv schützt nach Tagen bis Wochen und lange.
+            info: Richtig. Passiver Schutz hält nur Wochen bis Monate, aktiver baut ein Gedächtnis auf.
+          - text: Ja, denn gespritzte Antikörper bleiben ein Leben lang im Blut.
+            correct: false
+            info: Fertige Antikörper werden nach Wochen bis Monaten abgebaut.
+          - text: Ja, denn der Körper bildet nach den fertigen Antikörpern selbst Gedächtniszellen.
+            correct: false
+            info: Ohne Impfstoff sieht die Abwehr kein Antigen und bildet kein Gedächtnis.
+        explanation: Passiv schützt sofort und kurz, aktiv baut ein Gedächtnis auf und schützt lange.
       - type: single-choice
         id: masern-daten
         text: Schau auf die Tabelle der Masernfälle. In den Jahren 2020 bis 2022 gab es sehr wenige Fälle. Was darf man daraus schließen?
         material:
           - type: table
-            caption: "Gemeldete Masernfälle in Deutschland (2024: Stand 25. September)"
+            caption: "Gemeldete Masernfälle in Deutschland (2024: Stand 1. März 2025)"
             header: [Jahr, Fälle]
             rowHeaders: true
             rows:
@@ -172,7 +172,7 @@ blocks:
               - ["2021", "8"]
               - ["2022", "15"]
               - ["2023", "79"]
-              - ["2024", "553"]
+              - ["2024", "645"]
         options:
           - text: Die Impfung hat die Masern in diesen Jahren besiegt, sonst wären sie 2024 nicht wieder so stark gestiegen.
             correct: false

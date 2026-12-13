@@ -52,14 +52,14 @@ Stand: Musterseite. „Stelle“ ist der Abschnitt der Seite, „Übung“ die A
 | Teil | Bau | Funktion | Grund | Stelle | Übung |
 |---|---|---|---|---|---|
 | Impfstoff (Lebend/Tot/mRNA) | abgeschwächter Erreger / Bruchstücke / Bauplan | zeigt Antigen ohne Krankheit | weil die Abwehr nur das Antigen braucht | „Aktive Impfung“ | impfstoff-aussagen |
-| Aktive Impfung | Impfstoff | eigene Antikörper und Gedächtnis | Schutz erst nach Tagen, hält lange | ebenda | tetanus-sofort |
-| Passive Impfung | fertige Antikörper | sofort, kurz | weil kein Gedächtnis entsteht, Abbau | „Passive Impfung“ | tetanus-sofort |
+| Aktive Impfung | Impfstoff | eigene Antikörper und Gedächtnis | Schutz erst nach Tagen, hält lange | ebenda | tollwut-halbjahr |
+| Passive Impfung | fertige Antikörper | sofort, kurz | weil kein Gedächtnis entsteht, Abbau | „Passive Impfung“ | tollwut-halbjahr |
 | Gemeinschaftsschutz | 95 % bei Masern | schützt auch Ungeimpfte | – | „Warum Impfen sinnvoll ist“ | masern-daten, fakt-wertung, impfurteil |
 
 ## impfung-allergie/allergie
 
 | Teil | Bau | Funktion | Grund | Stelle | Übung |
 |---|---|---|---|---|---|
-| Allergen | harmloser Stoff (Pollen) | löst Reaktion aus | – | „Wenn die Spezialeinheit Harmloses jagt“ | vergleich-erreger |
-| IgE | Antikörperart, sitzt auf Mastzelle | vorbereitet | Erstkontakt = Sensibilisierung | ebenda | allergie-ablauf, zweitkontakt-warum |
-| Mastzelle/Histamin | Zelle mit Körnchen | gibt Histamin ab bei Bindung an zwei IgE | Histamin weitet Gefäße, lässt Schleim fließen | ebenda | allergie-ablauf, allergie-fehler |
+| Allergen | harmloser Stoff (Pollen) | löst Reaktion aus | – | „Wenn die Spezialeinheit Harmloses jagt“ | antibiotikum-heuschnupfen |
+| IgE | Antikörperart, sitzt auf Mastzelle | vorbereitet | Erstkontakt = Sensibilisierung | ebenda | antihistaminikum, zweitkontakt-warum |
+| Mastzelle/Histamin | Zelle mit Körnchen | gibt Histamin ab bei Bindung an zwei IgE | Histamin weitet Gefäße, lässt Schleim fließen | ebenda | antihistaminikum, allergie-fehler |

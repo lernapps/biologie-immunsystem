@@ -39,9 +39,11 @@ blocks:
       - type: text
         text: |
           Die Abwehrzellen entstehen und reifen in **Knochenmark** und **Thymus**. Sie treffen Erreger in den **Lymphknoten**
-          und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Der **Thymus** liegt hinter dem Brustbein, die
-          **Milz** links oben im Bauch, **Lymphknoten** liegen am Hals, in den Achseln und in den Leisten, das
-          **Knochenmark** in Becken und Oberschenkelknochen. Was die Organe tun, erfährst du gleich.
+          und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Das **Knochenmark** liegt weich im Inneren von Becken- und Oberschenkelknochen. Dort entstehen die Blutzellen, auch die
+          Abwehrzellen, und B-Zellen reifen heran. Es liegt im Knochen, weil es dort gut geschützt ist. Der **Thymus** liegt hinter
+          dem Brustbein, dort reifen T-Zellen und werden darauf geprüft, dass sie den eigenen Körper nicht angreifen.
+          **Lymphknoten** sitzen am Hals, in den Achseln und in den Leisten. Die **Milz** liegt links oben im Bauch: Blut fließt
+          durch sie, und Abwehrzellen prüfen es auf Erreger. Der Lymphknoten filtert also Lymphe, die Milz filtert Blut.
   - type: section
     id: erklaerung
     title: Erkennen, markieren, merken
@@ -215,19 +217,19 @@ blocks:
             info: Auch gegen Viren entstehen Gedächtniszellen, zum Beispiel gegen Masernviren.
         explanation: Das Gedächtnis erkennt nur dasselbe Antigen. Verändert sich das Virus, hilft es weniger.
       - type: single-choice
-        id: lymphknoten-hals
-        text: Der Arzt tastet bei Lena geschwollene Knoten am Hals. Was bedeutet das?
+        id: lymphknoten-leiste
+        text: Tarik hat eine entzündete Stelle am Fuß. Nach zwei Tagen sind bei ihm Knoten in der Leiste geschwollen. Warum gerade dort?
         options:
-          - text: In den Lymphknoten vermehren sich Abwehrzellen, weil dort eine Infektion bekämpft wird.
+          - text: Die Erreger wandern zuerst in die Leiste und entzünden dort die Haut.
+            correct: false
+            info: Die Erreger sitzen am Fuß. Die Schwellung in der Leiste kommt von Abwehrzellen.
+          - text: Die Lymphe vom Fuß fließt durch die Leistenknoten, dort treffen Erreger auf Abwehrzellen, die sich vermehren.
             correct: true
-            info: Richtig. In den Lymphknoten treffen Erreger auf passende Abwehrzellen, und diese vermehren sich.
-          - text: Die Erreger haben sich in den Lymphknoten eingenistet und lassen sie anschwellen.
+            info: Richtig. Die Lymphknoten sind Filterstationen, und die Leistenknoten liegen auf dem Weg der Lymphe vom Bein.
+          - text: Die Leiste liegt über dem Knochenmark, das die Knochen anschwellen lässt.
             correct: false
-            info: Die Schwellung kommt von den Abwehrzellen, die sich dort vermehren.
-          - text: Die Knochen am Hals wachsen, weil das Knochenmark mehr Zellen bildet.
-            correct: false
-            info: Lymphknoten sind keine Knochen. Das Knochenmark liegt in den Knochen und bildet Zellen.
-        explanation: Geschwollene Lymphknoten zeigen, dass dort Abwehrzellen arbeiten.
+            info: Das Knochenmark liegt in den Knochen und lässt nichts anschwellen. Die Knoten sind Lymphknoten.
+        explanation: Lymphknoten liegen an den Wegen der Lymphe. Dort schwillt es an, wo die Lymphe aus dem betroffenen Bereich vorbeifließt.
       - type: single-choice
         id: bindestellen
         text: Forscher stellen Antikörper her, die nur eine Bindestelle haben statt zwei. Was können diese Antikörper nicht mehr?

@@ -98,8 +98,8 @@ blocks:
               Wo Erreger eindringen, melden Botenstoffe die Gefahr. Sie weiten die Blutgefäße, und es strömt mehr Blut
               mit Fresszellen an die Stelle. Darum wird sie **rot** und **warm**, und die austretende Flüssigkeit lässt sie
               **anschwellen**. Das ist eine **Entzündung**: ein Zeichen, dass die Abwehr arbeitet. Auch das **Fieber** gehört
-              zur Abwehr. Der Körper stellt seine Temperatur höher ein, auf etwa 38 bis 41 °C. Dann arbeiten Fresszellen
-              und andere Abwehrzellen besser, und viele Erreger vermehren sich schlechter.
+              zur Abwehr. Der Körper stellt seine Temperatur höher ein, ab 38 °C spricht man von Fieber. Bei erhöhter Temperatur
+              sind viele Abwehrzellen aktiver, und viele Erreger vermehren sich schlechter.
           - type: vue-component
             component: InfektionsKurve
             props:
@@ -146,17 +146,17 @@ blocks:
     blocks:
       - type: single-choice
         id: flimmer-gelaehmt
-        text: Ein Reizstoff lähmt die Flimmerhärchen in der Nase und den Atemwegen. Was erwartest du?
+        text: Bei einem Kind stehen die Flimmerhärchen in den Atemwegen still. Was erwartest du bei diesem Kind?
         options:
           - text: Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird.
             correct: true
             info: Richtig. Ohne schlagende Härchen kommt der Schleim mit den Erregern nicht mehr voran, und eine Infektion wird wahrscheinlicher.
-          - text: Die Haut an der Hand lässt Erreger leichter durch, weil die Hornschicht dünner wird.
+          - text: Der Schleim fließt ohne Härchen schneller ab, weil nichts mehr den Schleim bremst.
             correct: false
-            info: Die Hornschicht der Haut hat mit den Flimmerhärchen nichts zu tun.
-          - text: Der Magen bildet mehr Säure, um die Erreger aus den Atemwegen zu töten.
+            info: Die Härchen sind es, die den Schleim bewegen. Ohne sie bleibt er liegen.
+          - text: Husten ersetzt die Härchen ganz, darum ändert sich für das Kind nichts.
             correct: false
-            info: Die Magensäure reagiert nicht auf die Flimmerhärchen in den Atemwegen.
+            info: Husten kann helfen, ersetzt aber den ständigen Abtransport durch die Härchen nicht.
         explanation: Der Bau bestimmt die Aufgabe. Flimmerhärchen schlagen den Schleim mit den Erregern weg. Fällt das aus, bleiben die Erreger länger.
       # ordering+
       - type: ordering
