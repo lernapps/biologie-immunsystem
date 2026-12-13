@@ -107,7 +107,7 @@ Antibiotika wirken nur gegen Bakterien, weil sie an der Zellwand oder der Eiwei�
 
 - Aufgabe `tabelle-deuten` (unten)
 
-- Aufgabe `abstrich-befund` (unten)
+- Aufgabe `schleim-farbe` (unten)
 
 - Aufgabe `resistent-fehler` (unten)
 
@@ -139,17 +139,17 @@ Körper wehrt sich selbst. Wie, siehst du im nächsten Kapitel.
 - Erklärung: Die kurze Einnahme lässt empfindliche Bakterien überleben. Die resistenten bleiben in beiden Fällen.
 - Link: [../?via=tutor#tabelle-deuten](../?via=tutor#tabelle-deuten)
 
-### Aufgabe abstrich-befund
+### Aufgabe schleim-farbe
 
-- Aufgabe: Lena hustet seit vier Tagen, Tarik hat Halsschmerzen. Ein Test zeigt bei Tarik Bakterien im Hals, bei Lena nicht. Die Ärztin verschreibt einem von beiden ein Antibiotikum. Wem, und warum?
+- Aufgabe: Karims Opa sagt über Lenas Husten: „Der Schleim ist grün, also sind es Bakterien, also braucht sie ein Antibiotikum.“ Was ist dazu richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beiden, denn Husten und Halsschmerzen sind immer ein sicheres Zeichen für Bakterien. – Husten und Halsschmerzen haben oft Viren als Ursache. Dagegen hilft kein Antibiotikum.
-  - ✗ Lena, denn ihr Husten dauert schon vier Tage, das spricht für Bakterien. – Dass ein Husten lange dauert, beweist keine Bakterien. Entscheidend ist, was der Test zeigt.
-  - ✓ Tarik, denn bei ihm wurden Bakterien nachgewiesen, und nur gegen die wirkt es. – Richtig. Das Antibiotikum setzt an Teilen der Bakterien an. Bei Lena gibt es nichts zum Angreifen.
-- Lösung: Tarik, denn bei ihm wurden Bakterien nachgewiesen, und nur gegen die wirkt es.
-- Erklärung: Antibiotika wirken nur bei Bakterien. Darum wird erst geprüft, ob Bakterien die Ursache sind.
-- Link: [../?via=tutor#abstrich-befund](../?via=tutor#abstrich-befund)
+  - ✓ Die Farbe sagt nicht sicher, ob Bakterien oder Viren die Ursache sind. Das muss die Ärztin klären. – Richtig. Grüner Schleim kommt auch bei Virusinfekten vor. Ein Antibiotikum hilft nur bei Bakterien.
+  - ✗ Grüner Schleim zeigt immer Bakterien an, darum ist ein Antibiotikum richtig. – Die Farbe sagt nichts Sicheres über die Ursache. Viele Virusinfekte machen auch grünen Schleim.
+  - ✗ Grüner Schleim zeigt immer Viren an, darum hilft ein Antibiotikum nie. – Auch das lässt sich an der Farbe nicht erkennen. Bakterien können ebenfalls die Ursache sein.
+- Lösung: Die Farbe sagt nicht sicher, ob Bakterien oder Viren die Ursache sind. Das muss die Ärztin klären.
+- Erklärung: Ein Antibiotikum passt nur, wenn Bakterien die Ursache sind. Die Farbe des Schleims verrät das nicht sicher.
+- Link: [../?via=tutor#schleim-farbe](../?via=tutor#schleim-farbe)
 
 ### Aufgabe resistent-fehler
 

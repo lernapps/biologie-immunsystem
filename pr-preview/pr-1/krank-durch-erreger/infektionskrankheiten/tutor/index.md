@@ -99,8 +99,8 @@ Interaktiv: Die Kurve zeigt über der Zeit, wie eine Infektion verläuft. Nach d
 
 Nach der Ansteckung merkst du nichts: Die Erreger müssen sich erst vermehren, bis es so viele sind,
 dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Sie dauert bei einer Erkältung meist
-1 bis 3 Tage, bei Grippe 1 bis 2. Ansteckend ist man, sobald man Erreger abgibt. Bei der Grippe ist das schon
-einen Tag vor den ersten Beschwerden so, bei der Erkältung am Anfang der Beschwerden am stärksten. So
+1 bis 3 Tage, bei Grippe 1 bis 2. Ansteckend ist man, sobald man Erreger abgibt. Das ist schon ein bis zwei
+Tage vor den ersten Beschwerden so. So
 breitet sich eine Welle auch aus, wenn man Kranke nach Hause schickt: Wer sich schon angesteckt hat, merkt
 es erst Tage später. Die **Infektionskurve** zeigt den Ablauf als Schema ohne Zahlen. Das schraffierte Band beginnt bei der Ansteckung. Warum das Fieber
 steigt, siehst du im Kapitel „Die Abwehr des Körpers“.
@@ -159,10 +159,10 @@ du auf der nächsten Seite.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es ist ein Virus, denn Viren vermehren sich in jeder Nährlösung, auch ohne Körperzellen. – Viren haben keinen eigenen Stoffwechsel. Ohne Körperzellen können sie sich nicht vermehren.
-  - ✓ Es ist ein Bakterium, denn nur es vermehrt sich ohne Körperzellen in einer Nährlösung. – Richtig. Ein Bakterium hat alles Nötige selbst und teilt sich auch in einer Nährlösung.
+  - ✓ Es ist kein Virus, denn nur ein Erreger mit eigenem Stoffwechsel wächst ohne Körperzellen. – Richtig. Ein Bakterium hat alles Nötige selbst, so wie auch Pilze oder Einzeller. Ein Virus braucht Körperzellen.
   - ✗ Man kann nichts schließen, denn beide Erreger vermehren sich überall gleich. – Der Unterschied liegt im Stoffwechsel. Bakterien brauchen keine Körperzelle, Viren schon.
-- Lösung: Es ist ein Bakterium, denn nur es vermehrt sich ohne Körperzellen in einer Nährlösung.
-- Erklärung: Der Bau bestimmt die Vermehrung. Ein Bakterium ist eine Zelle mit Stoffwechsel, ein Virus nicht.
+- Lösung: Es ist kein Virus, denn nur ein Erreger mit eigenem Stoffwechsel wächst ohne Körperzellen.
+- Erklärung: Der Bau bestimmt die Vermehrung. Zellen mit Stoffwechsel, etwa Bakterien, wachsen allein, ein Virus nicht.
 - Link: [../?via=tutor#erreger-labor](../?via=tutor#erreger-labor)
 
 ### Aufgabe haende-nach-essen

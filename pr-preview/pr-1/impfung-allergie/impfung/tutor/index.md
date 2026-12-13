@@ -102,7 +102,7 @@ Der starke Rückgang der Masernfälle 2020 bis 2022 hängt laut RKI auch mit den
 fürs Urteilen: Ein **Fakt** lässt sich mit einer Quelle prüfen. Eine **Wertung** sagt, was jemand für richtig oder
 wichtig hält.
 
-Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin; 2024 Stand 25. September):
+Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin 15/2024 und 39/2024; 2024 Stand 25. September):
 - Jahr | Fälle
 - 2019 | 516
 - 2020 | 76
@@ -165,11 +165,11 @@ Harmlosem, etwa nach Pollen. Das ist eine Allergie, die du auf der nächsten Sei
 - Aufgabe: Welche Aussagen über Impfstoffe stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile oder abgetötete Erreger. – Richtig. Er kann sich nicht vermehren.
+  - ✓ Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile, abgetötete Erreger oder entschärfte Giftstoffe. – Richtig. Er kann sich nicht vermehren.
   - ✗ Eine Impfung ist die Krankheit in klein, darum bekommt man davon Beschwerden wie bei der Krankheit. – Impfstoffe lösen die Krankheit in der Regel nicht aus. Rötung oder leichtes Fieber sind Zeichen der Abwehr.
   - ✓ Ein mRNA-Impfstoff enthält einen Bauplan für ein Antigen, aber keinen vermehrungsfähigen Erreger. – Richtig. Körperzellen stellen nach dem Bauplan das Antigen her.
   - ✗ Bei einer Impfung muss der Körper die Krankheit erst durchmachen, damit er sich etwas merkt. – Das Gedächtnis entsteht schon, wenn die Abwehr das Antigen sieht.
-- Lösung: Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile oder abgetötete Erreger.; Ein mRNA-Impfstoff enthält einen Bauplan für ein Antigen, aber keinen vermehrungsfähigen Erreger.
+- Lösung: Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile, abgetötete Erreger oder entschärfte Giftstoffe.; Ein mRNA-Impfstoff enthält einen Bauplan für ein Antigen, aber keinen vermehrungsfähigen Erreger.
 - Erklärung: Alle Impfstoffe zeigen der Abwehr ein Antigen, ohne in der Regel die Krankheit auszulösen.
 - Link: [../?via=tutor#impfstoff-aussagen](../?via=tutor#impfstoff-aussagen)
 

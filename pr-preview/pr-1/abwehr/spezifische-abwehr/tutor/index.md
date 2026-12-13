@@ -147,8 +147,8 @@ Foto vorab zeigt, lernst du im nächsten Kapitel: bei der Impfung.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mia ist gegen alle drei Viren geschützt, weil Antikörper gegen Viren allgemein wirken. – Antikörper passen nur zu einem Antigen. Die Masern-Antikörper schützen nicht vor Mumps oder Röteln.
   - ✗ Mia hat Mumps und Röteln gerade, weil dagegen keine Antikörper da sind. – Dass keine Antikörper da sind, heißt nur, dass ihr Körper diese Viren nicht kennt.
-  - ✓ Mia hatte Masern. Gegen Mumps und Röteln ist sie nicht geschützt. – Richtig. Ihre Abwehr kennt nur das Masernvirus, für die anderen gibt es noch kein Fahndungsfoto.
-- Lösung: Mia hatte Masern. Gegen Mumps und Röteln ist sie nicht geschützt.
+  - ✓ Mias Abwehr kennt das Masernvirus, durch Krankheit oder Impfung. Gegen Mumps und Röteln ist sie nicht geschützt. – Richtig. Ihre Abwehr kennt nur das Masernvirus, für die anderen gibt es noch kein Fahndungsfoto.
+- Lösung: Mias Abwehr kennt das Masernvirus, durch Krankheit oder Impfung. Gegen Mumps und Röteln ist sie nicht geschützt.
 - Erklärung: Antikörper passen nur zu einem Antigen. Der Test zeigt, welche Erreger die Abwehr kennt.
 - Link: [../?via=tutor#antikoerper-test](../?via=tutor#antikoerper-test)
 
