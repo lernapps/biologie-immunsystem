@@ -59,9 +59,11 @@ wie Antikörper und Gedächtniszellen einen bestimmten Erreger erkennen und unsc
 Interaktiv: Ein Körperumriss von vorn zeigt die Organe der Abwehr: Lymphknoten am Hals, in den Achseln und in den Leisten, die Milz links oben im Bauch, den Thymus hinter dem Brustbein und das Knochenmark in Becken und Oberschenkeln. Lymphbahnen verbinden die Lymphknoten.
 
 Die Abwehrzellen entstehen und reifen in **Knochenmark** und **Thymus**. Sie treffen Erreger in den **Lymphknoten**
-und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Der **Thymus** liegt hinter dem Brustbein, die
-**Milz** links oben im Bauch, **Lymphknoten** liegen am Hals, in den Achseln und in den Leisten, das
-**Knochenmark** in Becken und Oberschenkelknochen. Was die Organe tun, erfährst du gleich.
+und in der **Milz**. Schalte das Skelett dazu und sieh, wo das Knochenmark liegt. Das **Knochenmark** liegt weich im Inneren von Becken- und Oberschenkelknochen. Dort entstehen die Blutzellen, auch die
+Abwehrzellen, und B-Zellen reifen heran. Es liegt im Knochen, weil es dort gut geschützt ist. Der **Thymus** liegt hinter
+dem Brustbein, dort reifen T-Zellen und werden darauf geprüft, dass sie den eigenen Körper nicht angreifen.
+**Lymphknoten** sitzen am Hals, in den Achseln und in den Leisten. Die **Milz** liegt links oben im Bauch: Blut fließt
+durch sie, und Abwehrzellen prüfen es auf Erreger. Der Lymphknoten filtert also Lymphe, die Milz filtert Blut.
 
 ### Erkennen, markieren, merken
 
@@ -119,7 +121,7 @@ Antikörper töten nicht selbst. Sie passen nur zu einem Antigen und machen Erre
 
 - Aufgabe `grippe-immun` (unten)
 
-- Aufgabe `lymphknoten-hals` (unten)
+- Aufgabe `lymphknoten-leiste` (unten)
 
 - Aufgabe `bindestellen` (unten)
 
@@ -176,17 +178,17 @@ Foto vorab zeigt, lernst du im nächsten Kapitel: bei der Impfung.
 - Erklärung: Das Gedächtnis erkennt nur dasselbe Antigen. Verändert sich das Virus, hilft es weniger.
 - Link: [../?via=tutor#grippe-immun](../?via=tutor#grippe-immun)
 
-### Aufgabe lymphknoten-hals
+### Aufgabe lymphknoten-leiste
 
-- Aufgabe: Der Arzt tastet bei Lena geschwollene Knoten am Hals. Was bedeutet das?
+- Aufgabe: Tarik hat eine entzündete Stelle am Fuß. Nach zwei Tagen sind bei ihm Knoten in der Leiste geschwollen. Warum gerade dort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In den Lymphknoten vermehren sich Abwehrzellen, weil dort eine Infektion bekämpft wird. – Richtig. In den Lymphknoten treffen Erreger auf passende Abwehrzellen, und diese vermehren sich.
-  - ✗ Die Erreger haben sich in den Lymphknoten eingenistet und lassen sie anschwellen. – Die Schwellung kommt von den Abwehrzellen, die sich dort vermehren.
-  - ✗ Die Knochen am Hals wachsen, weil das Knochenmark mehr Zellen bildet. – Lymphknoten sind keine Knochen. Das Knochenmark liegt in den Knochen und bildet Zellen.
-- Lösung: In den Lymphknoten vermehren sich Abwehrzellen, weil dort eine Infektion bekämpft wird.
-- Erklärung: Geschwollene Lymphknoten zeigen, dass dort Abwehrzellen arbeiten.
-- Link: [../?via=tutor#lymphknoten-hals](../?via=tutor#lymphknoten-hals)
+  - ✗ Die Erreger wandern zuerst in die Leiste und entzünden dort die Haut. – Die Erreger sitzen am Fuß. Die Schwellung in der Leiste kommt von Abwehrzellen.
+  - ✓ Die Lymphe vom Fuß fließt durch die Leistenknoten, dort treffen Erreger auf Abwehrzellen, die sich vermehren. – Richtig. Die Lymphknoten sind Filterstationen, und die Leistenknoten liegen auf dem Weg der Lymphe vom Bein.
+  - ✗ Die Leiste liegt über dem Knochenmark, das die Knochen anschwellen lässt. – Das Knochenmark liegt in den Knochen und lässt nichts anschwellen. Die Knoten sind Lymphknoten.
+- Lösung: Die Lymphe vom Fuß fließt durch die Leistenknoten, dort treffen Erreger auf Abwehrzellen, die sich vermehren.
+- Erklärung: Lymphknoten liegen an den Wegen der Lymphe. Dort schwillt es an, wo die Lymphe aus dem betroffenen Bereich vorbeifließt.
+- Link: [../?via=tutor#lymphknoten-leiste](../?via=tutor#lymphknoten-leiste)
 
 ### Aufgabe bindestellen
 

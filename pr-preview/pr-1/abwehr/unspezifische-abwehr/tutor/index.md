@@ -95,8 +95,8 @@ Bild: Vier Schritte der Phagozytose. 1 Ein Bakterium liegt an einer Fresszelle. 
 Wo Erreger eindringen, melden Botenstoffe die Gefahr. Sie weiten die Blutgefäße, und es strömt mehr Blut
 mit Fresszellen an die Stelle. Darum wird sie **rot** und **warm**, und die austretende Flüssigkeit lässt sie
 **anschwellen**. Das ist eine **Entzündung**: ein Zeichen, dass die Abwehr arbeitet. Auch das **Fieber** gehört
-zur Abwehr. Der Körper stellt seine Temperatur höher ein, auf etwa 38 bis 41 °C. Dann arbeiten Fresszellen
-und andere Abwehrzellen besser, und viele Erreger vermehren sich schlechter.
+zur Abwehr. Der Körper stellt seine Temperatur höher ein, ab 38 °C spricht man von Fieber. Bei erhöhter Temperatur
+sind viele Abwehrzellen aktiver, und viele Erreger vermehren sich schlechter.
 
 Interaktiv: Die Kurve zeigt über der Zeit, wie eine Infektion verläuft. Die Erreger steigen nach der Ansteckung, erreichen einen Gipfel und fallen wieder, weil die Abwehr sie bekämpft. Das Fieber steigt mit den Beschwerden und fällt wieder, wenn die Erreger weniger werden. Die Kurve ist ein Schema ohne Zahlenwerte.
 
@@ -132,12 +132,12 @@ Seite kennen.
 
 ### Aufgabe flimmer-gelaehmt
 
-- Aufgabe: Ein Reizstoff lähmt die Flimmerhärchen in der Nase und den Atemwegen. Was erwartest du?
+- Aufgabe: Bei einem Kind stehen die Flimmerhärchen in den Atemwegen still. Was erwartest du bei diesem Kind?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird. – Richtig. Ohne schlagende Härchen kommt der Schleim mit den Erregern nicht mehr voran, und eine Infektion wird wahrscheinlicher.
-  - ✗ Die Haut an der Hand lässt Erreger leichter durch, weil die Hornschicht dünner wird. – Die Hornschicht der Haut hat mit den Flimmerhärchen nichts zu tun.
-  - ✗ Der Magen bildet mehr Säure, um die Erreger aus den Atemwegen zu töten. – Die Magensäure reagiert nicht auf die Flimmerhärchen in den Atemwegen.
+  - ✗ Der Schleim fließt ohne Härchen schneller ab, weil nichts mehr den Schleim bremst. – Die Härchen sind es, die den Schleim bewegen. Ohne sie bleibt er liegen.
+  - ✗ Husten ersetzt die Härchen ganz, darum ändert sich für das Kind nichts. – Husten kann helfen, ersetzt aber den ständigen Abtransport durch die Härchen nicht.
 - Lösung: Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird.
 - Erklärung: Der Bau bestimmt die Aufgabe. Flimmerhärchen schlagen den Schleim mit den Erregern weg. Fällt das aus, bleiben die Erreger länger.
 - Link: [../?via=tutor#flimmer-gelaehmt](../?via=tutor#flimmer-gelaehmt)

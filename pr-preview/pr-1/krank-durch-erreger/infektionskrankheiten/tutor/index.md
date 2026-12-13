@@ -119,9 +119,9 @@ Schutz muss zum Übertragungsweg passen. Zwischen Ansteckung und Beschwerden ver
 
 - Aufgabe `erreger-labor` (unten)
 
-- Aufgabe `haende-nach-essen` (unten)
+- Aufgabe `haende-messung` (unten)
 
-- Aufgabe `salat-messreihe` (unten)
+- Aufgabe `salat-verdopplung` (unten)
 
 ### Und was dann?
 
@@ -165,26 +165,25 @@ du auf der nächsten Seite.
 - Erklärung: Der Bau bestimmt die Vermehrung. Zellen mit Stoffwechsel, etwa Bakterien, wachsen allein, ein Virus nicht.
 - Link: [../?via=tutor#erreger-labor](../?via=tutor#erreger-labor)
 
-### Aufgabe haende-nach-essen
+### Aufgabe haende-messung
 
-- Aufgabe: Mia sagt: „Ich wasche mir die Hände erst nach dem Essen, dann ist alles gut.“ Auf der Klinke saßen Erreger. Welchen Weg lässt Mia damit offen?
+- Aufgabe: Ein Labor zählt Erreger auf Händen. Welche Aussage passt zu den Messwerten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Erreger an ihrer Hand kommen beim Essen an Mund und Brötchen. – Richtig. Erst die Hände zu waschen, bevor sie das Essen anfassen, unterbricht den Weg.
-  - ✗ Die Erreger in der Luft werden beim Händewaschen nach dem Essen nicht erfasst. – Es geht um die Erreger an der Hand, nicht um die Luft.
-  - ✗ Die Erreger auf der Klinke sterben beim Essen von selbst ab. – Viele Erreger bleiben eine Weile ansteckend, darum wäscht man die Hände rechtzeitig.
-- Lösung: Die Erreger an ihrer Hand kommen beim Essen an Mund und Brötchen.
-- Erklärung: Der Schutz muss vor dem Weg zum Mund stehen. Hände waschen vor dem Essen unterbricht die Schmierinfektion.
-- Link: [../?via=tutor#haende-nach-essen](../?via=tutor#haende-nach-essen)
+  - ✗ Wasser allein entfernt fast alle Erreger, Seife ist nur Gewohnheit. – Mit Wasser allein bleiben im Beispiel 400 000 Erreger auf der Hand.
+  - ✗ Kurz zu spülen genügt, solange die Hände danach nicht mehr nass sind. – Nach 5 Sekunden sind noch 400 000 Erreger da. Die Dauer und die Seife machen den Unterschied.
+  - ✓ Mit Seife und genug Zeit bleiben viel weniger Erreger, kurzes Spülen entfernt kaum welche. – Richtig. Darum rät das BIÖG zu 20 bis 30 Sekunden mit Seife.
+- Lösung: Mit Seife und genug Zeit bleiben viel weniger Erreger, kurzes Spülen entfernt kaum welche.
+- Erklärung: Wie gründlich man wäscht, entscheidet, wie viele Erreger bleiben. Das ist der Schutz bei der Schmierinfektion.
+- Link: [../?via=tutor#haende-messung](../?via=tutor#haende-messung)
 
-### Aufgabe salat-messreihe
+### Aufgabe salat-verdopplung
 
-- Aufgabe: Ein Labor misst Bakterien in Salat, der in der Sonne stand. Es erlaubt höchstens 1 000 Bakterien. Was sagt die Messreihe?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nach 1 Stunde ist der Salat schon zu stark belastet und darf nicht mehr gegessen werden. – Nach 1 Stunde sind es 800, das liegt unter 1 000.
-  - ✓ Nach 2 Stunden ist die Grenze überschritten, darum gehört Salat in den Kühlschrank. – Richtig. Bei Wärme vermehren sich Bakterien schnell, und nach 2 Stunden sind es mehr als 1 000.
-  - ✗ Die Zahl bleibt gleich, solange niemand den Salat isst und nichts hinzukommt. – Die Bakterien teilen sich von selbst, auch wenn niemand isst.
-- Lösung: Nach 2 Stunden ist die Grenze überschritten, darum gehört Salat in den Kühlschrank.
-- Erklärung: Bakterien vermehren sich in der Wärme schnell. Kühles Lagern bremst sie.
-- Link: [../?via=tutor#salat-messreihe](../?via=tutor#salat-messreihe)
+- Aufgabe: In Salat, der in der Sonne steht, teilen sich Bakterien bei Wärme etwa alle 20 Minuten. Am Anfang sind es 100 Bakterien. Wie viele sind es nach 1 Stunde?
+- Antwortformat: eine Zahl eintippen (Bakterien)
+- Lösung: 800 Bakterien
+- Erklärung: In 1 Stunde gibt es 3 Teilungen, und jedes Mal verdoppelt sich die Zahl, also 100, 200, 400, 800. Darum gehört Salat bei Wärme in den Kühlschrank.
+- Typische Fehler und was die App sagt:
+  - 300: Du hast 3 mal 100 dazugezählt. Bakterien verdoppeln sich bei jeder Teilung, es kommt nicht immer dasselbe dazu.
+  - 600: Du hast 6 mal 100 gerechnet. Nach jeder Teilung verdoppelt sich die ganze Zahl.
+- Link: [../?via=tutor#salat-verdopplung](../?via=tutor#salat-verdopplung)

@@ -26,11 +26,11 @@ Sprich sachlich und ohne Wertung über Krankheiten. Frage nie nach dem Impfstatu
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=tetanus-sofort`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=tollwut-halbjahr`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/impfung-allergie/impfung/?via=tutor#tetanus-sofort`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/impfung-allergie/impfung/?via=tutor#tollwut-halbjahr`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -102,14 +102,14 @@ Der starke Rückgang der Masernfälle 2020 bis 2022 hängt laut RKI auch mit den
 fürs Urteilen: Ein **Fakt** lässt sich mit einer Quelle prüfen. Eine **Wertung** sagt, was jemand für richtig oder
 wichtig hält.
 
-Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin 15/2024 und 39/2024; 2024 Stand 25. September):
+Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin 15/2024 und RKI-Bericht Stand 1. März 2025):
 - Jahr | Fälle
 - 2019 | 516
 - 2020 | 76
 - 2021 | 8
 - 2022 | 15
 - 2023 | 79
-- 2024 | 553
+- 2024 | 645
 
 - **Impfstoff**: Ein Mittel, das der Abwehr ein Antigen zeigt, ohne dass man die Krankheit bekommt.
 
@@ -121,7 +121,7 @@ Aktive Impfung baut ein Gedächtnis auf und schützt lange. Passive Impfung sch�
 
 ### Aufgaben
 
-- Aufgabe `tetanus-sofort` (unten)
+- Aufgabe `tollwut-halbjahr` (unten)
 
 - Aufgabe `masern-daten` (unten)
 
@@ -136,17 +136,17 @@ Aktive Impfung baut ein Gedächtnis auf und schützt lange. Passive Impfung sch�
 Bei der Impfung zeigt man der Spezialeinheit ein Fahndungsfoto. Manchmal fahndet sie aber nach etwas
 Harmlosem, etwa nach Pollen. Das ist eine Allergie, die du auf der nächsten Seite kennenlernst.
 
-### Aufgabe tetanus-sofort
+### Aufgabe tollwut-halbjahr
 
-- Aufgabe: Karim bekommt am selben Tag fertige Tetanus-Antikörper und einen Tetanus-Impfstoff. Was bewirkt jedes von beiden, und wann?
+- Aufgabe: Ein Kind wird von einem Tier gebissen, das Tollwut haben könnte. Es bekommt nur fertige Antikörper gespritzt. Ist es sechs Monate später noch geschützt, und wie wäre es nach einer aktiven Impfung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Impfstoff schützt sofort, die Antikörper erst nach Wochen und dann lange. – Es ist umgekehrt. Fertige Antikörper wirken sofort, der Impfstoff braucht Tage bis Wochen.
-  - ✗ Beide schützen sofort und gleich lange, denn beide enthalten fertige Antikörper. – Nur die passive Impfung enthält Antikörper. Der Impfstoff zeigt der Abwehr ein Antigen, und sie bildet selbst welche.
-  - ✓ Die Antikörper schützen sofort, aber kurz. Der Impfstoff schützt später lange. – Richtig. Die Ärztin kombiniert beides: schnell und lang.
-- Lösung: Die Antikörper schützen sofort, aber kurz. Der Impfstoff schützt später lange.
-- Erklärung: Passiv schützt sofort und kurz, aktiv schützt nach Tagen bis Wochen und lange.
-- Link: [../?via=tutor#tetanus-sofort](../?via=tutor#tetanus-sofort)
+  - ✓ Nein, die fertigen Antikörper sind abgebaut. Nach aktiver Impfung bleiben Gedächtniszellen. – Richtig. Passiver Schutz hält nur Wochen bis Monate, aktiver baut ein Gedächtnis auf.
+  - ✗ Ja, denn gespritzte Antikörper bleiben ein Leben lang im Blut. – Fertige Antikörper werden nach Wochen bis Monaten abgebaut.
+  - ✗ Ja, denn der Körper bildet nach den fertigen Antikörpern selbst Gedächtniszellen. – Ohne Impfstoff sieht die Abwehr kein Antigen und bildet kein Gedächtnis.
+- Lösung: Nein, die fertigen Antikörper sind abgebaut. Nach aktiver Impfung bleiben Gedächtniszellen.
+- Erklärung: Passiv schützt sofort und kurz, aktiv baut ein Gedächtnis auf und schützt lange.
+- Link: [../?via=tutor#tollwut-halbjahr](../?via=tutor#tollwut-halbjahr)
 
 ### Aufgabe masern-daten
 

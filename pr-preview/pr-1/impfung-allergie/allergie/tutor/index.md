@@ -26,11 +26,11 @@ Sprich sachlich und ohne Wertung über Krankheiten. Frage nie nach dem Impfstatu
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=allergie-ablauf`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=antihistaminikum`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/impfung-allergie/allergie/?via=tutor#allergie-ablauf`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/impfung-allergie/allergie/?via=tutor#antihistaminikum`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -78,7 +78,7 @@ weitet Gefäße und lässt Schleim fließen. Du musst niesen, die Nase läuft, e
 
 Eine Allergie ist **keine Infektion** und nicht ansteckend. Bei einer schweren Reaktion mit Atemnot oder
 Schwellung im Gesicht oder Hals ruft man sofort den Notruf **112**. Gegen die Beschwerden gibt es Mittel, die
-eine Ärztin oder ein Arzt verordnet. Am besten hilft es, das Allergen zu meiden.
+eine Ärztin oder ein Arzt verordnet, zum Beispiel Antihistaminika. Sie blockieren die Wirkung des Histamins. Am besten hilft es, das Allergen zu meiden.
 
 - **Allergie**: Eine überschießende Reaktion der Abwehr auf einen harmlosen Stoff.
 
@@ -92,9 +92,9 @@ Bei einer Allergie reagiert die Abwehr auf etwas Harmloses. Beim Erstkontakt wir
 
 ### Aufgaben
 
-- Aufgabe `allergie-ablauf` (unten)
+- Aufgabe `antihistaminikum` (unten)
 
-- Aufgabe `vergleich-erreger` (unten)
+- Aufgabe `antibiotikum-heuschnupfen` (unten)
 
 - Aufgabe `heuschnupfen-zahl` (unten)
 
@@ -105,25 +105,29 @@ Bei einer Allergie reagiert die Abwehr auf etwas Harmloses. Beim Erstkontakt wir
 Du hast die ganze Stadt gesehen: Mauern und Tore, die Straßenreinigung, die Spezialeinheit mit den
 Fahndungsfotos, die Impfung und die Allergie. Die Klasse 9b ist längst wieder gesund.
 
-### Aufgabe allergie-ablauf
+### Aufgabe antihistaminikum
 
-- Aufgabe: Bringe den Ablauf einer Pollenallergie in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Pollen gelangen zum ersten Mal an die Schleimhaut., 2. Die Abwehr bildet IgE, und die IgE setzen sich auf Mastzellen., 3. Beim nächsten Pollenflug binden Pollen an zwei IgE auf einer Mastzelle., 4. Die Mastzelle gibt Histamin ab, und die Nase läuft.
-- Erklärung: Beim Erstkontakt wird die Abwehr vorbereitet. Die Beschwerden kommen erst beim Zweitkontakt.
-- Link: [../?via=tutor#allergie-ablauf](../?via=tutor#allergie-ablauf)
-
-### Aufgabe vergleich-erreger
-
-- Aufgabe: Eine Erkältung und eine Pollenallergie lösen beide eine Reaktion der Abwehr aus. Was unterscheidet sie?
+- Aufgabe: Ein Medikament blockiert die Wirkung von Histamin. Ida nimmt es vor dem Pollenflug. Was geschieht beim Zweitkontakt mit Pollen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Bei der Allergie fehlen Antikörper, bei der Erkältung gibt es sie. – Bei der Allergie werden Antikörper gebildet, nämlich IgE.
-  - ✓ Bei der Allergie gibt es keinen Erreger, den man bekämpfen müsste. – Richtig. Der Ablauf ähnelt sich, nur das Ziel der Reaktion ist bei der Allergie harmlos.
-  - ✗ Eine Allergie ist eine Infektion, die nur bei Pollen vorkommen kann. – Eine Allergie ist keine Infektion. Sie entsteht in der eigenen Abwehr.
-- Lösung: Bei der Allergie gibt es keinen Erreger, den man bekämpfen müsste.
-- Erklärung: Die Abwehr arbeitet in beiden Fällen ähnlich. Bei der Allergie ist ihr Ziel harmlos.
-- Link: [../?via=tutor#vergleich-erreger](../?via=tutor#vergleich-erreger)
+  - ✓ Die Pollen binden an IgE, und die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus. – Richtig. Die Reaktion der Abwehr läuft ab, doch das Histamin kann nicht mehr wirken.
+  - ✗ Die Mastzellen geben kein Histamin mehr ab, weil die IgE verschwinden. – Das Medikament blockiert das Histamin, nicht die IgE oder die Mastzellen.
+  - ✗ Die Allergie ist geheilt, denn die Abwehr erkennt die Pollen nicht mehr. – Die Abwehr erkennt die Pollen weiter. Nur die Folgen werden schwächer.
+- Lösung: Die Pollen binden an IgE, und die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus.
+- Erklärung: Histamin löst die Beschwerden aus. Wird es blockiert, bleiben sie weitgehend aus.
+- Link: [../?via=tutor#antihistaminikum](../?via=tutor#antihistaminikum)
+
+### Aufgabe antibiotikum-heuschnupfen
+
+- Aufgabe: Ida fragt, warum ein Antibiotikum nicht gegen ihren Heuschnupfen hilft. Was ist die richtige Antwort?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Pollen sind Viren, und Antibiotika wirken nur gegen Bakterien. – Pollen sind keine Erreger, sondern Samen von Pflanzen. Sie sind harmlos.
+  - ✓ Es gibt keinen Bakterien-Erreger. Die Abwehr reagiert auf harmlose Pollen. – Richtig. Ein Antibiotikum setzt an Bakterien an. Bei der Allergie gibt es nichts zu bekämpfen.
+  - ✗ Das Antibiotikum erreicht die Mastzellen im Gewebe nicht. – Es liegt nicht am Weg im Körper. Es fehlt der Angriffspunkt, die Bakterien.
+- Lösung: Es gibt keinen Bakterien-Erreger. Die Abwehr reagiert auf harmlose Pollen.
+- Erklärung: Antibiotika wirken gegen Bakterien. Eine Allergie ist eine Fehlreaktion der Abwehr auf Harmloses.
+- Link: [../?via=tutor#antibiotikum-heuschnupfen](../?via=tutor#antibiotikum-heuschnupfen)
 
 ### Aufgabe heuschnupfen-zahl
 
