@@ -69,6 +69,9 @@ blocks:
         term: Allergen
         explanation: Ein harmloser Stoff, auf den die Abwehr bei einer Allergie reagiert, zum Beispiel Pollen.
       - type: definition
+        term: Antihistaminikum
+        explanation: Ein Medikament, das die Wirkung von Histamin blockiert und so die Beschwerden einer Allergie lindert.
+      - type: definition
         term: Histamin
         explanation: Ein Botenstoff aus Mastzellen. Er löst Niesen, Schnupfen, Juckreiz und Schwellung aus.
       - type: note
@@ -84,13 +87,13 @@ blocks:
         id: antihistaminikum
         text: Ein Medikament blockiert die Wirkung von Histamin. Ida nimmt es vor dem Pollenflug. Was geschieht beim Zweitkontakt mit Pollen?
         options:
-          - text: Die Pollen binden an IgE, und die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus.
+          - text: Die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus.
             correct: true
             info: Richtig. Die Reaktion der Abwehr läuft ab, doch das Histamin kann nicht mehr wirken.
-          - text: Die Mastzellen geben kein Histamin mehr ab, weil die IgE verschwinden.
+          - text: Die Mastzellen geben kein Histamin mehr ab, weil die IgE nach dem Medikament verschwunden sind.
             correct: false
             info: Das Medikament blockiert das Histamin, nicht die IgE oder die Mastzellen.
-          - text: Die Allergie ist geheilt, denn die Abwehr erkennt die Pollen nicht mehr.
+          - text: Die Allergie ist geheilt, denn die Abwehr erkennt die Pollen dauerhaft nicht mehr.
             correct: false
             info: Die Abwehr erkennt die Pollen weiter. Nur die Folgen werden schwächer.
         explanation: Histamin löst die Beschwerden aus. Wird es blockiert, bleiben sie weitgehend aus.
@@ -98,13 +101,13 @@ blocks:
         id: antibiotikum-heuschnupfen
         text: Ida fragt, warum ein Antibiotikum nicht gegen ihren Heuschnupfen hilft. Was ist die richtige Antwort?
         options:
-          - text: Pollen sind Viren, und Antibiotika wirken nur gegen Bakterien.
+          - text: Pollen sind Viren, und Antibiotika wirken nur gegen Bakterien, aber nicht gegen Viren.
             correct: false
-            info: Pollen sind keine Erreger, sondern Samen von Pflanzen. Sie sind harmlos.
-          - text: Es gibt keinen Bakterien-Erreger. Die Abwehr reagiert auf harmlose Pollen.
+            info: Pollen sind Blütenstaub und keine Erreger. Sie sind harmlos.
+          - text: Es gibt keine Bakterien als Ursache. Die Abwehr reagiert auf harmlosen Blütenstaub.
             correct: true
             info: Richtig. Ein Antibiotikum setzt an Bakterien an. Bei der Allergie gibt es nichts zu bekämpfen.
-          - text: Das Antibiotikum erreicht die Mastzellen im Gewebe nicht.
+          - text: Das Antibiotikum erreicht die Mastzellen nicht, weil sie tief im Gewebe sitzen.
             correct: false
             info: Es liegt nicht am Weg im Körper. Es fehlt der Angriffspunkt, die Bakterien.
         explanation: Antibiotika wirken gegen Bakterien. Eine Allergie ist eine Fehlreaktion der Abwehr auf Harmloses.

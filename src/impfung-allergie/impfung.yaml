@@ -91,7 +91,7 @@ blocks:
           - type: text
             text: |
               Bei der **passiven Impfung** bekommt der Körper fertige Antikörper gespritzt, zum Beispiel gegen Tetanus oder
-              Tollwut. Das hilft sofort, weil die Antikörper schon da sind. Der Körper hat sie aber nicht selbst gebildet.
+              Tollwut, eine Virus-Krankheit nach Tierbiss. Das hilft sofort, weil die Antikörper schon da sind. Der Körper hat sie aber nicht selbst gebildet.
               Er hat darum keine Gedächtniszellen, und die gespritzten Antikörper werden nach Wochen bis Monaten abgebaut.
               Der Schutz hält also nur kurz.
           - type: table
@@ -148,13 +148,13 @@ blocks:
         id: tollwut-halbjahr
         text: Ein Kind wird von einem Tier gebissen, das Tollwut haben könnte. Es bekommt nur fertige Antikörper gespritzt. Ist es sechs Monate später noch geschützt, und wie wäre es nach einer aktiven Impfung?
         options:
-          - text: Nein, die fertigen Antikörper sind abgebaut. Nach aktiver Impfung bleiben Gedächtniszellen.
+          - text: Nein, die Antikörper sind abgebaut. Aktive Impfung bildet dagegen Gedächtniszellen.
             correct: true
             info: Richtig. Passiver Schutz hält nur Wochen bis Monate, aktiver baut ein Gedächtnis auf.
-          - text: Ja, denn gespritzte Antikörper bleiben ein Leben lang im Blut.
+          - text: Ja, denn gespritzte Antikörper bleiben ein Leben lang im Blut und schützen weiter.
             correct: false
             info: Fertige Antikörper werden nach Wochen bis Monaten abgebaut.
-          - text: Ja, denn der Körper bildet nach den fertigen Antikörpern selbst Gedächtniszellen.
+          - text: Ja, denn der Körper bildet nach den fertigen Antikörpern selbst Gedächtniszellen dazu.
             correct: false
             info: Ohne Impfstoff sieht die Abwehr kein Antigen und bildet kein Gedächtnis.
         explanation: Passiv schützt sofort und kurz, aktiv baut ein Gedächtnis auf und schützt lange.

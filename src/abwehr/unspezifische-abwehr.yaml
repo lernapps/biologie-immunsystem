@@ -151,10 +151,10 @@ blocks:
           - text: Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird.
             correct: true
             info: Richtig. Ohne schlagende Härchen kommt der Schleim mit den Erregern nicht mehr voran, und eine Infektion wird wahrscheinlicher.
-          - text: Der Schleim fließt ohne Härchen schneller ab, weil nichts mehr den Schleim bremst.
+          - text: Der Schleim fließt ohne Härchen schneller ab, weil nichts mehr ihn bremst und die Erreger rasch weggespült werden.
             correct: false
             info: Die Härchen sind es, die den Schleim bewegen. Ohne sie bleibt er liegen.
-          - text: Husten ersetzt die Härchen ganz, darum ändert sich für das Kind nichts.
+          - text: Husten ersetzt die Härchen ganz, darum ändert sich für das Kind im Ergebnis nichts.
             correct: false
             info: Husten kann helfen, ersetzt aber den ständigen Abtransport durch die Härchen nicht.
         explanation: Der Bau bestimmt die Aufgabe. Flimmerhärchen schlagen den Schleim mit den Erregern weg. Fällt das aus, bleiben die Erreger länger.

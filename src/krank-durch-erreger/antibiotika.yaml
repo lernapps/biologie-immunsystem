@@ -170,13 +170,13 @@ blocks:
         id: schleim-farbe
         text: "Karims Opa sagt über Lenas Husten: „Der Schleim ist grün, also sind es Bakterien, also braucht sie ein Antibiotikum.“ Was ist dazu richtig?"
         options:
-          - text: Die Farbe sagt nicht sicher, ob Bakterien oder Viren die Ursache sind. Das muss die Ärztin klären.
+          - text: Die Farbe sagt nicht sicher, ob Bakterien oder Viren die Ursache sind.
             correct: true
             info: Richtig. Grüner Schleim kommt auch bei Virusinfekten vor. Ein Antibiotikum hilft nur bei Bakterien.
-          - text: Grüner Schleim zeigt immer Bakterien an, darum ist ein Antibiotikum richtig.
+          - text: Grüner Schleim zeigt Bakterien an, darum ist ein Antibiotikum die richtige Behandlung.
             correct: false
             info: Die Farbe sagt nichts Sicheres über die Ursache. Viele Virusinfekte machen auch grünen Schleim.
-          - text: Grüner Schleim zeigt immer Viren an, darum hilft ein Antibiotikum nie.
+          - text: Grüner Schleim zeigt Viren an, darum hilft ein Antibiotikum auf keinen Fall.
             correct: false
             info: Auch das lässt sich an der Farbe nicht erkennen. Bakterien können ebenfalls die Ursache sein.
         explanation: Ein Antibiotikum passt nur, wenn Bakterien die Ursache sind. Die Farbe des Schleims verrät das nicht sicher.
