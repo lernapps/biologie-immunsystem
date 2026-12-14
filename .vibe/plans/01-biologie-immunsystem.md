@@ -212,27 +212,47 @@ Später ein Kapitel ergänzen: Ordner `src/<kapitel>/` mit `chapter.yaml`, Seite
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Mensch (über Orchestrator, laut dessen Nachricht vom 2026-12-14): Ja, veröffentlichen
+- [x] (skipped: Auftrag: Merge nach main, Katalogeintrag und Issue machen Mensch und Orchestrator, nicht diese Session) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Push nur auf work: Plan auf main bringen machen Mensch und Orchestrator) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
-
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Infektion und Immunabwehr
+subject: biologie
+strand: biologie/mensch
+grades: [9, 10]
+summary: >-
+  Eine Klasse 9b hat eine Erkältungswelle. Du verfolgst sie und baust eine „Stadt mit Abwehr“ auf: Wie Bakterien und
+  Viren krank machen, wie Haut, Fresszellen, Antikörper und Gedächtniszellen sich wehren und was Impfung, Antibiotika,
+  Resistenz und Allergie damit zu tun haben. Mit Infektionskurve, Resistenzspiel und Körperumriss.
+url: https://lernapps.net/biologie-immunsystem/
+keywords: [Immunsystem, Infektion, Antikörper, Impfung, Allergie, Antibiotika, Resistenz, Bakterien, Viren, Fresszellen]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-immunsystem
+commit: "0000000000000000000000000000000000000000"   # Platzhalter: volle Id nach dem Merge setzen (git rev-parse HEAD)
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  thirdPartyNote: ""
+  checked: false
 ```
 
 ## Retrospective
@@ -241,12 +261,17 @@ Später ein Kapitel ergänzen: Ordner `src/<kapitel>/` mit `chapter.yaml`, Seite
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Explore, Plan, Code, Commit bis zum Checkpoint „Veröffentlichen“. Checkpoints Recherche, Plan, Musterseite und Veröffentlichen wurden mit dem Orchestrator (in der Rolle des Menschen) durchlaufen. Der Merge nach main, der Katalogeintrag und das Schließen des Issues liegen bei Mensch und Orchestrator (Entry-Draft mit Platzhalter `commit`).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Vier Antworten des Orchestrators nach dem Plan: Zustimmung zum Plan mit Hinweisen (Impfentscheidung Fakt/Wertung, Resistenzspiel ohne Evolutionsbegriff, ordering+), Zustimmung zur Musterseite mit Zoomleiste und Quellenhinweisen, Vorgabe der Figuren (Klasse 9b), Nachbesserung vor dem Merge, danach „Ja, veröffentlichen“ (über den Orchestrator).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Klasse 9b mit Lena, Tarik, Mia, Ida, Karim und Herrn Okafor als Figuren (später vom Orchestrator bestätigt).
+- Keine eigene Größenleiste-Komponente: Block `figure` mit `zoom-leiste-nm.svg` genügt.
+- 3D: keines gebaut (Raum ist nicht der Inhalt).
+- Antikörper-Kurve nur als Schema ohne Zahlen, weil keine Quelle Werte nennt.
+- Textmenge (`explainer-text-load`) bleibt als Hinweis, weil Bau, Funktion und Grund (Nachtrag 7) Vorrang haben.
+- Der Lernenden-Prüfer klickte nicht alle Übungen (Limit und Serverausfall); Echtgerät und Dunkelmodus ungeprüft.
