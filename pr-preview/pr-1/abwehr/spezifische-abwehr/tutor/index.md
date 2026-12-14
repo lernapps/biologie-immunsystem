@@ -89,7 +89,7 @@ diese Zellen an Bruchstücken des Erregers auf der Oberfläche. Antikörper komm
 
 Die **Lymphe** ist eine Flüssigkeit aus dem Gewebe, die durch Lymphbahnen zum Blut zurückfließt. In den **Lymphknoten** fließt sie durch kleine Kammern voller Abwehrzellen. Die Lymphe vom Bein fließt durch die Leistenknoten. Weil dort viele Zellen auf
 engem Raum liegen, treffen Erreger schnell auf passende Zellen. Bei einer Infektion schwellen sie an, weil
-sich dort Abwehrzellen vermehren. Die **Milz** liegt links oben im Bauch. Blut fließt durch sie, und Abwehrzellen prüfen es dort auf Erreger.
+sich dort Abwehrzellen vermehren.
 
 #### Das Gedächtnis
 
@@ -168,14 +168,15 @@ Foto vorab zeigt, lernst du im nächsten Kapitel: bei der Impfung.
 
 ### Aufgabe grippe-immun
 
-- Aufgabe: Ida sagt: „Ich hatte letzten Winter Grippe, jetzt bin ich ein für alle Mal immun.“ Was stimmt an der Aussage nicht?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Ida sagt: „Ich hatte letzten Winter Grippe, jetzt bin ich ein für alle Mal immun.“ Was erklärt, dass man Grippe trotzdem wieder bekommen kann?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Grippeviren verändern ihre Oberfläche, darum passen alte Antikörper oft nicht mehr. – Richtig. Das neue Antigen passt nicht zum alten Fahndungsfoto, deshalb ist eine neue Grippeimpfung nötig.
+  - ✓ Grippeviren verändern ihre Oberfläche, darum passen alte Antikörper oft nicht mehr. – Richtig. Das neue Antigen passt nicht zum alten Fahndungsfoto.
   - ✗ Antikörper halten immer nur einen Winter, dann sind sie aufgebraucht und der Körper vergisst sie. – Gedächtniszellen leben Jahre. Das Problem liegt beim Virus, nicht an der Zeit.
+  - ✓ Es gibt viele verschiedene Grippeviren, und das Gedächtnis kennt nur die schon erlebten. – Richtig. Das Gedächtnis erkennt nur dasselbe Antigen wieder.
   - ✗ Gegen Viren bildet der Körper nie Gedächtniszellen, nur gegen Bakterien. – Auch gegen Viren entstehen Gedächtniszellen, zum Beispiel gegen Masernviren.
-- Lösung: Grippeviren verändern ihre Oberfläche, darum passen alte Antikörper oft nicht mehr.
-- Erklärung: Das Gedächtnis erkennt nur dasselbe Antigen. Verändert sich das Virus, hilft es weniger.
+- Lösung: Grippeviren verändern ihre Oberfläche, darum passen alte Antikörper oft nicht mehr.; Es gibt viele verschiedene Grippeviren, und das Gedächtnis kennt nur die schon erlebten.
+- Erklärung: Das Gedächtnis erkennt nur dasselbe Antigen. Verändert sich das Virus, hilft es weniger, darum ist eine neue Grippeimpfung nötig.
 - Link: [../?via=tutor#grippe-immun](../?via=tutor#grippe-immun)
 
 ### Aufgabe lymphknoten-leiste
