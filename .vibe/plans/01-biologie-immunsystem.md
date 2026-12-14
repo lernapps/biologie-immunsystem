@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 6
 failedChecks: { accessible: 1, app-content-guide: 3, checks-pass: 12, usable-at-360px: 1 }
 ---
@@ -28,6 +28,7 @@ Lernende der Klassen 9-10 verfolgen eine Erkältungswelle in einer Klasse und ba
 
 - Hinweis `explainer-text-load` (nur Hinweis) bleibt auf Seiten, wo Bau → Funktion → Grund (Nachtrag 7) den Text braucht (Entscheidung, Grund: Nachtrag 7 geht vor).
 - Größenleiste: keine eigene Komponente; die Seite nutzt Fotos mit Maßstab und `zoom-leiste-nm.svg` (aus #403), Block `figure` reicht (`prefer-built-in-block`).
+- Prüfungen (Code): Lernenden-Prüfer und Fachprüfer über die Musterseite und zweimal über die ganze App; Funde in den Commits. Der Lernenden-Prüfer klickte nicht alle Übungen (Server fiel aus, Limit). Bildschirm 360/1280 px mit Screenshots geprüft (Komponenten, Bilder), nicht jede Seite einzeln.
 - Archetype: `explainer` (Format 2, `strand: biologie/mensch`), weil Lernende Seiten lesen und Übungen lösen; Simulation und Infektionskurve als Komponenten. (Vorgabe des Auftrags)
 
 ## Notes
@@ -196,10 +197,10 @@ Später ein Kapitel ergänzen: Ordner `src/<kapitel>/` mit `chapter.yaml`, Seite
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

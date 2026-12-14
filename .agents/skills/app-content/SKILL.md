@@ -78,7 +78,7 @@ Masern, KiGGS), Allergieinformationsdienst, Klexikon. Bei Klexikon nicht überno
 1. Kompetenz im Wortlaut der Karte nehmen, Seite in `src/<kapitel>/<seite>.yaml` mit `competencies: [id]` und `scope`.
 2. Seite in `pages` der `chapter.yaml`, Kapitel in `chapters` der `src/app.yaml`.
 3. Aufbau wie oben; Bau, Funktion, Grund vor den Fragen; Tabelle in `.vibe/research/struktur-funktion.md` ergänzen.
-4. Bilder mit Nachweis in `src/images/`; Komponenten mit `.test.ts`.
+4. Bilder mit Nachweis in `src/images/`; Komponenten mit `.test.ts`. 1 bis 3 ihrer Übungen in `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 5. `npx vp check --fix`, `npx --no -- lernapps check`, Seiten bei 360 und 1280 px ansehen, Commit.
 
 ## Rules learned from mistakes

@@ -2,3 +2,13 @@
 title: Krank durch Bakterien und Viren
 summary: Wie Erreger von Mensch zu Mensch kommen, wie eine Infektion verläuft und warum Antibiotika nur gegen Bakterien helfen.
 pages: [recap, infektionskrankheiten, antibiotika]
+selfAssessment:
+  pages:
+    - exercises:
+        - /krank-durch-erreger/infektionskrankheiten/#inkubation-rueckwaerts
+        - /krank-durch-erreger/infektionskrankheiten/#salat-verdopplung
+        - /krank-durch-erreger/infektionskrankheiten/#erreger-labor
+    - exercises:
+        - /krank-durch-erreger/antibiotika/#tabelle-deuten
+        - /krank-durch-erreger/antibiotika/#resistent-fehler
+        - /krank-durch-erreger/antibiotika/#krankenhaus-vorhersage

@@ -2,3 +2,13 @@
 title: Die Abwehr des Körpers
 summary: Wie Haut, Schleimhäute und Fresszellen alles Fremde abwehren und wie Antikörper und Gedächtniszellen einen bestimmten Erreger erkennen.
 pages: [recap, unspezifische-abwehr, spezifische-abwehr]
+selfAssessment:
+  pages:
+    - exercises:
+        - /abwehr/unspezifische-abwehr/#zellwand-fresszelle
+        - /abwehr/unspezifische-abwehr/#fieber-deuten
+        - /abwehr/unspezifische-abwehr/#flimmer-gelaehmt
+    - exercises:
+        - /abwehr/spezifische-abwehr/#killer-t-mangel
+        - /abwehr/spezifische-abwehr/#zweite-infektion
+        - /abwehr/spezifische-abwehr/#bindestellen
