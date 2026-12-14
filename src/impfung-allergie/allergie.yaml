@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Allergie
+description: "Eine Allergie als Fehlreaktion des Immunsystems beschreiben und mit der Abwehr eines Erregers vergleichen."
+competencies: [allergie]
+scope: |
+  Eine Allergie ist eine überschießende Abwehrreaktion auf einen harmlosen Stoff, ein Allergen wie Pollen, Hausstaubmilbenkot, Tierhaare oder Nüsse. Beim Erstkontakt bildet der Körper IgE-Antikörper, die sich auf Mastzellen setzen (Sensibilisierung, noch ohne Beschwerden). Beim Zweitkontakt binden Allergene an zwei IgE, die Mastzelle schüttet Histamin aus, und es kommt zu Niesen, Schnupfen, Juckreiz und Schwellung. Eine schwere Reaktion (Anaphylaxie) ist ein Notfall: 112 anrufen. Eine Allergie ist nicht ansteckend und keine Infektion. Der Aufbau der Abwehr ist derselbe wie bei Erregern, nur das Ziel ist harmlos.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jedes Frühjahr niest Ida, ihre Augen jucken, die Nase läuft. Tarik, der neben ihr sitzt, merkt nichts. Beide atmen
+          dieselbe Luft mit denselben Pollen. Wie kommt der Unterschied? Nach dieser Seite kannst du eine **Allergie** als
+          Fehlreaktion des Immunsystems beschreiben und mit der Abwehr eines Erregers vergleichen.
+  - type: section
+    id: einstieg
+    title: Erst die Zahlen ansehen
+    blocks:
+      - type: table
+        caption: "Heuschnupfen bei Kindern und Jugendlichen in Deutschland (KiGGS Welle 2, RKI, 2014 bis 2017)"
+        header: [Angabe, Anteil]
+        rowHeaders: true
+        rows:
+          - ["jemals Heuschnupfen (ärztlich festgestellt)", "11,0 %"]
+          - ["aktuell Heuschnupfen", "8,8 %"]
+      - type: text
+        text: |
+          Etwa jedes zehnte Kind kennt Heuschnupfen. Warum reagiert die Abwehr auf Pollen, die nicht krank machen?
+  - type: section
+    id: erklaerung
+    title: Wenn die Spezialeinheit Harmloses jagt
+    blocks:
+      - type: text
+        text: |
+          Bei einer Allergie richtet sich die Abwehr gegen einen **harmlosen** Stoff, ein **Allergen**, zum Beispiel
+          Pollen, Hausstaubmilbenkot, Tierhaare oder Nüsse. Der Aufbau der Abwehr ist derselbe wie bei Erregern. Nur das Ziel
+          ist falsch: Es gibt nichts Gefährliches zu bekämpfen, und trotzdem kommt die volle Reaktion.
+      - type: labelled-figure
+        image: images/allergie-ablauf.svg
+        alt: "Vier Bilder. 1 Pollen gelangen an die Schleimhaut, eine Abwehrzelle bildet Y-förmige Antikörper. 2 Die Antikörper setzen sich auf eine Mastzelle mit vielen Körnchen. 3 Beim nächsten Kontakt binden Pollen an zwei benachbarte Antikörper auf der Mastzelle. 4 Die Mastzelle gibt ihre Körnchen ab, die Folgen sind Niesen und eine laufende Nase."
+        caption: So entsteht eine Allergie, hier ein Heuschnupfen.
+        legend: true
+        labels:
+          - { marker: "1", x: 25, y: 25, text: "Erstkontakt: Die Abwehr bildet IgE-Antikörper" }
+          - { marker: "2", x: 75, y: 25, text: "IgE sitzen auf Mastzellen, noch ohne Beschwerden" }
+          - { marker: "3", x: 25, y: 75, text: "Zweitkontakt: Pollen binden an zwei IgE" }
+          - { marker: "4", x: 75, y: 75, text: "Die Mastzelle gibt Histamin ab" }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Beim **Erstkontakt** hält die Abwehr das Allergen für gefährlich. Sie bildet **IgE**, eine Sorte Antikörper, die Plasmazellen herstellen. Die
+          IgE setzen sich auf **Mastzellen**. Das sind Zellen, die viele Körnchen mit dem Botenstoff **Histamin** gefüllt
+          haben. Man spürt noch nichts. Das ist die **Sensibilisierung**. Beim **Zweitkontakt** binden Allergene an zwei
+          benachbarte IgE auf einer Mastzelle. Das ist das Signal, und die Mastzelle schüttet ihr Histamin aus. Histamin
+          weitet Gefäße und lässt Schleim fließen. Du musst niesen, die Nase läuft, es juckt, und die Schleimhaut schwillt an.
+      - type: text
+        text: |
+          Eine Allergie ist **keine Infektion** und nicht ansteckend. Bei einer schweren Reaktion mit Atemnot oder
+          Schwellung im Gesicht oder Hals ruft man sofort den Notruf **112**. Gegen die Beschwerden gibt es Mittel, die
+          eine Ärztin oder ein Arzt verordnet, zum Beispiel Antihistaminika. Sie blockieren die Wirkung des Histamins. Am besten hilft es, das Allergen zu meiden.
+      - type: definition
+        term: Allergie
+        explanation: Eine überschießende Reaktion der Abwehr auf einen harmlosen Stoff.
+      - type: definition
+        term: Allergen
+        explanation: Ein harmloser Stoff, auf den die Abwehr bei einer Allergie reagiert, zum Beispiel Pollen.
+      - type: definition
+        term: Antihistaminikum
+        explanation: Ein Medikament, das die Wirkung von Histamin blockiert und so die Beschwerden einer Allergie lindert.
+      - type: definition
+        term: Histamin
+        explanation: Ein Botenstoff aus Mastzellen. Er löst Niesen, Schnupfen, Juckreiz und Schwellung aus.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Bei einer Allergie reagiert die Abwehr auf etwas Harmloses. Beim Erstkontakt wird sie vorbereitet, beim Zweitkontakt kommt die Reaktion.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: antihistaminikum
+        text: Ein Medikament blockiert die Wirkung von Histamin. Ida nimmt es vor dem Pollenflug. Was geschieht beim Zweitkontakt mit Pollen?
+        options:
+          - text: Die Mastzelle gibt Histamin ab, aber Niesen und Schnupfen bleiben weitgehend aus.
+            correct: true
+            info: Richtig. Die Reaktion der Abwehr läuft ab, doch das Histamin kann nicht mehr wirken.
+          - text: Die Mastzellen geben kein Histamin mehr ab, weil die IgE nach dem Medikament verschwunden sind.
+            correct: false
+            info: Das Medikament blockiert das Histamin, nicht die IgE oder die Mastzellen.
+          - text: Die Allergie ist geheilt, denn die Abwehr erkennt die Pollen dauerhaft nicht mehr.
+            correct: false
+            info: Die Abwehr erkennt die Pollen weiter. Nur die Folgen werden schwächer.
+        explanation: Histamin löst die Beschwerden aus. Wird es blockiert, bleiben sie weitgehend aus.
+      - type: single-choice
+        id: antibiotikum-heuschnupfen
+        text: Ida fragt, warum ein Antibiotikum nicht gegen ihren Heuschnupfen hilft. Was ist die richtige Antwort?
+        options:
+          - text: Pollen sind Viren, und Antibiotika wirken nur gegen Bakterien, aber nicht gegen Viren.
+            correct: false
+            info: Pollen sind Blütenstaub und keine Erreger. Sie sind harmlos.
+          - text: Es gibt keine Bakterien als Ursache. Die Abwehr reagiert auf harmlosen Blütenstaub.
+            correct: true
+            info: Richtig. Ein Antibiotikum setzt an Bakterien an. Bei der Allergie gibt es nichts zu bekämpfen.
+          - text: Das Antibiotikum erreicht die Mastzellen nicht, weil sie tief im Gewebe sitzen.
+            correct: false
+            info: Es liegt nicht am Weg im Körper. Es fehlt der Angriffspunkt, die Bakterien.
+        explanation: Antibiotika wirken gegen Bakterien. Eine Allergie ist eine Fehlreaktion der Abwehr auf Harmloses.
+      - type: number
+        id: heuschnupfen-zahl
+        text: In einer Gruppe sind 200 Kinder und Jugendliche zwischen 0 und 17 Jahren. Wie viele davon haben laut der Tabelle oben vermutlich jemals Heuschnupfen gehabt?
+        answer: 22
+        tolerance: 1
+        unit: Kinder und Jugendliche
+        mistakes:
+          - answer: 18
+            message: Du hast die 8,8 % genommen. Das ist der Anteil derer, die aktuell Heuschnupfen haben. Gefragt ist "jemals".
+        explanation: 11,0 % von 200 sind 22. Das ist eine Schätzung nach der Studie. Bei den Älteren (14 bis 17 Jahre) ist der Anteil höher.
+      - type: single-choice
+        id: sensibilisiert
+        text: Bei Tarik findet eine Ärztin IgE gegen Birkenpollen im Blut. Er hat nie Beschwerden. Was passt dazu?
+        options:
+          - text: Tarik ist sensibilisiert. Beschwerden kommen erst, wenn Pollen die Mastzellen auslösen.
+            correct: true
+            info: Richtig. IgE auf Mastzellen sind die Vorbereitung. Erst die Pollen beim Zweitkontakt lösen Histamin aus.
+          - text: Tarik hat sich bei Ida angesteckt, aber die Krankheit ist bisher noch nicht ausgebrochen.
+            correct: false
+            info: Eine Allergie ist keine Infektion. Man kann sich nicht anstecken.
+          - text: Tarik hat IgE, darum hat er trotz fehlender Beschwerden zugleich schon Heuschnupfen.
+            correct: false
+            info: Heuschnupfen heißt Beschwerden. Ohne Beschwerden ist er nur sensibilisiert.
+        explanation: Sensibilisiert heißt, dass die Abwehr vorbereitet ist. Zur Allergie gehört, dass beim Zweitkontakt Beschwerden entstehen.
+  - type: section
+    id: ausblick
+    title: Die Stadt ist komplett
+    blocks:
+      - type: text
+        text: |
+          Du hast die ganze Stadt gesehen: Mauern und Tore, die Straßenreinigung, die Spezialeinheit mit den
+          Fahndungsfotos, die Impfung und die Allergie. Die Klasse 9b ist längst wieder gesund.

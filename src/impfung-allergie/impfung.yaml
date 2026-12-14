@@ -1,0 +1,245 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Impfung
+description: "Aktive und passive Immunisierung unterscheiden und begründen, warum Schutzimpfungen sinnvoll sind."
+competencies: [impfung]
+scope: |
+  Bei der aktiven Impfung bekommt der Körper einen Impfstoff mit Antigenen, ohne die Krankheit zu bekommen: abgeschwächte Erreger (Lebendimpfstoff), abgetötete Erreger oder Bruchstücke (Totimpfstoff) oder den Bauplan für ein Antigen (mRNA). Der Körper bildet selbst Antikörper und Gedächtniszellen. Der Schutz entsteht nach Tagen bis Wochen und hält lange, manche Impfungen brauchen eine Auffrischung. Bei der passiven Impfung werden fertige Antikörper gespritzt. Sie schützen sofort, aber nur Wochen bis Monate, weil der Körper keine Gedächtniszellen bildet. Wenn viele Menschen geimpft sind (bei Masern etwa 95 %), entsteht Gemeinschaftsschutz. Impfreaktionen wie Rötung oder leichtes Fieber zeigen, dass die Abwehr arbeitet.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Karim hat sich am Zaun tief in die Hand geschnitten. Die Ärztin fragt nach dem **Tetanus**-Schutz, aber Karim
+          weiß es nicht. Was kann sie tun, damit er sofort geschützt ist, und was, damit er auch später geschützt bleibt?
+          Nach dieser Seite kannst du aktive und passive **Impfung** unterscheiden und begründen, warum Schutzimpfungen
+          sinnvoll sind.
+  - type: section
+    id: einstieg
+    title: Infektion und Impfung im Vergleich
+    blocks:
+      - type: vue-component
+        component: InfektionsKurve
+        props:
+          alt: "Schema über der Zeit ohne Zahlen. Links eine Infektion: Erreger steigen und fallen, Antikörper steigen verzögert. Rechts eine Impfung: Der Impfstoff wird gegeben, Antikörper und Gedächtniszellen steigen ohne Erreger."
+          legend: Ebenen der Infektionskurve
+          layers:
+            - id: erreger
+              label: Erreger
+              description: "steigen nach der Ansteckung, erreichen einen Gipfel und fallen"
+            - id: antikoerper
+              label: Antikörper
+              description: "steigen verzögert nach den Erregern und bleiben erhöht"
+            - id: gedaechtnis
+              label: Gedächtniszellen
+              description: "bleiben nach der Infektion oder Impfung"
+            - id: impfung
+              label: Impfung
+              description: "Antikörper und Gedächtniszellen steigen ohne Krankheit"
+          shown: [erreger, antikoerper, impfung]
+          incubationLabel: Inkubationszeit
+          symptomsLabel: erste Beschwerden
+          timeLabel: Zeit
+          levelLabel: Menge oder Stärke
+          status: "Eingeschaltet: {layers}."
+          none: keine Ebene
+        nojs: |
+          Die Kurve zeigt links eine Infektion: Die Erreger steigen und fallen, die Antikörper steigen verzögert. Rechts zeigt sie eine
+          Impfung: Es gibt keine Erreger und keine Krankheit, trotzdem steigen Antikörper und Gedächtniszellen. Die Kurve ist ein
+          Schema ohne Zahlenwerte.
+      - type: text
+        text: |
+          Schalte die Ebenen ein und aus. Vergleiche: Was ist bei der Impfung anders als bei der Infektion, und was ist
+          gleich?
+  - type: section
+    id: erklaerung
+    title: Aktiv und passiv
+    blocks:
+      - type: section
+        id: aktiv
+        title: Aktive Impfung
+        blocks:
+          - type: text
+            text: |
+              Die Abwehr braucht nur das **Fahndungsfoto**, also das Antigen. Den ganzen Erreger braucht sie nicht. Darum
+              zeigt ein **Impfstoff** der Abwehr ein Antigen, ohne dass man die Krankheit bekommt. Der Körper bildet selbst
+              Antikörper und Gedächtniszellen, so wie bei einer echten Infektion. Das dauert Tage bis wenige Wochen, der
+              Schutz hält dafür lange. Manche Impfungen muss man auffrischen, damit das Gedächtnis nicht verblasst.
+          - type: labelled-figure
+            image: images/impfstoffarten.svg
+            alt: "Drei Bilder mit je einer Spritze. 1 Ein Lebendimpfstoff mit einem abgeschwächten Erreger mit Antigenen. 2 Ein Totimpfstoff mit Bruchstücken eines Erregers und losen Antigenen. 3 Ein mRNA-Impfstoff: ein Fetttröpfchen mit einem Fadenstück, das in einer Körperzelle zur Herstellung eines Antigens führt. In allen Bildern erkennt eine Abwehrzelle am Ende das Antigen."
+            caption: Drei Arten von Impfstoff. Am Ende sieht die Abwehr in jedem Fall ein Antigen.
+            legend: true
+            labels:
+              - { marker: "1", x: 17, y: 50, text: Lebendimpfstoff mit abgeschwächtem Erreger }
+              - { marker: "2", x: 50, y: 50, text: Totimpfstoff mit Bruchstücken }
+              - { marker: "3", x: 83, y: 50, text: mRNA-Impfstoff mit Bauplan für ein Antigen }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+          - type: text
+            text: |
+              Ein **Lebendimpfstoff** enthält abgeschwächte Erreger. Sie können sich noch vermehren, machen aber die
+              Krankheit nicht aus, zum Beispiel bei Masern. Ein **Totimpfstoff** enthält abgetötete Erreger, Bruchstücke
+              oder entschärfte Giftstoffe, zum Beispiel bei Tetanus. Ein **mRNA-Impfstoff** enthält nur den Bauplan für ein Antigen.
+              Körperzellen lesen ihn und stellen das Antigen her. Ein Impfstoff löst die Krankheit in der Regel nicht aus.
+      - type: section
+        id: passiv
+        title: Passive Impfung
+        blocks:
+          - type: text
+            text: |
+              Bei der **passiven Impfung** bekommt der Körper fertige Antikörper gespritzt, zum Beispiel gegen Tetanus oder
+              Tollwut, eine Virus-Krankheit nach Tierbiss. Das hilft sofort, weil die Antikörper schon da sind. Der Körper hat sie aber nicht selbst gebildet.
+              Er hat darum keine Gedächtniszellen, und die gespritzten Antikörper werden nach Wochen bis Monaten abgebaut.
+              Der Schutz hält also nur kurz.
+          - type: table
+            caption: Aktiv und passiv im Vergleich
+            header: [Merkmal, Aktive Impfung, Passive Impfung]
+            rowHeaders: true
+            rows:
+              - ["Gespritzt wird", "Impfstoff mit Antigen", "fertige Antikörper"]
+              - ["Schutz beginnt", "nach Tagen bis Wochen", "sofort"]
+              - ["Schutz dauert", "lange", "Wochen bis Monate"]
+              - ["Gedächtniszellen", "ja", "nein"]
+      - type: section
+        id: warum
+        title: Warum Impfen sinnvoll ist
+        blocks:
+          - type: text
+            text: |
+              Wer geimpft ist, schützt sich und andere. Sind viele Menschen geschützt, kann ein Erreger sich kaum ausbreiten.
+              Das heißt **Gemeinschaftsschutz**. Davon haben auch Babys und Menschen etwas, die nicht geimpft werden können.
+              Bei Masern braucht man dafür etwa 95 von 100 geschützten Menschen, ein Richtwert. Dann endet fast jede Ansteckungskette bei einem Geschützten. Eine Impfung kann Rötung an der Einstichstelle
+              oder leichtes Fieber machen. Das ist keine Krankheit, sondern ein Zeichen, dass die Abwehr arbeitet.
+          - type: text
+            text: |
+              Der starke Rückgang der Masernfälle 2020 bis 2022 hängt laut RKI auch mit den Corona-Maßnahmen zusammen. Wichtig
+              fürs Urteilen: Ein **Fakt** lässt sich mit einer Quelle prüfen. Eine **Wertung** sagt, was jemand für richtig oder
+              wichtig hält.
+          - type: table
+            caption: "Gemeldete Masernfälle in Deutschland (RKI, Epidemiologisches Bulletin 15/2024 und RKI-Bericht Stand 1. März 2025)"
+            header: [Jahr, Fälle]
+            rowHeaders: true
+            rows:
+              - ["2019", "516"]
+              - ["2020", "76"]
+              - ["2021", "8"]
+              - ["2022", "15"]
+              - ["2023", "79"]
+              - ["2024", "645"]
+      - type: definition
+        term: Impfstoff
+        explanation: Ein Mittel, das der Abwehr ein Antigen zeigt, ohne dass man die Krankheit bekommt.
+      - type: definition
+        term: Gemeinschaftsschutz
+        explanation: Schutz, der entsteht, wenn viele Menschen geimpft sind. Er hilft auch denen, die nicht geimpft werden können.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Aktive Impfung baut ein Gedächtnis auf und schützt lange. Passive Impfung schützt sofort, aber nur kurz.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: tollwut-halbjahr
+        text: Ein Kind wird von einem Tier gebissen, das Tollwut haben könnte. Es bekommt nur fertige Antikörper gespritzt. Ist es sechs Monate später noch geschützt, und wie wäre es nach einer aktiven Impfung?
+        options:
+          - text: Nein, die Antikörper sind abgebaut. Aktive Impfung bildet dagegen Gedächtniszellen.
+            correct: true
+            info: Richtig. Passiver Schutz hält nur Wochen bis Monate, aktiver baut ein Gedächtnis auf.
+          - text: Ja, denn gespritzte Antikörper bleiben ein Leben lang im Blut und schützen weiter.
+            correct: false
+            info: Fertige Antikörper werden nach Wochen bis Monaten abgebaut.
+          - text: Ja, denn der Körper bildet nach den fertigen Antikörpern selbst Gedächtniszellen dazu.
+            correct: false
+            info: Ohne Impfstoff sieht die Abwehr kein Antigen und bildet kein Gedächtnis.
+        explanation: Passiv schützt sofort und kurz, aktiv baut ein Gedächtnis auf und schützt lange.
+      - type: single-choice
+        id: masern-daten
+        text: Schau auf die Tabelle der Masernfälle. In den Jahren 2020 bis 2022 gab es sehr wenige Fälle. Was darf man daraus schließen?
+        material:
+          - type: table
+            caption: "Gemeldete Masernfälle in Deutschland (2024: Stand 1. März 2025)"
+            header: [Jahr, Fälle]
+            rowHeaders: true
+            rows:
+              - ["2019", "516"]
+              - ["2020", "76"]
+              - ["2021", "8"]
+              - ["2022", "15"]
+              - ["2023", "79"]
+              - ["2024", "645"]
+        options:
+          - text: Die Impfung hat die Masern in diesen Jahren besiegt, sonst wären sie 2024 nicht wieder so stark gestiegen.
+            correct: false
+            info: Der Anstieg 2024 passt nicht zu "besiegt". Die Zahlen allein zeigen nicht, was die Ursache war.
+          - text: Die Impfung wirkt nicht, weil die Zahlen 2024 wieder gestiegen sind.
+            correct: false
+            info: Aus der Tabelle allein lässt sich auch das nicht schließen. Die Impfquote steht nicht darin.
+          - text: Die niedrigen Zahlen können auch von den Corona-Maßnahmen kommen. Eine Ursache beweist die Tabelle nicht.
+            correct: true
+            info: Richtig. Das RKI nennt die Corona-Maßnahmen als einen Grund für den Rückgang. Für eine Ursache bräuchte man weitere Daten, etwa den Impfstatus der Erkrankten.
+        explanation: Zahlen zeigen einen Verlauf, aber nicht die Ursache. Man braucht weitere Angaben.
+      - type: multiple-choice
+        id: impfstoff-aussagen
+        text: Welche Aussagen über Impfstoffe stimmen?
+        options:
+          - text: Ein Totimpfstoff kann die Krankheit nicht auslösen, er enthält nur Teile, abgetötete Erreger oder entschärfte Giftstoffe.
+            correct: true
+            info: Richtig. Er kann sich nicht vermehren.
+          - text: Eine Impfung ist die Krankheit in klein, darum bekommt man davon Beschwerden wie bei der Krankheit.
+            correct: false
+            info: Impfstoffe lösen die Krankheit in der Regel nicht aus. Rötung oder leichtes Fieber sind Zeichen der Abwehr.
+          - text: Ein mRNA-Impfstoff enthält einen Bauplan für ein Antigen, aber keinen vermehrungsfähigen Erreger.
+            correct: true
+            info: Richtig. Körperzellen stellen nach dem Bauplan das Antigen her.
+          - text: Bei einer Impfung muss der Körper die Krankheit erst durchmachen, damit er sich etwas merkt.
+            correct: false
+            info: Das Gedächtnis entsteht schon, wenn die Abwehr das Antigen sieht.
+        explanation: Alle Impfstoffe zeigen der Abwehr ein Antigen, ohne in der Regel die Krankheit auszulösen.
+      - type: multiple-choice
+        id: fakt-wertung
+        text: Welche Aussagen sind Fakten, die man mit einer Quelle prüfen kann?
+        options:
+          - text: 2024 wurden mehr Masernfälle gemeldet als 2021.
+            correct: true
+            info: Richtig. Das lässt sich mit den Meldezahlen des RKI prüfen.
+          - text: Impfreaktionen sind harmlos.
+            correct: false
+            info: Das ist ungenau. Meist sind sie mild, aber "harmlos" ist eine Einschätzung und kein prüfbarer Fakt.
+          - text: Eine Impfung kann Rötung an der Einstichstelle machen.
+            correct: true
+            info: Richtig. Das ist eine beschriebene Impfreaktion.
+          - text: Jede Familie sollte selbst entscheiden, ob sie impft.
+            correct: false
+            info: Das ist eine Wertung. Sie sagt, was jemand für richtig hält.
+        explanation: Ein Fakt lässt sich mit Quellen und Zahlen prüfen. Eine Wertung sagt, was jemand für richtig oder wichtig hält.
+      - type: open-task
+        id: impfurteil
+        task: "In der Gemeinde Neustadt (erfunden) sinkt die Masern-Impfquote von 95 auf 85 von 100. Der Gemeinderat fragt: Soll die Gemeinde mehr für Impfangebote an Schulen werben? Schreibe dein Urteil in zwei bis vier Sätzen. Nenne einen Fakt aus dieser Seite und sage, welche Wertung du dazu hast."
+        points:
+          - {
+              text: "Ein Fakt wird genannt, zum Beispiel: Für Gemeinschaftsschutz sind bei Masern etwa 95 von 100 Geschützte nötig.",
+              source: /impfung-allergie/impfung/#erklaerung,
+            }
+          - {
+              text: "Das Urteil wird begründet (weil …, darum …), und die Wertung ist als Wertung erkennbar.",
+              kind: form,
+            }
+        solution: |
+          Beispiel: Bei Masern sind etwa 95 von 100 geschützte Menschen nötig, damit sich der Erreger kaum ausbreitet. Bei 85
+          von 100 liegt die Gemeinde darunter. Weil dann auch Babys, die nicht geimpft werden können, weniger geschützt sind,
+          finde ich mehr Werbung für Impfangebote richtig. Das ist meine Wertung. Eine andere Wertung kann sein, dass jede
+          Familie frei entscheiden soll. Gut ist jede Antwort, die Fakt und Wertung trennt und begründet.
+  - type: section
+    id: ausblick
+    title: Wenn die Abwehr zu viel sieht
+    blocks:
+      - type: text
+        text: |
+          Bei der Impfung zeigt man der Spezialeinheit ein Fahndungsfoto. Manchmal fahndet sie aber nach etwas
+          Harmlosem, etwa nach Pollen. Das ist eine Allergie, die du auf der nächsten Seite kennenlernst.

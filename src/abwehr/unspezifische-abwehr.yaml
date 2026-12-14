@@ -1,0 +1,221 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Unspezifische Immunabwehr
+description: "Beschreiben, wie Haut, Schleimhäute, Magensäure und Fresszellen Erreger unspezifisch abwehren."
+competencies: [unspezifische-abwehr]
+scope: |
+  Die unspezifische Abwehr wirkt gegen alle Erreger gleich und sofort. Die Haut ist eine Mauer: Ihre äußerste Schicht, die Hornschicht, besteht aus abgestorbenen, eng liegenden Zellen. Schleimhäute sind die Tore (Nase, Mund, Augen, Atemwege): Schleim fängt Erreger, Flimmerhärchen schlagen ihn zum Rachen, Tränenflüssigkeit enthält Lysozym, Magensäure tötet viele Erreger ab. Fresszellen sind die Straßenreinigung: Sie umfließen Erreger, schließen sie in ein Bläschen ein und zerlegen sie mit Verdauungsbläschen. Bei einer Entzündung weiten sich Blutgefäße, es wird rot, warm und schwillt an. Fieber ist Teil der Abwehr.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Lena hustet seit Montag, aber manche Kinder in ihrer Nähe bleiben gesund. Erreger sind überall, und trotzdem wirst du
+          nicht ständig krank. Dein Körper ist wie eine Stadt mit **Mauern und Toren** und einer **Straßenreinigung**. Nach
+          dieser Seite kannst du beschreiben, wie Haut, Schleimhäute, Magensäure und Fresszellen Erreger abwehren, und
+          warum Fieber dazugehört.
+  - type: section
+    id: einstieg
+    title: Erst die Mauer ansehen
+    blocks:
+      - type: labelled-figure
+        image: images/haut-schnitt.webp
+        alt: "Dreidimensionaler Schnitt durch die Haut. 1 Oberhaut, die helle äußere Schicht oben. Darunter liegen die Lederhaut mit Blutgefäßen, Schweißdrüsen und ein Haar."
+        caption: Ein Stück Haut im Schnitt. Oben liegt die Oberhaut.
+        legend: true
+        labels:
+          - { marker: "1", x: 40, y: 17, text: Oberhaut mit Hornschicht }
+        source: "Servier Medical Art, https://smart.servier.com/smart_image/skin/"
+        author: Servier
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Erreger landen ständig auf deiner Haut, und trotzdem kommen sie dort selten hinein. Wie kann so dünne Haut so
+          dicht sein? Das klärt der nächste Abschnitt.
+  - type: section
+    id: erklaerung
+    title: Mauern, Tore, Straßenreinigung
+    blocks:
+      - type: section
+        id: mauer
+        title: "Die Mauer: Haut"
+        blocks:
+          - type: text
+            text: |
+              Die äußerste Schicht der Oberhaut ist die **Hornschicht**. Sie besteht aus abgestorbenen Zellen, die eng
+              aneinanderliegen, ohne Lücken. Darum können Erreger nicht zwischen den Zellen hindurch, und die Zellen leben nicht mehr, sie bieten Erregern darum kaum etwas zum Wachsen. Außerdem schilfern die obersten Zellen laufend ab und
+              nehmen Erreger mit.
+      - type: section
+        id: tor
+        title: "Die Tore: Schleimhäute"
+        blocks:
+          - type: text
+            text: |
+              Durch Nase, Mund und Augen musst du Luft, Essen und Licht hereinlassen. Dort ist die Haut dünn und feucht:
+              eine **Schleimhaut**. Das ist ein Tor, und darum hat es Wächter. In der Nase und den Atemwegen bildet die
+              Schleimhaut zähen **Schleim**, der Erreger festklebt. Die Zellen tragen außerdem **Flimmerhärchen**, die
+              schlagen den Schleim samt Erregern in Richtung Rachen. Von dort kommt er mit dem Husten heraus oder wird
+              verschluckt. Die Tränenflüssigkeit enthält ein Enzym, das die Zellwand von Bakterien angreift. Der Magensaft
+              enthält **Magensäure**, eine starke Säure. Viele Erreger, die mit dem Essen kommen, überleben sie nicht, aber nicht alle.
+          - type: figure
+            image: images/flimmerepithel.webp
+            alt: "Schema einer Schleimhaut der Atemwege: längliche rosa Zellen mit dunklen Zellkernen, oben tragen sie feine Härchen."
+            caption: Zellen der Atemwege mit Flimmerhärchen (oben).
+            source: "Servier Medical Art, https://smart.servier.com/smart_image/pseudostratified-columnar-epithelium/"
+            author: Servier
+            licence: CC-BY-4.0
+      - type: section
+        id: reinigung
+        title: "Die Straßenreinigung: Fresszellen"
+        blocks:
+          - type: text
+            text: |
+              Kommt ein Erreger doch durch, treffen ihn **Fresszellen**. Eine Fresszelle hat keine feste Wand wie ein
+              Bakterium, sondern eine biegsame Hülle. Darum kann sie ihre Form ändern und einen Erreger **umfließen**. Der
+              Erreger liegt dann in einem Bläschen im Inneren der Zelle. Kleine Verdauungsbläschen mit Enzymen verschmelzen
+              mit ihm und zerlegen ihn. Diesen Vorgang nennt man **Phagozytose**. Eiter besteht zum Teil aus den Resten
+              solcher Fresszellen.
+          - type: labelled-figure
+            image: images/phagozytose.svg
+            alt: "Vier Schritte der Phagozytose. 1 Ein Bakterium liegt an einer Fresszelle. 2 Die Fresszelle umfließt es mit Fortsätzen. 3 Das Bakterium liegt in einem Bläschen in der Zelle. 4 Verdauungsbläschen verschmelzen mit dem Bläschen und zerlegen das Bakterium."
+            caption: Eine Fresszelle nimmt ein Bakterium auf.
+            legend: true
+            labels:
+              - { marker: "1", x: 25, y: 25, text: Das Bakterium liegt an der Fresszelle }
+              - { marker: "2", x: 75, y: 25, text: Die Fresszelle umfließt es }
+              - { marker: "3", x: 25, y: 75, text: Es liegt in einem Bläschen }
+              - { marker: "4", x: 75, y: 75, text: Verdauungsbläschen zerlegen es }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+      - type: section
+        id: entzuendung
+        title: Entzündung und Fieber
+        blocks:
+          - type: text
+            text: |
+              Wo Erreger eindringen, melden Botenstoffe die Gefahr. Sie weiten die Blutgefäße, und es strömt mehr Blut
+              mit Fresszellen an die Stelle. Darum wird sie **rot** und **warm**, und die austretende Flüssigkeit lässt sie
+              **anschwellen**. Das ist eine **Entzündung**: ein Zeichen, dass die Abwehr arbeitet. Auch das **Fieber** gehört
+              zur Abwehr. Der Körper stellt seine Temperatur höher ein, ab 38 °C spricht man von Fieber. Bei erhöhter Temperatur
+              sind viele Abwehrzellen aktiver, und viele Erreger vermehren sich schlechter.
+          - type: vue-component
+            component: InfektionsKurve
+            props:
+              alt: "Schema über der Zeit ohne Zahlen. Die Erreger steigen nach der Ansteckung, erreichen einen Gipfel und fallen. Das Fieber steigt, wenn die Beschwerden beginnen, und fällt wieder."
+              legend: Ebenen der Infektionskurve
+              layers:
+                - id: erreger
+                  label: Erreger
+                  description: "steigen nach der Ansteckung, erreichen einen Gipfel und fallen"
+                - id: fieber
+                  label: Fieber
+                  description: "steigt, wenn die Abwehr arbeitet, und fällt, wenn die Erreger weniger werden"
+              shown: [erreger, fieber]
+              incubationLabel: Inkubationszeit
+              symptomsLabel: erste Beschwerden
+              timeLabel: Zeit
+              levelLabel: Menge oder Stärke
+              status: "Eingeschaltet: {layers}."
+              none: keine Ebene
+            nojs: |
+              Die Kurve zeigt über der Zeit, wie eine Infektion verläuft. Die Erreger steigen nach der Ansteckung, erreichen
+              einen Gipfel und fallen wieder, weil die Abwehr sie bekämpft. Das Fieber steigt mit den Beschwerden und fällt
+              wieder, wenn die Erreger weniger werden. Die Kurve ist ein Schema ohne Zahlenwerte.
+      - type: definition
+        term: Schleimhaut
+        explanation: Dünne, feuchte Haut, die Nase, Mund, Augen und Atemwege auskleidet. Sie fängt Erreger mit Schleim.
+      - type: definition
+        term: Fresszelle
+        explanation: Eine Abwehrzelle, die Erreger umfließt, aufnimmt und zerlegt.
+      - type: definition
+        term: Phagozytose
+        explanation: Die Aufnahme und das Zerlegen eines Erregers durch eine Fresszelle.
+      - type: definition
+        term: Entzündung
+        explanation: "Eine Reaktion des Körpers auf Erreger: Die Stelle wird rot, warm und schwillt an."
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die unspezifische Abwehr wirkt gegen alle Erreger gleich und sofort. Haut und Schleimhäute halten Erreger ab, Fresszellen räumen sie weg, Fieber ist Teil der Abwehr.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: flimmer-gelaehmt
+        text: Bei einem Kind stehen die Flimmerhärchen in den Atemwegen still. Was erwartest du bei diesem Kind?
+        options:
+          - text: Erreger bleiben länger in den Atemwegen, weil der Schleim nicht mehr befördert wird.
+            correct: true
+            info: Richtig. Ohne schlagende Härchen kommt der Schleim mit den Erregern nicht mehr voran, und eine Infektion wird wahrscheinlicher.
+          - text: Der Schleim fließt ohne Härchen schneller ab, weil nichts mehr ihn bremst und die Erreger rasch weggespült werden.
+            correct: false
+            info: Die Härchen sind es, die den Schleim bewegen. Ohne sie bleibt er liegen.
+          - text: Husten ersetzt die Härchen ganz, darum ändert sich für das Kind im Ergebnis nichts.
+            correct: false
+            info: Husten kann helfen, ersetzt aber den ständigen Abtransport durch die Härchen nicht.
+        explanation: Der Bau bestimmt die Aufgabe. Flimmerhärchen schlagen den Schleim mit den Erregern weg. Fällt das aus, bleiben die Erreger länger.
+      # ordering+
+      - type: ordering
+        id: phagozytose-reihenfolge
+        text: Bringe die Schritte der Phagozytose in die richtige Reihenfolge.
+        items:
+          - Die Fresszelle umfließt das Bakterium.
+          - Das Bakterium liegt in einem Bläschen in der Zelle.
+          - Verdauungsbläschen verschmelzen mit dem Bläschen.
+          - Das Bakterium wird zerlegt.
+        explanation: Die Zelle umschließt zuerst den Erreger, dann zerlegen die Verdauungsbläschen ihn.
+      - type: single-choice
+        id: zellwand-fresszelle
+        text: Forscher bauen eine Zelle, die wie ein Bakterium eine starre Zellwand hat und sonst wie eine Fresszelle arbeitet. Kann diese Zelle Bakterien aufnehmen?
+        options:
+          - text: Ja, denn die Zellwand schützt sie vor den Bakterien beim Aufnehmen.
+            correct: false
+            info: Die Zellwand hilft nicht beim Aufnehmen. Sie macht die Zelle starr.
+          - text: Ja, denn ein Erreger kann durch die Zellwand hindurch hineingeschoben werden.
+            correct: false
+            info: Eine feste Wand lässt keinen Erreger hindurch. Das gilt auch für diese Zelle.
+          - text: Nein, denn sie kann ihre Form nicht ändern und darum nichts umfließen.
+            correct: true
+            info: Richtig. Eine Fresszelle muss sich verformen, um einen Erreger zu umfließen. Eine starre Wand verhindert das.
+        explanation: Der Bau bestimmt die Aufgabe. Nur eine biegsame Hülle kann einen Erreger umfließen.
+      - type: single-choice
+        id: fieber-deuten
+        text: Lena hat 38,6 °C Fieber. Wie lässt sich das deuten?
+        options:
+          - text: Die Abwehr hat versagt und schafft es nicht mehr, die Erreger zu bekämpfen.
+            correct: false
+            info: Es ist umgekehrt. Fieber zeigt, dass die Abwehr arbeitet.
+          - text: Der Körper hat die Temperatur selbst erhöht, damit die Abwehr besser arbeitet.
+            correct: true
+            info: Richtig. Bei höherer Temperatur arbeiten Abwehrzellen besser, und viele Erreger vermehren sich schlechter.
+          - text: Die Erreger erzeugen selbst die Hitze, darum ist das Fieber die Krankheit selbst.
+            correct: false
+            info: Erreger heizen den Körper nicht auf. Der Körper stellt seine Temperatur selbst höher ein.
+        explanation: Fieber ist Teil der Abwehr und keine eigene Krankheit.
+      - type: single-choice
+        id: entzuendung-deuten
+        text: Tarik hat sich einen Dorn in den Finger gestochen. Am nächsten Tag ist die Stelle rot, warm und etwas dick. Was ist dort geschehen?
+        options:
+          - text: Erreger haben sich dort stark vermehrt, und ihre Wärme heizt die Stelle auf.
+            correct: false
+            info: Die Wärme kommt vom Blut, das die Abwehrzellen bringt, nicht von den Erregern.
+          - text: Das Blut staut sich, weil die Gefäße durch den Dorn verstopft sind.
+            correct: false
+            info: Die Gefäße sind nicht verstopft. Sie sind geweitet, damit mehr Blut mit Abwehrzellen kommt.
+          - text: Die Gefäße haben sich geweitet, und mehr Blut mit Abwehrzellen strömt hin.
+            correct: true
+            info: Richtig. Mehr Blut macht die Stelle rot und warm, die austretende Flüssigkeit lässt sie anschwellen.
+        explanation: Eine Entzündung zeigt, dass die Abwehr an der Stelle arbeitet.
+  - type: section
+    id: ausblick
+    title: Und wenn der Erreger bekannt ist?
+    blocks:
+      - type: text
+        text: |
+          Die Fresszellen sind die Straßenreinigung der Stadt. Sie räumen alles Fremde weg und fragen nicht, wer es ist.
+          Für bestimmte Erreger gibt es noch eine Spezialeinheit mit Fahndungsfotos. Die lernst du auf der nächsten
+          Seite kennen.

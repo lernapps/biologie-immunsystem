@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Impfung und Allergie
+summary: Wie eine Impfung der Abwehr ein Fahndungsfoto zeigt und wie eine Allergie entsteht, wenn die Abwehr Harmloses jagt.
+pages: [impfung, allergie]
+selfAssessment:
+  pages:
+    - exercises:
+        - /impfung-allergie/impfung/#tollwut-halbjahr
+        - /impfung-allergie/impfung/#masern-daten
+        - /impfung-allergie/impfung/#impfstoff-aussagen
+    - exercises:
+        - /impfung-allergie/allergie/#antihistaminikum
+        - /impfung-allergie/allergie/#sensibilisiert
+        - /impfung-allergie/allergie/#antibiotikum-heuschnupfen

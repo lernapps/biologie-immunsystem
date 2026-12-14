@@ -1,0 +1,218 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Antibiotika und Resistenzen
+description: "Erklären, wie Antibiotika Bakterien treffen, warum sie bei Viren nichts bewirken und wie Resistenzen entstehen."
+competencies: [antibiotika]
+scope: |
+  Antibiotika wirken gegen Bakterien. Penicillin stört den Aufbau der Zellwand, andere Antibiotika stören die Eiweißherstellung der Bakterien. Menschliche Zellen haben keine Zellwand und werden nicht getroffen. Viren sind keine Zellen, haben keine Zellwand und keinen eigenen Stoffwechsel, darum wirken Antibiotika nicht bei Erkältung und Grippe. Antibiotika töten auch nützliche Darmbakterien. Resistenz entsteht, weil unter vielen Bakterien zufällig eines unempfindlich ist. Das Antibiotikum tötet die empfindlichen, das resistente überlebt und vermehrt sich. Nicht der Körper wird resistent, sondern die Bakterien. Mutation und Auslese gelten hier nur am Beispiel der Bakterien.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Einige Wochen nach der Erkältungswelle hat Tarik eine bakterielle Mandelentzündung. Seine Ärztin verschreibt ihm ein **Antibiotikum**. Lenas Erkältung
+          dagegen behandelt sie nicht damit. Warum hilft das Mittel bei Tarik, aber nicht bei Lena? Nach dieser Seite
+          kannst du erklären, wie Antibiotika wirken, wo ihre Grenze liegt und wie **Resistenzen** entstehen.
+  - type: section
+    id: einstieg
+    title: Erst die Größen vergleichen
+    blocks:
+      - type: figure
+        image: images/kokken-rem.jpg
+        alt: "Schwarzweißes Elektronenmikroskop-Bild: viele runde Bakterien in einem Haufen, unten ein Balken von 5 Mikrometern."
+        caption: Kugelförmige Bakterien (Kokken, so heißen runde Bakterien) im Elektronenmikroskop. Der Balken ist 5 µm lang.
+        source: "CDC Public Health Image Library, PHIL 7820, https://phil.cdc.gov/Details.aspx?pid=7820"
+        author: "CDC / Janice Haney Carr, Jeff Hageman"
+        licence: LicenseRef-PD
+      - type: figure
+        image: images/grippeviren-tem.jpg
+        alt: "Elektronenmikroskop-Bild: mehrere runde Grippeviren, deren Oberfläche mit kleinen Spitzen besetzt ist."
+        caption: Grippeviren im Elektronenmikroskop (eingefärbt). Ein Grippevirus ist etwa 100 nm groß und damit viel kleiner als ein Bakterium. 1 µm sind 1 000 nm.
+        source: "CDC Public Health Image Library, PHIL 10072, https://phil.cdc.gov/Details.aspx?pid=10072"
+        author: "CDC / Dr. F. A. Murphy"
+        licence: LicenseRef-PD
+      - type: text
+        text: |
+          Bakterien messen einige µm, Viren nur etwa 100 nm. Sie sind sehr verschieden gebaut. Wie das für ein Antibiotikum
+          zählt, siehst du jetzt.
+  - type: section
+    id: erklaerung
+    title: Wo ein Antibiotikum ansetzt
+    blocks:
+      - type: labelled-figure
+        image: images/bakterium-schnitt.webp
+        alt: "Schnitt durch ein stäbchenförmiges Bakterium. 1 Zellwand, die helle gelbgrüne Hülle außen um die Zelle. 2 Erbgut, das grüne Knäuel in der Mitte."
+        caption: Ein Bakterium im Schnitt.
+        legend: true
+        labels:
+          - { marker: "1", x: 85, y: 41, text: Zellwand }
+          - { marker: "2", x: 52, y: 44, text: Erbgut }
+        source: "Servier Medical Art, https://smart.servier.com/smart_image/smart-bacterium-cell/"
+        author: Servier
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Ein Bakterium ist eine Zelle mit eigenem Stoffwechsel. Im Inneren liegt das **Erbgut**, der Bauplan der Zelle. Außen liegt eine feste **Zellwand**. Sie gibt der Zelle ihre
+          Form und hält sie zusammen, weil im Inneren viel Flüssigkeit nach außen drückt. Wächst das Bakterium und teilt
+          sich, baut es die Wand immer neu auf.
+      - type: text
+        text: |
+          Genau hier setzt zum Beispiel **Penicillin** an: Es stört den Aufbau der Zellwand. Wachsende Bakterien bekommen
+          eine lückenhafte Wand und gehen zugrunde. Andere Antibiotika stören die Eiweißherstellung der Bakterien. Das
+          Prinzip ist gleich: Das Mittel greift Teile an, die Bakterien haben, deine Körperzellen aber nicht. Menschliche
+          Zellen haben keine Zellwand, darum bleiben sie ungestört.
+      - type: text
+        text: |
+          Ein Virus ist keine Zelle. Es hat keine Zellwand und keinen eigenen Stoffwechsel, es nutzt Körperzellen. Ein
+          Antibiotikum findet an ihm nichts, woran es ansetzen kann. Darum wirkt es nicht bei Erkältung und Grippe. Ein
+          Antibiotikum trifft auch nützliche Bakterien im Darm, darum kann es Durchfall machen.
+      - type: definition
+        term: Antibiotikum
+        explanation: Ein Medikament, das Bakterien tötet oder ihre Vermehrung hemmt. Gegen Viren wirkt es nicht.
+      - type: definition
+        term: Zellwand
+        explanation: Die feste Hülle außen um Bakterien. Sie gibt der Zelle Form und Halt.
+  - type: section
+    id: resistenz
+    title: Wie Resistenzen entstehen
+    blocks:
+      - type: text
+        text: |
+          Bei jeder Teilung kann sich das Erbgut zufällig verändern. Selten macht eine Veränderung ein Bakterium
+          gegen ein Antibiotikum unempfindlich: Es ist **resistent**. Auch das ist Zufall. Ohne Antibiotikum hat es keinen Vorteil. Mit
+          Antibiotikum sterben die empfindlichen Bakterien, das resistente überlebt und teilt sich weiter. Nicht dein
+          Körper wird resistent, sondern die Bakterien.
+      - type: text
+        text: |
+          In der Schale unten siehst du das vereinfacht: 40 Bakterien, eines davon von Anfang an resistent (die Raute).
+          Jeden Tag teilen sich alle. Solange das Antibiotikum genommen wird, sterben 90 von 100 empfindlichen Bakterien am
+          Tag, die resistenten nicht. Stelle die Tage der Einnahme ein, starte und gehe Tag für Tag weiter. Vergleiche
+          eine kurze mit einer langen Einnahme. Die Zahlen sind ein Modell, keine Messung: In Wirklichkeit ist ein resistentes Bakterium viel seltener als eines von 40. Im Modell fehlt die Abwehr des Körpers. Bei kurzer Einnahme erholen sich die empfindlichen Bakterien wieder, und die Krankheit kommt zurück. Darum nimmt man ein Antibiotikum immer so lange, wie die Ärztin es verordnet.
+      - type: vue-component
+        component: Resistenzspiel
+        props:
+          alt: "Petrischale mit 40 Bakterien: runde empfindliche und eine Raute mit dickem Rand, die resistent ist."
+          daysLabel: Tage der Einnahme
+          daysValueText: "{days} Tage"
+          startLabel: Behandlung starten
+          stepLabel: Einen Tag weiter
+          playLabel: Alles abspielen
+          pauseLabel: Pause
+          resetLabel: Zurücksetzen
+          dayText: "Tag {day}"
+          countsText: "Empfindlich: {sensitive}, resistent: {resistant}"
+          shareText: "Anteil resistent: {share} %"
+          sentenceText: "An Tag {day} gibt es {sensitive} empfindliche und {resistant} resistente Bakterien."
+          startSentenceText: "Vor der Behandlung: {sensitive} empfindliche und {resistant} resistentes Bakterium."
+          takingText: Antibiotikum wird genommen
+          endedText: Einnahme beendet
+          scaleText: "Ein Kreis steht für etwa {n} Bakterien."
+          sensitiveLabel: Empfindlich
+          resistantLabel: Resistent
+          tableCaption: Zahlen pro Tag
+          dayHeader: Tag
+          shareHeader: Anteil resistent (%)
+          seed: 3
+          initialDays: 2
+        nojs: |
+          Eine Schale mit 40 Bakterien, eines davon von Anfang an resistent. Jeden Tag verdoppeln sich alle Bakterien.
+          Solange das Antibiotikum genommen wird, sterben 90 von 100 empfindlichen Bakterien pro Tag, die resistenten nicht.
+          Danach teilen sich alle ohne Verlust. Bei 2 Tagen Einnahme gibt es an Tag 2 noch 2 empfindliche und 4 resistente
+          Bakterien, an Tag 10 sind es 512 empfindliche und 1024 resistente. Bei 7 Tagen Einnahme gibt es ab Tag 3 keine
+          empfindlichen Bakterien mehr, an Tag 10 sind es 1024 resistente.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Antibiotika wirken nur gegen Bakterien, weil sie an der Zellwand oder der Eiweißherstellung ansetzen. Resistent werden die Bakterien, nicht der Körper.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: zellwand-mittel
+        text: Ein neues Mittel verhindert, dass Zellen eine Zellwand bauen. Du gibst es getrennt zu Bakterien, zu menschlichen Zellen und zu Grippeviren. Was geschieht jeweils?
+        pairs:
+          - left: Bakterien
+            right: werden geschädigt
+          - left: Menschliche Zellen
+            right: bleiben ungestört, sie haben keine Zellwand
+          - left: Grippeviren
+            right: bleiben ungestört, sie sind keine Zellen
+        explanation: Das Mittel greift nur an, was vorhanden ist. Die Zellwand haben nur Bakterien.
+      - type: single-choice
+        id: tabelle-deuten
+        text: Zwei Schalen mit je 40 Bakterien werden unterschiedlich lange behandelt. Die Tabelle zeigt Tag 10. Welche Aussage passt zu den Zahlen?
+        material:
+          - type: table
+            caption: Bakterien an Tag 10 nach Dauer der Einnahme
+            header: [Einnahme, Empfindliche, Resistente]
+            rowHeaders: true
+            rows:
+              - ["2 Tage", "512", "1024"]
+              - ["7 Tage", "0", "1024"]
+        options:
+          - text: Die lange Einnahme hat mehr resistente Bakterien erzeugt als die kurze Einnahme.
+            correct: false
+            info: In beiden Schalen sind es 1024 resistente Bakterien. Sie waren schon vorher da.
+          - text: Die kurze Einnahme hat die Bakterien erst resistent gemacht.
+            correct: false
+            info: Das eine resistente Bakterium gab es von Anfang an, in beiden Schalen.
+          - text: Nach 2 Tagen Einnahme sind alle Bakterien tot.
+            correct: false
+            info: An Tag 10 gibt es 512 empfindliche Bakterien, sie haben sich vermehrt.
+          - text: Bei nur 2 Tagen erholen sich auch die empfindlichen Bakterien wieder.
+            correct: true
+            info: Richtig. In der Schale mit 2 Tagen überleben 2 empfindliche Bakterien und vermehren sich wieder.
+        explanation: Die kurze Einnahme lässt empfindliche Bakterien überleben. Die resistenten bleiben in beiden Fällen.
+      - type: single-choice
+        id: schleim-farbe
+        text: "Karims Opa sagt über Lenas Husten: „Der Schleim ist grün, also sind es Bakterien, also braucht sie ein Antibiotikum.“ Was ist dazu richtig?"
+        options:
+          - text: Die Farbe sagt nicht sicher, ob Bakterien oder Viren die Ursache sind.
+            correct: true
+            info: Richtig. Grüner Schleim kommt auch bei Virusinfekten vor. Ein Antibiotikum hilft nur bei Bakterien.
+          - text: Grüner Schleim zeigt Bakterien an, darum ist ein Antibiotikum die richtige Behandlung.
+            correct: false
+            info: Die Farbe sagt nichts Sicheres über die Ursache. Viele Virusinfekte machen auch grünen Schleim.
+          - text: Grüner Schleim zeigt Viren an, darum hilft ein Antibiotikum auf keinen Fall.
+            correct: false
+            info: Auch das lässt sich an der Farbe nicht erkennen. Bakterien können ebenfalls die Ursache sein.
+        explanation: Ein Antibiotikum passt nur, wenn Bakterien die Ursache sind. Die Farbe des Schleims verrät das nicht sicher.
+      - type: single-choice
+        id: resistent-fehler
+        text: "Tarik sagt: „Meine Bakterien haben sich an das Antibiotikum gewöhnt. Darum wirkt es nicht mehr.“ Was ist an diesem Satz falsch?"
+        options:
+          - text: Bakterien gewöhnen sich nicht. Zufällig unempfindliche überleben und vermehren sich.
+            correct: true
+            info: Richtig. Die Bakterien verändern sich nicht gezielt. Es bleiben die übrig, die zufällig resistent waren.
+          - text: Das Antibiotikum hat die Bakterien verändert und sie dadurch gezielt resistent gemacht.
+            correct: false
+            info: Das Mittel verändert die Bakterien nicht. Es lässt nur die unempfindlichen übrig.
+          - text: Tarik selbst ist resistent geworden, nicht seine Bakterien.
+            correct: false
+            info: Der Körper wird nicht resistent. Resistent sind die Bakterien.
+        explanation: Resistenz ist eine Eigenschaft einzelner Bakterien, die zufällig entstanden ist. Das Antibiotikum sortiert nur aus.
+      - type: single-choice
+        id: krankenhaus-vorhersage
+        text: Ein Krankenhaus gibt sehr oft Antibiotika, auch bei Erkältungen. Was erwartest du nach einigen Jahren bei den Bakterien dort?
+        options:
+          - text: Die Bakterien sterben aus, weil Antibiotika bei jeder Gabe wirklich alle Bakterien töten.
+            correct: false
+            info: Das eine resistente Bakterium überlebt jede Gabe und teilt sich weiter.
+          - text: Die Bakterien stellen sich gezielt auf das Mittel ein, weil sie es spüren.
+            correct: false
+            info: Bakterien stellen sich nicht gezielt um. Zufällig unempfindliche überleben einfach.
+          - text: Es gibt mehr resistente Bakterien, weil mit jeder Gabe nur die empfindlichen sterben.
+            correct: true
+            info: Richtig. Jede Gabe sortiert die empfindlichen Bakterien aus, und die resistenten vermehren sich ungestört.
+        explanation: Häufige Antibiotika-Gaben lassen vor allem resistente Bakterien übrig. Darum gibt man sie nur, wenn sie wirklich nötig sind.
+  - type: section
+    id: ausblick
+    title: Und wie wehrt sich der Körper selbst?
+    blocks:
+      - type: text
+        text: |
+          Tarik braucht ein Antibiotikum, Lena nicht. Aber auch ohne Mittel werden die meisten Kinder wieder gesund. Dein
+          Körper wehrt sich selbst. Wie, siehst du im nächsten Kapitel.

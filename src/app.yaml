@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/mensch
+title: Infektion und Immunabwehr
+intro: |
+  Wie machen Bakterien und Viren krank? Wie wehrt sich dein Körper? Und was haben Impfung, Antibiotika und Allergie
+  damit zu tun? Die Klasse 9b (14 Jahre) mit ihrem Lehrer Herrn Okafor und den Kindern Lena, Tarik, Mia, Ida und Karim hat eine Erkältungswelle. Du verfolgst sie und baust dabei Seite für Seite eine
+  „Stadt mit Abwehr“ auf: mit Mauern und Toren, einer Straßenreinigung und einer Spezialeinheit mit Fahndungsfotos.
+  Eine Kurve zeigt dir, wie eine Infektion verläuft, und wächst auf jeder Seite. Für die Klassen 9 und 10.
+languages: [de]
+tasks:
+  start: first
+chapters: [krank-durch-erreger, abwehr, impfung-allergie]
+tutor:
+  rules: |
+    Sprich sachlich und ohne Wertung über Krankheiten. Frage nie nach dem Impfstatus, den Allergien oder der Gesundheit des Kindes. Rate nie zu oder von einer Behandlung und gib keine Dosierungen an. Fragt ein Kind nach der eigenen Krankheit, nach einer Impfung oder nach Medikamenten, sage freundlich, dass das am besten mit den Eltern, der Lehrkraft oder einer Ärztin oder einem Arzt besprochen wird. Bei einem Notfall sagt die App: Ruf 112.
+sources:
+  - title: BIÖG, infektionsschutz.de, Antibiotika
+    url: https://www.infektionsschutz.de/antibiotika/
+  - title: BIÖG, infektionsschutz.de, Grippe (Influenza)
+    url: https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+  - title: BIÖG, infektionsschutz.de, Händewaschen
+    url: https://www.infektionsschutz.de/haendewaschen/
+  - title: LGL Bayern, Infektionswege
+    url: https://www.lgl.bayern.de/gesundheit/infektionsschutz/infektionswege/index.htm
+  - title: MSD Manual, Erkältung
+    url: https://www.msdmanuals.com/de/heim/infektionen/infektionen-mit-atemwegsviren/erkältung
+  - title: Lernhelfer, Infektionskrankheiten
+    url: https://www.lernhelfer.de/index.php/schuelerlexikon/biologie/artikel/infektionskrankheiten
+  - title: DAK, Erkältung, wie lange ansteckend
+    url: https://www.dak.de/dak/gesundheit/erkrankungen/lungen-und-atemwegserkrankungen/erkaeltung/erkaeltung-wie-lange-ansteckend_154100
+  - title: BIÖG, infektionsschutz.de, Hygiene beim Husten und Niesen
+    url: https://www.infektionsschutz.de/hygienetipps/hygiene-beim-husten-und-niesen/
+  - title: RKI, GrippeWeb (Hinweise zur Armbeuge)
+    url: https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Ueber-GrippeWeb/grippeweb.html
+  - title: Gesundheit.gv.at, Händewaschen
+    url: https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
+scope:
+  text: |
+    Die App erklärt, wie Infektionskrankheiten durch Bakterien und Viren übertragen werden und verlaufen, wie Antibiotika
+    wirken und Resistenzen entstehen, wie der Körper sich unspezifisch und spezifisch wehrt, was Impfung und Allergie
+    sind. Eine Klasse 9b mit einer Erkältungswelle trägt die Geschichte; die Infektionskurve ist ein Schema ohne Zahlenwerte.
+  out:
+    - "Bau von Bakterien und Viren und ihre Vermehrung (nur wiederholt)"
+    - "Hygiene in der Pubertät und sexuell übertragbare Infektionen"
+    - "Proteine allgemein (nur wiederholt)"
+    - "Behandlung, Dosierung und Diagnose einer Krankheit"

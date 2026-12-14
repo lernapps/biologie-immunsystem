@@ -1,0 +1,229 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Infektionskrankheiten
+description: "Erklären, wie Erreger übertragen werden, wie eine Infektion verläuft und wie man sich schützt."
+competencies: [infektionskrankheiten]
+scope: |
+  Eine Infektion beginnt, wenn Erreger (Bakterien, Viren) in den Körper gelangen und sich dort vermehren. Der Weg heißt Übertragungsweg: Tröpfchen und Aerosole beim Husten, Schmierinfektion über die Hände, Lebensmittel und Wasser, Überträger wie Mücken. Zwischen Ansteckung und ersten Beschwerden liegt die Inkubationszeit, weil sich die Erreger erst vermehren müssen. Schon in dieser Zeit kann man andere anstecken. Erkältungsviren: Inkubationszeit meist 1 bis 3 Tage. Schutz: Hände mit Seife waschen, in die Armbeuge husten, Abstand zu Kranken.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Die Klasse 9b mit ihrem Lehrer Herrn Okafor: mit Lena, Tarik, Mia, Ida und Karim. Nach dieser Seite kannst du
+          erklären, wie **Erreger** von Mensch zu Mensch kommen, wie eine Infektion abläuft und welcher Schutz zu
+          welchem Weg passt.
+  - type: section
+    id: einstieg
+    title: Erst die Zahlen ansehen
+    blocks:
+      - type: table
+        caption: "Die Klasse 9b hat 28 Kinder. Kinder, die an diesem Tag krank fehlen."
+        header: [Tag, Fehlende Kinder]
+        rowHeaders: true
+        rows:
+          - ["Montag", "1"]
+          - ["Dienstag", "2"]
+          - ["Mittwoch", "4"]
+          - ["Donnerstag", "8"]
+          - ["Freitag", "12"]
+      - type: text
+        text: |
+          Lena hatte am Montag die ersten Beschwerden und wurde mittags abgeholt. Warum werden es trotzdem jeden Tag mehr?
+  - type: section
+    id: erklaerung
+    title: Wie eine Infektion entsteht und verläuft
+    blocks:
+      - type: text
+        text: |
+          Eine **Infektion** beginnt, wenn **Erreger** in den Körper gelangen und sich dort vermehren. Erreger sind meist
+          Bakterien oder Viren. Bakterien sind Zellen mit eigenem Stoffwechsel. Sie vermehren sich darum selbst durch Teilung, auch im Essen. Viren sind keine Zellen: Erbgut in einer Eiweißhülle, ohne
+          eigenen Stoffwechsel. Sie vermehren sich darum nur in Körperzellen. Machen sie Beschwerden, ist es eine
+          **Infektionskrankheit**.
+      - type: definition
+        term: Infektion
+        explanation: Eindringen und Vermehren von Erregern im Körper.
+      - type: definition
+        term: Erreger
+        explanation: Ein Bakterium, ein Virus oder ein anderer Winzling, der eine Infektion auslösen kann.
+      - type: section
+        id: wege
+        title: Auf welchen Wegen Erreger zu dir kommen
+        blocks:
+          - type: labelled-figure
+            image: images/ansteckungswege.svg
+            alt: "Vier Bilder mit Strichfiguren. 1 Eine Person hustet, kleine Tröpfchen fliegen zu einer zweiten Person. 2 Eine Hand berührt eine Türklinke und danach den Mund. 3 Ein Essen und ein Glas Wasser mit Erregern. 4 Eine Mücke sticht in einen Arm, eine Zecke sitzt auf der Haut."
+            caption: Vier Übertragungswege.
+            legend: true
+            labels:
+              - { marker: "1", x: 25, y: 25, text: Tröpfchen und Aerosole in der Luft }
+              - { marker: "2", x: 75, y: 25, text: Schmierinfektion über die Hände }
+              - { marker: "3", x: 25, y: 75, text: Verunreinigte Lebensmittel und Wasser }
+              - { marker: "4", x: 75, y: 75, text: Überträger wie Mücken und Zecken }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+          - type: text
+            text: |
+              Der Weg der Erreger von einem Körper zum nächsten heißt **Übertragungsweg**.
+
+              - **Tröpfchen und Aerosole:** Husten, Niesen und Sprechen schleudern Tröpfchen in die Luft. Aerosole sind
+                noch feinere Tröpfchen, die länger in der Luft schweben. Darum: Abstand halten, in ein Taschentuch husten, sonst in die Armbeuge.
+              - **Schmierinfektion:** Erreger bleiben an Händen und Türklinken und kommen mit der Hand an Mund, Nase
+                oder Augen. Darum: Hände mit Seife und Wasser 20 bis 30 Sekunden waschen. Das spült die Erreger ab.
+              - **Lebensmittel und Wasser:** Bakterien vermehren sich in schlecht gelagertem Essen. Darum: Essen kühl lagern, Hände vor dem Essen waschen.
+              - **Überträger:** Stechende Insekten und Zecken tragen Erreger von Körper zu Körper.
+          - type: definition
+            term: Tröpfcheninfektion
+            explanation: Ansteckung durch eingeatmete Tröpfchen oder Aerosole eines Kranken.
+          - type: definition
+            term: Schmierinfektion
+            explanation: Ansteckung über Hände oder Dinge, die Mund, Nase oder Augen berühren.
+      - type: section
+        id: verlauf
+        title: Was zwischen Ansteckung und Erkältung passiert
+        blocks:
+          - type: vue-component
+            component: InfektionsKurve
+            props:
+              alt: "Schema über der Zeit ohne Zahlen. Die Erreger steigen nach der Ansteckung, erreichen einen Gipfel und fallen. Das Fieber steigt, wenn die Beschwerden beginnen. Ein Band markiert die Inkubationszeit bis zu den ersten Beschwerden."
+              legend: Ebenen der Infektionskurve
+              layers:
+                - id: erreger
+                  label: Erreger
+                  description: "steigen nach der Ansteckung, erreichen einen Gipfel und fallen"
+                - id: fieber
+                  label: Fieber
+                  description: "steigt, wenn die Beschwerden beginnen, und fällt wieder"
+              shown: [erreger]
+              incubationLabel: Inkubationszeit
+              symptomsLabel: erste Beschwerden
+              timeLabel: Zeit
+              levelLabel: Menge oder Stärke
+              status: "Eingeschaltet: {layers}."
+              none: keine Ebene
+            nojs: |
+              Die Kurve zeigt über der Zeit, wie eine Infektion verläuft. Nach der Ansteckung steigt die Zahl der Erreger,
+              erreicht einen Gipfel und fällt wieder. In der Inkubationszeit zwischen Ansteckung und ersten Beschwerden
+              steigen die Erreger schon. Das Fieber steigt, wenn die Beschwerden beginnen, und fällt wieder. Die Kurve ist ein
+              Schema ohne Zahlenwerte.
+          - type: text
+            text: |
+              Nach der Ansteckung merkst du nichts: Die Erreger müssen sich erst vermehren, bis es so viele sind,
+              dass sie Beschwerden machen. Diese Zeit heißt **Inkubationszeit**. Sie dauert bei einer Erkältung meist
+              1 bis 3 Tage, bei Grippe 1 bis 2. Ansteckend ist man, sobald man Erreger abgibt. Das ist schon etwa einen
+              Tag vor den ersten Beschwerden so. So
+              breitet sich eine Welle auch aus, wenn man Kranke nach Hause schickt: Wer sich schon angesteckt hat, merkt
+              es erst Tage später. Die **Infektionskurve** zeigt den Ablauf als Schema ohne Zahlen. Das schraffierte Band beginnt bei der Ansteckung. Warum das Fieber
+              steigt, siehst du im Kapitel „Die Abwehr des Körpers“.
+          - type: definition
+            term: Inkubationszeit
+            explanation: Zeit von der Ansteckung bis zu den ersten Beschwerden.
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: Schutz muss zum Übertragungsweg passen. Zwischen Ansteckung und Beschwerden vergehen Tage.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: welle-tabelle
+        text: Herr Okafor notiert, wann vier Kinder Kontakt zu Lena hatten und wann ihre Beschwerden begannen. Welche Aussage passt zu den Daten?
+        material:
+          - type: table
+            caption: Kontakt zu Lena und erste Beschwerden
+            header: [Kind, Kontakt mit Lena, Beschwerden ab]
+            rowHeaders: true
+            rows:
+              - ["Karim", "Montag", "Dienstag"]
+              - ["Ida", "Montag", "Mittwoch"]
+              - ["Mia", "Montag", "Donnerstag"]
+              - ["Tarik", "Dienstag", "Freitag"]
+        options:
+          - text: Die Zeit bis zu den Beschwerden war bei allen vier gleich lang.
+            correct: false
+            info: Die Zeiten sind 1, 2, 3 und 3 Tage. Die Inkubationszeit ist von Fall zu Fall verschieden.
+          - text: Tarik muss sich bei jemand anderem angesteckt haben, weil er Lena später traf.
+            correct: false
+            info: Bei Tarik sind es 3 Tage, das passt zur Inkubationszeit. Ein anderer Ansteckungsweg ist nicht nötig.
+          - text: Die Zeiten liegen zwischen 1 und 3 Tagen, das passt zu einer Ansteckung bei Lena.
+            correct: true
+            info: Richtig. Die Inkubationszeit einer Erkältung beträgt meist 1 bis 3 Tage, und sie schwankt von Kind zu Kind.
+          - text: Karim hat die Erkältung am stärksten weitergegeben, weil er als Erster krank wurde.
+            correct: false
+            info: Die Daten sagen nichts darüber, wie ansteckend jemand ist, nur wann die Beschwerden begannen.
+        explanation: Aus Kontakt und Beschwerdebeginn kannst du die Inkubationszeit ablesen. Sie ist nicht bei jedem gleich.
+      - type: single-choice
+        id: inkubation-rueckwaerts
+        text: Karim hatte am Freitag Kontakt zu Mia und am Montag zu Lena. Beide hatten da schon eine Erkältung. Am Dienstag hat Karim die ersten Beschwerden. Bei wem hat er sich wahrscheinlich angesteckt?
+        options:
+          - text: Bei Mia am Freitag, weil sie ihn zuerst getroffen hat.
+            correct: false
+            info: Von Freitag bis Dienstag sind es 4 Tage, das ist länger als die übliche Inkubationszeit.
+          - text: Bei beiden gleich wahrscheinlich, weil beide erkältet waren.
+            correct: false
+            info: Wegen der Inkubationszeit passt nur einer der beiden Kontakte zeitlich gut.
+          - text: Bei Lena am Montag, weil der Abstand dann 1 Tag beträgt.
+            correct: true
+            info: Richtig. 1 Tag passt zu einer Inkubationszeit von 1 bis 3 Tagen, bei Mia wären es 4 Tage.
+        explanation: Man rechnet vom Beschwerdebeginn rückwärts um 1 bis 3 Tage und sucht den Kontakt in dieser Zeit.
+      - type: single-choice
+        id: erreger-labor
+        text: Im Labor wächst ein unbekannter Erreger in einer Schale mit reiner Nährlösung, ganz ohne Körperzellen, und seine Zahl verdoppelt sich jede Stunde. Was kannst du daraus schließen?
+        options:
+          - text: Es ist ein Virus, denn Viren vermehren sich in jeder Nährlösung, auch ganz ohne Körperzellen.
+            correct: false
+            info: Viren haben keinen eigenen Stoffwechsel. Ohne Körperzellen können sie sich nicht vermehren.
+          - text: Es ist kein Virus, denn nur ein Erreger mit eigenem Stoffwechsel wächst ohne Körperzellen.
+            correct: true
+            info: Richtig. Ein Bakterium hat alles Nötige selbst, so wie auch Pilze oder Einzeller. Ein Virus braucht Körperzellen.
+          - text: Man kann nichts schließen, denn beide Erreger vermehren sich überall gleich.
+            correct: false
+            info: Der Unterschied liegt im Stoffwechsel. Bakterien brauchen keine Körperzelle, Viren schon.
+        explanation: Der Bau bestimmt die Vermehrung. Zellen mit Stoffwechsel, etwa Bakterien, wachsen allein, ein Virus nicht.
+      - type: single-choice
+        id: haende-messung
+        text: Ein Labor zählt Erreger auf Händen. Welche Aussage passt zu den Messwerten?
+        material:
+          - type: table
+            caption: Erreger auf einer Hand (erfundene Messwerte)
+            header: [Waschen, Erreger auf der Hand]
+            rowHeaders: true
+            rows:
+              - ["nicht gewaschen", "1 000 000"]
+              - ["5 Sekunden, nur Wasser", "400 000"]
+              - ["25 Sekunden, mit Seife", "1 000"]
+        options:
+          - text: Wasser allein entfernt fast alle Erreger, Seife ist nur Gewohnheit und Aufwand.
+            correct: false
+            info: Mit Wasser allein bleiben im Beispiel 400 000 Erreger auf der Hand.
+          - text: Kurz zu spülen genügt, solange die Hände danach gründlich abgetrocknet werden.
+            correct: false
+            info: Nach 5 Sekunden sind noch 400 000 Erreger da. Die Dauer und die Seife machen den Unterschied.
+          - text: Seife und genug Zeit entfernen viel mehr Erreger als kurzes Spülen mit Wasser.
+            correct: true
+            info: Richtig. Darum rät das BIÖG zu 20 bis 30 Sekunden mit Seife.
+        explanation: Wie gründlich man wäscht, entscheidet, wie viele Erreger bleiben. Das ist der Schutz bei der Schmierinfektion.
+      - type: number
+        id: salat-verdopplung
+        text: In Salat, der in der Sonne steht, teilen sich Bakterien bei Wärme etwa alle 20 Minuten. Am Anfang sind es 100 Bakterien. Wie viele sind es nach 1 Stunde?
+        answer: 800
+        tolerance: 0
+        unit: Bakterien
+        mistakes:
+          - answer: 300
+            message: Du hast 3 mal 100 dazugezählt. Bakterien verdoppeln sich bei jeder Teilung, es kommt nicht immer dasselbe dazu.
+          - answer: 600
+            message: Du hast 6 mal 100 gerechnet. Nach jeder Teilung verdoppelt sich die ganze Zahl.
+        explanation: In 1 Stunde gibt es 3 Teilungen, und jedes Mal verdoppelt sich die Zahl, also 100, 200, 400, 800. Darum gehört Salat bei Wärme in den Kühlschrank.
+  - type: section
+    id: ausblick
+    title: Und was dann?
+    blocks:
+      - type: text
+        text: |
+          Die Kinder der 9b haben sich angesteckt. Warum helfen Antibiotika nur bei manchen Krankheiten? Das siehst
+          du auf der nächsten Seite.

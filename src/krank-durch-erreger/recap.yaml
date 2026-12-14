@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Bakterien, Viren und Hygiene kurz wiederholen, bevor es um Infektionen geht."
+recap: [biologie/vermehrung-der-bakterien, biologie/viren, biologie/hygiene]
+scope: |
+  Wiederholung: Bakterien sind einzellige Lebewesen von etwa 1 bis 5 µm mit eigenem Stoffwechsel, sie vermehren sich durch Zweiteilung. Viren sind etwa 100 nm groß, haben keinen eigenen Stoffwechsel und vermehren sich nur in Körperzellen. Hygiene beugt Ansteckung vor.
+blocks:
+  - type: section
+    id: wiederholung
+    title: Was du schon weißt
+    blocks:
+      - type: text
+        text: |
+          Diese Seite wiederholt kurz, was du für dieses Kapitel brauchst: Vermehrung der Bakterien, Bau und Vermehrung
+          der Viren und Körperpflege und Hygiene. Neue Aufgaben gibt es hier nicht.
+
+          - **Bakterien** sind einzellige Lebewesen, etwa 1 bis 5 µm lang. Sie haben einen eigenen Stoffwechsel und
+            vermehren sich durch Zweiteilung, darum wächst ihre Zahl sehr schnell.
+          - **Viren** sind viel kleiner, etwa 100 nm. Sie haben keinen eigenen Stoffwechsel und vermehren sich nur in
+            Körperzellen, die sie umprogrammieren.
+          - **Körperpflege und Hygiene** schützen vor Ansteckung, zum Beispiel Hände waschen.
